@@ -533,7 +533,7 @@ window.GolfHub = (() => {
   function addedPage(view) {
     const collections=content.referenceCollections||[content.referenceCollection],batch=collections.find(b=>b?.id===view.sourceId)||content.referenceCollection;
     if(!batch)return layout('<h2>이번 추가 영상</h2><p>모아둔 영상이 없습니다.</p>');
-    const filters=[['','전체'],['driver','드라이버'],['iron','아이언'],['backswing','백스윙'],['downswing','다운스윙'],['general','스윙 일반'],['approach','어프로치'],['field','실전'],['screen','스크린'],['ht','HT']];
+    const filters=[['','전체'],['driver','드라이버'],['iron','아이언'],['backswing','백스윙'],['downswing','다운스윙'],['general','스윙 일반'],['impact','임팩트'],['follow','팔로우'],['approach','어프로치'],['field','실전'],['screen','스크린'],['ht','HT']];
     const filter=filters.find(([id])=>id===view.cat),selected=filter?.[0]||'',label=filter?.[1]||'';
     const terms=termsFor(view.golfQuery),search=text=>terms.every(t=>text.toLocaleLowerCase('ko').includes(t));
     const scope=batch.golfIds.map(video).filter(Boolean);
