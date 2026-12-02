@@ -435,3 +435,5 @@
 .g-archive-only .g-key-row-head{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:8px}
 .g-archive-only .g-key-row-head .g-btn{min-height:44px;min-width:48px;padding:6px 10px;font-size:13px;white-space:nowrap}
 .g-archive-only .g-key-row-head a{min-width:0;overflow-wrap:anywhere}
+
+.g-saved-options,.batch-collections{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.g-saved-options a,.batch-collections a{display:inline-flex;align-items:center;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;text-decoration:none}.batch-collections a[aria-current=page]{border-color:var(--golf);background:var(--golf-bg)}.g-player video{width:100%;max-height:70vh;background:#000}

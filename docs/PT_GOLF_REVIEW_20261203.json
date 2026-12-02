@@ -1,0 +1,1856 @@
+{
+  "date": "2026-12-03",
+  "baseCommit": "2fbcb715522a98df9acb6fa4e9b84cec41f7222e",
+  "requested": [
+    {
+      "id": "DvP1-Gp5kt8",
+      "group": "review",
+      "existing": false,
+      "saveRequested": false
+    },
+    {
+      "id": "siOLF81OoyE",
+      "group": "review",
+      "existing": false,
+      "saveRequested": false
+    },
+    {
+      "id": "gaoYU2-Lon0",
+      "group": "review",
+      "existing": false,
+      "saveRequested": false
+    },
+    {
+      "id": "aF_esT6yx-Q",
+      "group": "review",
+      "existing": false,
+      "saveRequested": false
+    },
+    {
+      "id": "bi497i7aP0k",
+      "group": "review",
+      "existing": false,
+      "saveRequested": false
+    },
+    {
+      "id": "nubB-U_cuLo",
+      "group": "review",
+      "existing": false,
+      "saveRequested": false
+    },
+    {
+      "id": "JJpz7gQR0gE",
+      "group": "review",
+      "existing": false,
+      "saveRequested": false
+    },
+    {
+      "id": "aVTjDb-XawM",
+      "group": "review",
+      "existing": false,
+      "saveRequested": false
+    },
+    {
+      "id": "K3BBbYzG-WY",
+      "group": "review",
+      "existing": false,
+      "saveRequested": false
+    },
+    {
+      "id": "hn2TPNRi63Q",
+      "group": "review",
+      "existing": false,
+      "saveRequested": false
+    },
+    {
+      "id": "pLHOif1wKf8",
+      "group": "review",
+      "existing": false,
+      "saveRequested": false
+    },
+    {
+      "id": "F51I7Xy2e_E",
+      "group": "review",
+      "existing": false,
+      "saveRequested": false
+    },
+    {
+      "id": "Aj1UEMYPxBg",
+      "group": "review",
+      "existing": true,
+      "saveRequested": false
+    },
+    {
+      "id": "QBQhga--HiQ",
+      "group": "review",
+      "existing": false,
+      "saveRequested": false
+    },
+    {
+      "id": "onj2r42XXlg",
+      "group": "review",
+      "existing": false,
+      "saveRequested": false
+    },
+    {
+      "id": "NRnKLEgrhJo",
+      "group": "review",
+      "existing": true,
+      "saveRequested": false
+    },
+    {
+      "id": "sNrfcezqWEc",
+      "group": "review",
+      "existing": false,
+      "saveRequested": false
+    },
+    {
+      "id": "wVjG6ScHrIA",
+      "group": "review",
+      "existing": false,
+      "saveRequested": false
+    },
+    {
+      "id": "DoMEbBovZLw",
+      "group": "review",
+      "existing": false,
+      "saveRequested": false
+    },
+    {
+      "id": "YsEoW-Xznyc",
+      "group": "field",
+      "existing": false,
+      "saveRequested": true
+    },
+    {
+      "id": "dX4HpAAhS0E",
+      "group": "review",
+      "existing": false,
+      "saveRequested": false
+    },
+    {
+      "id": "-supV-HaHRA",
+      "group": "field",
+      "existing": false,
+      "saveRequested": true
+    },
+    {
+      "id": "bQ3uI8dJZXM",
+      "group": "field",
+      "existing": false,
+      "saveRequested": true
+    },
+    {
+      "id": "QQD73f7SiOk",
+      "group": "field",
+      "existing": false,
+      "saveRequested": true
+    },
+    {
+      "id": "tiktok-7713422263621537044",
+      "platform": "tiktok",
+      "group": "review",
+      "saveRequested": true,
+      "existing": false
+    }
+  ],
+  "newIds": [
+    "DvP1-Gp5kt8",
+    "siOLF81OoyE",
+    "gaoYU2-Lon0",
+    "aF_esT6yx-Q",
+    "bi497i7aP0k",
+    "nubB-U_cuLo",
+    "JJpz7gQR0gE",
+    "aVTjDb-XawM",
+    "K3BBbYzG-WY",
+    "hn2TPNRi63Q",
+    "pLHOif1wKf8",
+    "F51I7Xy2e_E",
+    "QBQhga--HiQ",
+    "onj2r42XXlg",
+    "sNrfcezqWEc",
+    "wVjG6ScHrIA",
+    "DoMEbBovZLw",
+    "YsEoW-Xznyc",
+    "dX4HpAAhS0E",
+    "-supV-HaHRA",
+    "bQ3uI8dJZXM",
+    "QQD73f7SiOk",
+    "tiktok-7713422263621537044"
+  ],
+  "originalVideosSHA256": "3eb55bc73004d34e63428c63e04ebb46159052531a91c9a57b1c3270f88a4982",
+  "originalIds": [
+    "9YWDNMyTQy4",
+    "wBlnDaqkGi0",
+    "yv4KTSs8Riw",
+    "4ePhtleqZBA",
+    "bfMsJtV61hM",
+    "-h77kU-fpjg",
+    "Aj1UEMYPxBg",
+    "xUgGGs2Rh3w",
+    "S3fxUFBzfBo",
+    "IsSS-GnQQyY",
+    "ULOLFCC-ly8",
+    "CA-TZ7WQlHY",
+    "du58mmLNMnQ",
+    "0EgzSDUsKvg",
+    "uvgnUl93Twg",
+    "RSbjGWhzEnQ",
+    "aaOw2sdp-io",
+    "5glZX2pq15o",
+    "4uQe-J5qM2c",
+    "Wlbi1o9fb2Q",
+    "A_fu4ajV-_I",
+    "FjWulC87mzM",
+    "dBsZdo7VEAA",
+    "o4KqDhYXlTw",
+    "ThwbClowjjU",
+    "XvPYFd-seNw",
+    "mGYe7UjYXfo",
+    "0lbtJgkzqWM",
+    "28HBEaS-G54",
+    "wwZFeiPAoMU",
+    "t_9sQjrS2o4",
+    "zT6zJCJ59js",
+    "ldkU0D_Ylms",
+    "M-ryH3IhUXI",
+    "3kNb6TQN2T0",
+    "VGya7_OVLYo",
+    "QsmMamIFMsE",
+    "jlqT_vNRcSI",
+    "zB5hFmVpisI",
+    "FnbyQ-UYjMI",
+    "jg52OubK_L0",
+    "lb2CrZl0FrA",
+    "q1P0eGWA8_s",
+    "unGNdzyt7kE",
+    "En79wtGEzs4",
+    "EgdcUOkvJKk",
+    "1lD1Lhk-2Lc",
+    "JhE2A-kCaLI",
+    "2UR4UFtx1R0",
+    "va8Oz-nSxcI",
+    "bTA5HW-hU_Y",
+    "UlRsR8hnZGs",
+    "YD9lLDhvy8c",
+    "0HjpF1MOwAw",
+    "IMjI_VqsQsg",
+    "2CplOC4flsA",
+    "g2AXYPKdCik",
+    "sKcgYjwimd8",
+    "ZBYKvzsKbyU",
+    "5vL6-Dwahsw",
+    "9ELCrrtWqwM",
+    "1x_iiruwFTU",
+    "ZVyCmpxNXa4",
+    "xys5zZWka6M",
+    "XgPPBzZKzNM",
+    "BvnGOkOMo68",
+    "DYtWZFKkKas",
+    "te5CN12g0Mc",
+    "eRSTJTcMFjE",
+    "qVHPT2eU5gY",
+    "qQbCq_QXB0A",
+    "G6VjK_afBng",
+    "Ks-9y9yLols",
+    "rvrwwVdyM68",
+    "eOxiYC684K0",
+    "-8gKh-1h6Hs",
+    "nkfEfaa4CFs",
+    "clEQKV7hWrY",
+    "MIx8BbSocFI",
+    "Q_kYNFcYL0o",
+    "qJRYOqhK-2c",
+    "iX_ZnUodsRQ",
+    "WQbV4r6m2Ww",
+    "x0PzoVHk9gg",
+    "yHVIKXd_Ss8",
+    "T2FBx83DXvg",
+    "NYY2HRNojPc",
+    "WqKgbsWnDxE",
+    "RBJllwVPFEM",
+    "soj_dt1_PAg",
+    "v3CFS-0sO_I",
+    "2tam4sbJQtM",
+    "dtnFgYXYfBE",
+    "aCyFCVz85ss",
+    "3X4O4uMa_Bc",
+    "oEVbWjzZl0E",
+    "4DyoF3OQKww",
+    "j1USTUwFnRI",
+    "4Eof_tmI0Ag",
+    "WxoZPlRhSvY",
+    "CAZ9oUoGRIg",
+    "JoUx0gIzdng",
+    "bgI9M3DIuX4",
+    "SboFZ1M4mIg",
+    "HGzIDHi2e84",
+    "hjWtaLgNEO0",
+    "HkpYH7RoWxw",
+    "F7HIFtSR7Fo",
+    "TYq-Fge2LSA",
+    "uEEjRPwQ2Vo",
+    "daQLQ1rAzs0",
+    "f4in6LXwJfs",
+    "LO9ASFC3I78",
+    "hxXJnJRKKcE",
+    "LpMjAU9OnlI",
+    "shJaPQExonE",
+    "YUtzwggQMQc",
+    "V7r2odT_dBE",
+    "hxq7Wocl-2o",
+    "r7Sz8xHYc-A",
+    "4E9O-VZtjBQ",
+    "RqTCr_7BEM8",
+    "Gy1fb-ulGig",
+    "z9lAaO2IefM",
+    "bfaLLjZqqCA",
+    "6K7-nA-JHyU",
+    "1MHsYLzJbtw",
+    "o-g_k0svTjo",
+    "18oA0JBM-fk",
+    "3BLL1Hv70j8",
+    "OqjaiUzNaXE",
+    "k0jhBy7WE8s",
+    "Gbgc0VxJ35s",
+    "VqdMTh4REdk",
+    "ibDVBB6fdZE",
+    "mnKjK9yTU1Q",
+    "6DFYCkg5ChY",
+    "kW1GIWEpRDQ",
+    "1nZ4kVoY6vw",
+    "6NWRTgb645U",
+    "ZsLbFO9RYfw",
+    "YwtokOzigZM",
+    "0OyyYv1KHYo",
+    "QAsnFGtjpio",
+    "cUPKspR2yGI",
+    "Hlo7tykj3Ms",
+    "VUAqp9jXh4M",
+    "hDOHG3nD3kY",
+    "1Y2xarVlF7c",
+    "4XPYB9teep8",
+    "REFteDwojG8",
+    "H5W4lILhgyc",
+    "1wyW-DDLXpk",
+    "3BsYkWFU-WA",
+    "iD8o1vJSal4",
+    "UmAVgjIGRWY",
+    "F_IdFmPUNhQ",
+    "fAgc2HsdTAE",
+    "7KHcmSqk89U",
+    "L3TE9D9O2mw",
+    "CLIv_9gmuhA",
+    "nlmg8nsjfbk",
+    "LpQxb1pNwFs",
+    "NZJxVXzIlbk",
+    "WhLLhf2IoB0",
+    "NEtXffKKfAs",
+    "ZffDcybdQt0",
+    "jEU9tWAVztI",
+    "m_pq2gWhweQ",
+    "gwGJbD6pyH4",
+    "G26PLVsWfgc",
+    "5XjM1AJKbtg",
+    "6mYmhmpLL3s",
+    "M5wRO6zlHRA",
+    "tHJTXiEVpzM",
+    "liwvpxER1b0",
+    "W__zH8-7nxc",
+    "ktADlkpNn_E",
+    "JnqABQUIVVk",
+    "z3vEI5aGz88",
+    "UPurwAXyMLw",
+    "7vsnmAld3wY",
+    "lGgedAC0KCA",
+    "kuRoseAIbtw",
+    "HZpD_-B0_0c",
+    "NRnKLEgrhJo",
+    "Brf6plIsBW8",
+    "ap6K-ftKPQs",
+    "o-CKjTv5u2c",
+    "H812yJ69XOA",
+    "gWcMsUxtyFU",
+    "-04WtoVgVhY",
+    "yRQ85tpYjWY",
+    "V3Qngex6xSo",
+    "P4tx1-B5XDA",
+    "I8qaAlp-O98",
+    "sutlERhhZS8",
+    "apeli0ui9PA",
+    "GsDnZDeJGb0",
+    "gcbA-sN3k3U",
+    "9pzX-vfrGCI",
+    "OoI1WpA6TY4",
+    "r_EZy2BGHtY",
+    "NoMfGK2tSuY",
+    "R3dwUXhxNWw",
+    "EwCnfWFyh6A",
+    "we4dVlrvmHs",
+    "UeuD7pMJ8E4",
+    "kCF-3y8eteg",
+    "w6sc7EW4tf0",
+    "SBBqns3SpY8",
+    "qvUeIiYjRJY",
+    "hs6G3kXN-k0",
+    "N3Vz5_en9RE",
+    "O52PKt0CPTk",
+    "tv4oZhlxqeM",
+    "R28aOGiIFBo",
+    "aYmxQCC2aXE",
+    "8nCtBMNf9Fs",
+    "4SQpy20tQeU",
+    "7lSPZEEv0uY",
+    "RaNWzMAQOCY",
+    "h_f83jIIMyo",
+    "60GatQWuaE8",
+    "jdQH9uAMsTg",
+    "j16qRQQCIa8",
+    "pm0ABNRNDvw",
+    "Uh2nNpZ5oyQ",
+    "lDSiAtpkvgY",
+    "3GNOxszYqLE",
+    "1avE6xLVk3k",
+    "onGb9akYkw0",
+    "B3N7wt_ZOz8",
+    "kAoCh9704j8",
+    "xnAHLk_e70c",
+    "K92Mzs5bMNY",
+    "jVUltlOFhiU",
+    "lFMCMnKkleo",
+    "FHkvaAvPvc8",
+    "uBev0tEuXBE"
+  ],
+  "originalFramesSHA256": "8da49c1501b560327ca68d1b816fb2b6270494861d60fd7e6b549288c931d454",
+  "saved": {
+    "YsEoW-Xznyc": {
+      "src": "media/golf-videos/YsEoW-Xznyc.mp4",
+      "sha256": "612a05a42557baac0697cca02e4fccb26298baa3e929b1f6b0ef01e483da38da",
+      "bytes": 9772351
+    },
+    "-supV-HaHRA": {
+      "src": "media/golf-videos/-supV-HaHRA.mp4",
+      "sha256": "cfb8af56ee085e373ccb4b0ea27b544d805ad3605c46e63c19504a00abdca957",
+      "bytes": 4346094
+    },
+    "bQ3uI8dJZXM": {
+      "src": "media/golf-videos/bQ3uI8dJZXM.mp4",
+      "sha256": "cc3c78383db4020a315113f656ff503081e4ae59844ebe0e51a1332dd3722051",
+      "bytes": 2763752
+    },
+    "QQD73f7SiOk": {
+      "src": "media/golf-videos/QQD73f7SiOk.mp4",
+      "sha256": "a6a526f57bc50e53ba32f6fe15aa16bb536eb48bfc48e7d21d5fcbb4929a8de5",
+      "bytes": 1705464
+    },
+    "tiktok-7713422263621537044": {
+      "src": "media/golf-videos/tiktok-7713422263621537044.mp4",
+      "sha256": "a753700fd36df4ad688e2f108c36523578486dbef5d670aee696e3f3eb99032c",
+      "bytes": 7486904
+    }
+  },
+  "entries": [
+    {
+      "id": "DvP1-Gp5kt8",
+      "group": "common",
+      "label": "스윙 일반",
+      "moments": [
+        {
+          "s": 0,
+          "label": "손을 쓰지 않는다는 감각 시범"
+        },
+        {
+          "s": 28,
+          "label": "팔의 실제 속도와 개인 감각 구분"
+        },
+        {
+          "s": 43,
+          "label": "숙인 자세의 꼬임과 회전"
+        }
+      ],
+      "source": "https://www.youtube.com/watch?v=DvP1-Gp5kt8",
+      "frames": [
+        {
+          "src": "media/golf-frames/DvP1-Gp5kt8-1.webp",
+          "time": 3,
+          "label": "설명·준비 장면",
+          "width": 320,
+          "height": 568
+        },
+        {
+          "src": "media/golf-frames/DvP1-Gp5kt8-2.webp",
+          "time": 47,
+          "label": "핵심 동작·비교 장면",
+          "width": 320,
+          "height": 568
+        }
+      ],
+      "evidence": "원본 메타데이터·표본 프레임·화면 문구와 확보한 자동자막/전사 대조. 음악·부정확 전사는 제외. 전체 연속 시청을 의미하지 않음."
+    },
+    {
+      "id": "siOLF81OoyE",
+      "group": "backswing-arm",
+      "label": "백스윙",
+      "moments": [
+        {
+          "s": 150,
+          "label": "테이크어웨이의 헤드·손 출발"
+        },
+        {
+          "s": 204,
+          "label": "오른손목 힌지와 하프스윙"
+        },
+        {
+          "s": 230,
+          "label": "몸통으로 감싸는 부채꼴 마무리"
+        },
+        {
+          "s": 850,
+          "label": "드라이버는 더 넓게 시작하는 비교"
+        }
+      ],
+      "source": "https://www.youtube.com/watch?v=siOLF81OoyE",
+      "frames": [
+        {
+          "src": "media/golf-frames/siOLF81OoyE-1.webp",
+          "time": 207,
+          "label": "설명·준비 장면",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "src": "media/golf-frames/siOLF81OoyE-2.webp",
+          "time": 895,
+          "label": "핵심 동작·비교 장면",
+          "width": 320,
+          "height": 180
+        }
+      ],
+      "evidence": "원본 메타데이터·표본 프레임·화면 문구와 확보한 자동자막/전사 대조. 음악·부정확 전사는 제외. 전체 연속 시청을 의미하지 않음."
+    },
+    {
+      "id": "gaoYU2-Lon0",
+      "group": "common",
+      "label": "스윙 일반",
+      "moments": [
+        {
+          "s": 152,
+          "label": "그립 긴장을 줄인 준비 비교"
+        },
+        {
+          "s": 259,
+          "label": "손가락을 떼는 원본 그립 드릴"
+        },
+        {
+          "s": 633,
+          "label": "클럽을 떨어뜨리는 펌프 드릴"
+        },
+        {
+          "s": 932,
+          "label": "주머니 부근 릴리스의 설명"
+        },
+        {
+          "s": 1226,
+          "label": "수건으로 힘쓰는 구간 확인"
+        }
+      ],
+      "source": "https://www.youtube.com/watch?v=gaoYU2-Lon0",
+      "frames": [
+        {
+          "src": "media/golf-frames/gaoYU2-Lon0-1.webp",
+          "time": 161,
+          "label": "설명·준비 장면",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "src": "media/golf-frames/gaoYU2-Lon0-2.webp",
+          "time": 673,
+          "label": "핵심 동작·비교 장면",
+          "width": 320,
+          "height": 180
+        }
+      ],
+      "evidence": "원본 메타데이터·표본 프레임·화면 문구와 확보한 자동자막/전사 대조. 음악·부정확 전사는 제외. 전체 연속 시청을 의미하지 않음."
+    },
+    {
+      "id": "aF_esT6yx-Q",
+      "group": "impact-contact",
+      "label": "임팩트",
+      "moments": [
+        {
+          "s": 35,
+          "label": "샤프트 수평에서 멈추는 드릴 준비"
+        },
+        {
+          "s": 106,
+          "label": "지면을 밀며 내려오는 출발"
+        },
+        {
+          "s": 133,
+          "label": "더 높은 위치로 바꾸는 변형"
+        }
+      ],
+      "source": "https://www.youtube.com/watch?v=aF_esT6yx-Q",
+      "frames": [
+        {
+          "src": "media/golf-frames/aF_esT6yx-Q-1.webp",
+          "time": 47,
+          "label": "설명·준비 장면",
+          "width": 320,
+          "height": 568
+        },
+        {
+          "src": "media/golf-frames/aF_esT6yx-Q-2.webp",
+          "time": 117,
+          "label": "핵심 동작·비교 장면",
+          "width": 320,
+          "height": 568
+        }
+      ],
+      "evidence": "원본 메타데이터·표본 프레임·화면 문구와 확보한 자동자막/전사 대조. 음악·부정확 전사는 제외. 전체 연속 시청을 의미하지 않음."
+    },
+    {
+      "id": "bi497i7aP0k",
+      "group": "downswing-path",
+      "label": "다운스윙",
+      "moments": [
+        {
+          "s": 1,
+          "label": "손이 떨어지는 시범"
+        },
+        {
+          "s": 7,
+          "label": "손목 각도와 통과 연결"
+        }
+      ],
+      "source": "https://www.youtube.com/watch?v=bi497i7aP0k",
+      "frames": [
+        {
+          "src": "media/golf-frames/bi497i7aP0k-1.webp",
+          "time": 3,
+          "label": "설명·준비 장면",
+          "width": 320,
+          "height": 568
+        },
+        {
+          "src": "media/golf-frames/bi497i7aP0k-2.webp",
+          "time": 10,
+          "label": "핵심 동작·비교 장면",
+          "width": 320,
+          "height": 568
+        }
+      ],
+      "evidence": "원본 메타데이터·표본 프레임·화면 문구와 확보한 자동자막/전사 대조. 음악·부정확 전사는 제외. 전체 연속 시청을 의미하지 않음."
+    },
+    {
+      "id": "nubB-U_cuLo",
+      "group": "downswing-path",
+      "label": "드라이버",
+      "moments": [
+        {
+          "s": 2,
+          "label": "상체가 앞으로 덤비는 비교"
+        },
+        {
+          "s": 5,
+          "label": "상체와 클럽 통과를 구분하는 시범"
+        }
+      ],
+      "source": "https://www.youtube.com/watch?v=nubB-U_cuLo",
+      "frames": [
+        {
+          "src": "media/golf-frames/nubB-U_cuLo-1.webp",
+          "time": 3,
+          "label": "설명·준비 장면",
+          "width": 320,
+          "height": 568
+        },
+        {
+          "src": "media/golf-frames/nubB-U_cuLo-2.webp",
+          "time": 11,
+          "label": "핵심 동작·비교 장면",
+          "width": 320,
+          "height": 568
+        }
+      ],
+      "evidence": "원본 메타데이터·표본 프레임·화면 문구와 확보한 자동자막/전사 대조. 음악·부정확 전사는 제외. 전체 연속 시청을 의미하지 않음."
+    },
+    {
+      "id": "JJpz7gQR0gE",
+      "group": "impact-release",
+      "label": "드라이버",
+      "moments": [
+        {
+          "s": 0,
+          "label": "헤드 무게를 느끼는 리허설"
+        },
+        {
+          "s": 9,
+          "label": "골반 밀림을 표시한 비교"
+        }
+      ],
+      "source": "https://www.youtube.com/watch?v=JJpz7gQR0gE",
+      "frames": [
+        {
+          "src": "media/golf-frames/JJpz7gQR0gE-1.webp",
+          "time": 3,
+          "label": "설명·준비 장면",
+          "width": 320,
+          "height": 568
+        },
+        {
+          "src": "media/golf-frames/JJpz7gQR0gE-2.webp",
+          "time": 11,
+          "label": "핵심 동작·비교 장면",
+          "width": 320,
+          "height": 568
+        }
+      ],
+      "evidence": "원본 메타데이터·표본 프레임·화면 문구와 확보한 자동자막/전사 대조. 음악·부정확 전사는 제외. 전체 연속 시청을 의미하지 않음."
+    },
+    {
+      "id": "aVTjDb-XawM",
+      "group": "impact-release",
+      "label": "스윙 일반",
+      "moments": [
+        {
+          "s": 0,
+          "label": "첫 번째 통과 시범"
+        },
+        {
+          "s": 5,
+          "label": "두 번째 통과 시범"
+        }
+      ],
+      "source": "https://www.youtube.com/watch?v=aVTjDb-XawM",
+      "frames": [
+        {
+          "src": "media/golf-frames/aVTjDb-XawM-1.webp",
+          "time": 2,
+          "label": "설명·준비 장면",
+          "width": 320,
+          "height": 568
+        },
+        {
+          "src": "media/golf-frames/aVTjDb-XawM-2.webp",
+          "time": 8,
+          "label": "핵심 동작·비교 장면",
+          "width": 320,
+          "height": 568
+        }
+      ],
+      "evidence": "원본 메타데이터·표본 프레임·화면 문구와 확보한 자동자막/전사 대조. 음악·부정확 전사는 제외. 전체 연속 시청을 의미하지 않음."
+    },
+    {
+      "id": "K3BBbYzG-WY",
+      "group": "impact-release",
+      "label": "드라이버",
+      "moments": [
+        {
+          "s": 14,
+          "label": "백스윙 뒤 던지는 과장 동작"
+        },
+        {
+          "s": 45,
+          "label": "누워 내려오는 클럽과 엎어지는 비교"
+        }
+      ],
+      "source": "https://www.youtube.com/watch?v=K3BBbYzG-WY",
+      "frames": [
+        {
+          "src": "media/golf-frames/K3BBbYzG-WY-1.webp",
+          "time": 18,
+          "label": "설명·준비 장면",
+          "width": 320,
+          "height": 568
+        },
+        {
+          "src": "media/golf-frames/K3BBbYzG-WY-2.webp",
+          "time": 50,
+          "label": "핵심 동작·비교 장면",
+          "width": 320,
+          "height": 568
+        }
+      ],
+      "evidence": "원본 메타데이터·표본 프레임·화면 문구와 확보한 자동자막/전사 대조. 음악·부정확 전사는 제외. 전체 연속 시청을 의미하지 않음."
+    },
+    {
+      "id": "hn2TPNRi63Q",
+      "group": "downswing-path",
+      "label": "다운스윙",
+      "moments": [
+        {
+          "s": 9,
+          "label": "손을 끌기보다 낮아지는 구간"
+        },
+        {
+          "s": 18,
+          "label": "왼다리 지지와 클럽의 연결"
+        }
+      ],
+      "source": "https://www.youtube.com/watch?v=hn2TPNRi63Q",
+      "frames": [
+        {
+          "src": "media/golf-frames/hn2TPNRi63Q-1.webp",
+          "time": 14,
+          "label": "설명·준비 장면",
+          "width": 320,
+          "height": 568
+        },
+        {
+          "src": "media/golf-frames/hn2TPNRi63Q-2.webp",
+          "time": 23,
+          "label": "핵심 동작·비교 장면",
+          "width": 320,
+          "height": 568
+        }
+      ],
+      "evidence": "원본 메타데이터·표본 프레임·화면 문구와 확보한 자동자막/전사 대조. 음악·부정확 전사는 제외. 전체 연속 시청을 의미하지 않음."
+    },
+    {
+      "id": "pLHOif1wKf8",
+      "group": "impact-release",
+      "label": "드라이버",
+      "moments": [
+        {
+          "s": 0,
+          "label": "양손의 서로 다른 방향 비유"
+        },
+        {
+          "s": 14,
+          "label": "왼어깨 쪽으로 이어지는 피니시"
+        },
+        {
+          "s": 46,
+          "label": "강하게 모으지 않고 힘을 푸는 설명"
+        }
+      ],
+      "source": "https://www.youtube.com/watch?v=pLHOif1wKf8",
+      "frames": [
+        {
+          "src": "media/golf-frames/pLHOif1wKf8-1.webp",
+          "time": 17,
+          "label": "설명·준비 장면",
+          "width": 320,
+          "height": 568
+        },
+        {
+          "src": "media/golf-frames/pLHOif1wKf8-2.webp",
+          "time": 60,
+          "label": "핵심 동작·비교 장면",
+          "width": 320,
+          "height": 568
+        }
+      ],
+      "evidence": "원본 메타데이터·표본 프레임·화면 문구와 확보한 자동자막/전사 대조. 음악·부정확 전사는 제외. 전체 연속 시청을 의미하지 않음."
+    },
+    {
+      "id": "F51I7Xy2e_E",
+      "group": "follow-flow",
+      "label": "팔로우",
+      "moments": [
+        {
+          "s": 17,
+          "label": "몸이 나가며 팔이 좁아지는 비교"
+        },
+        {
+          "s": 31,
+          "label": "뒤로 눕기와 원래 축 유지 구분"
+        },
+        {
+          "s": 73,
+          "label": "어깨와 몸통 축의 통과 설명"
+        }
+      ],
+      "source": "https://www.youtube.com/watch?v=F51I7Xy2e_E",
+      "frames": [
+        {
+          "src": "media/golf-frames/F51I7Xy2e_E-1.webp",
+          "time": 24,
+          "label": "설명·준비 장면",
+          "width": 320,
+          "height": 568
+        },
+        {
+          "src": "media/golf-frames/F51I7Xy2e_E-2.webp",
+          "time": 80,
+          "label": "핵심 동작·비교 장면",
+          "width": 320,
+          "height": 568
+        }
+      ],
+      "evidence": "원본 메타데이터·표본 프레임·화면 문구와 확보한 자동자막/전사 대조. 음악·부정확 전사는 제외. 전체 연속 시청을 의미하지 않음."
+    },
+    {
+      "id": "QBQhga--HiQ",
+      "group": "follow-flow",
+      "label": "팔로우",
+      "moments": [
+        {
+          "s": 7,
+          "label": "왼손 한 손 시범"
+        },
+        {
+          "s": 15,
+          "label": "가슴 회전과 오른어깨의 연결"
+        }
+      ],
+      "source": "https://www.youtube.com/watch?v=QBQhga--HiQ",
+      "frames": [
+        {
+          "src": "media/golf-frames/QBQhga--HiQ-1.webp",
+          "time": 9,
+          "label": "설명·준비 장면",
+          "width": 320,
+          "height": 568
+        },
+        {
+          "src": "media/golf-frames/QBQhga--HiQ-2.webp",
+          "time": 33,
+          "label": "핵심 동작·비교 장면",
+          "width": 320,
+          "height": 568
+        }
+      ],
+      "evidence": "원본 메타데이터·표본 프레임·화면 문구와 확보한 자동자막/전사 대조. 음악·부정확 전사는 제외. 전체 연속 시청을 의미하지 않음."
+    },
+    {
+      "id": "onj2r42XXlg",
+      "group": "backswing-arm",
+      "label": "백스윙",
+      "moments": [
+        {
+          "s": 1,
+          "label": "왼팔 연결 준비"
+        },
+        {
+          "s": 3,
+          "label": "몸통 회전에 클럽이 따라오는 시범"
+        }
+      ],
+      "source": "https://www.youtube.com/watch?v=onj2r42XXlg",
+      "frames": [
+        {
+          "src": "media/golf-frames/onj2r42XXlg-1.webp",
+          "time": 2,
+          "label": "설명·준비 장면",
+          "width": 320,
+          "height": 568
+        },
+        {
+          "src": "media/golf-frames/onj2r42XXlg-2.webp",
+          "time": 5,
+          "label": "핵심 동작·비교 장면",
+          "width": 320,
+          "height": 568
+        }
+      ],
+      "evidence": "원본 메타데이터·표본 프레임·화면 문구와 확보한 자동자막/전사 대조. 음악·부정확 전사는 제외. 전체 연속 시청을 의미하지 않음."
+    },
+    {
+      "id": "sNrfcezqWEc",
+      "group": "downswing-path",
+      "label": "다운스윙",
+      "moments": [
+        {
+          "s": 0,
+          "label": "빠른 회전의 비교"
+        },
+        {
+          "s": 2,
+          "label": "멈춘 듯 클럽이 통과하는 시범"
+        }
+      ],
+      "source": "https://www.youtube.com/watch?v=sNrfcezqWEc",
+      "frames": [
+        {
+          "src": "media/golf-frames/sNrfcezqWEc-1.webp",
+          "time": 1,
+          "label": "설명·준비 장면",
+          "width": 320,
+          "height": 568
+        },
+        {
+          "src": "media/golf-frames/sNrfcezqWEc-2.webp",
+          "time": 4,
+          "label": "핵심 동작·비교 장면",
+          "width": 320,
+          "height": 568
+        }
+      ],
+      "evidence": "원본 메타데이터·표본 프레임·화면 문구와 확보한 자동자막/전사 대조. 음악·부정확 전사는 제외. 전체 연속 시청을 의미하지 않음."
+    },
+    {
+      "id": "wVjG6ScHrIA",
+      "group": "follow-flow",
+      "label": "드라이버",
+      "moments": [
+        {
+          "s": 1,
+          "label": "왼어깨가 들리는 미스 설명"
+        },
+        {
+          "s": 9,
+          "label": "왼어깨 힘을 빼는 개인 감각"
+        }
+      ],
+      "source": "https://www.youtube.com/watch?v=wVjG6ScHrIA",
+      "frames": [
+        {
+          "src": "media/golf-frames/wVjG6ScHrIA-1.webp",
+          "time": 6,
+          "label": "설명·준비 장면",
+          "width": 320,
+          "height": 568
+        },
+        {
+          "src": "media/golf-frames/wVjG6ScHrIA-2.webp",
+          "time": 23,
+          "label": "핵심 동작·비교 장면",
+          "width": 320,
+          "height": 568
+        }
+      ],
+      "evidence": "원본 메타데이터·표본 프레임·화면 문구와 확보한 자동자막/전사 대조. 음악·부정확 전사는 제외. 전체 연속 시청을 의미하지 않음."
+    },
+    {
+      "id": "DoMEbBovZLw",
+      "group": "common",
+      "label": "스윙 일반",
+      "moments": [
+        {
+          "s": 0,
+          "label": "X로 표시한 첫 시범"
+        },
+        {
+          "s": 8,
+          "label": "체크로 표시한 두 번째 시범"
+        }
+      ],
+      "source": "https://www.youtube.com/watch?v=DoMEbBovZLw",
+      "frames": [
+        {
+          "src": "media/golf-frames/DoMEbBovZLw-1.webp",
+          "time": 3,
+          "label": "설명·준비 장면",
+          "width": 320,
+          "height": 568
+        },
+        {
+          "src": "media/golf-frames/DoMEbBovZLw-2.webp",
+          "time": 10,
+          "label": "핵심 동작·비교 장면",
+          "width": 320,
+          "height": 568
+        }
+      ],
+      "evidence": "원본 메타데이터·표본 프레임·화면 문구와 확보한 자동자막/전사 대조. 음악·부정확 전사는 제외. 전체 연속 시청을 의미하지 않음."
+    },
+    {
+      "id": "YsEoW-Xznyc",
+      "group": "field",
+      "label": "실전",
+      "moments": [
+        {
+          "s": 3,
+          "label": "1·2시로 던지는 비교"
+        },
+        {
+          "s": 49,
+          "label": "왼어깨와 목 뒤 방향의 감각"
+        },
+        {
+          "s": 71,
+          "label": "손과 헤드가 몸에서 멀어지는 비교"
+        }
+      ],
+      "source": "https://www.youtube.com/watch?v=YsEoW-Xznyc",
+      "frames": [
+        {
+          "src": "media/golf-frames/YsEoW-Xznyc-1.webp",
+          "time": 28,
+          "label": "설명·준비 장면",
+          "width": 320,
+          "height": 568
+        },
+        {
+          "src": "media/golf-frames/YsEoW-Xznyc-2.webp",
+          "time": 58,
+          "label": "핵심 동작·비교 장면",
+          "width": 320,
+          "height": 568
+        }
+      ],
+      "evidence": "원본 메타데이터·표본 프레임·화면 문구와 확보한 자동자막/전사 대조. 음악·부정확 전사는 제외. 전체 연속 시청을 의미하지 않음."
+    },
+    {
+      "id": "dX4HpAAhS0E",
+      "group": "impact-release",
+      "label": "임팩트",
+      "moments": [
+        {
+          "s": 12,
+          "label": "왼손 한 손 하강 리허설"
+        },
+        {
+          "s": 36,
+          "label": "가슴 회전과 왼쪽 통과 연결"
+        }
+      ],
+      "source": "https://www.youtube.com/watch?v=dX4HpAAhS0E",
+      "frames": [
+        {
+          "src": "media/golf-frames/dX4HpAAhS0E-1.webp",
+          "time": 16,
+          "label": "설명·준비 장면",
+          "width": 320,
+          "height": 568
+        },
+        {
+          "src": "media/golf-frames/dX4HpAAhS0E-2.webp",
+          "time": 41,
+          "label": "핵심 동작·비교 장면",
+          "width": 320,
+          "height": 568
+        }
+      ],
+      "evidence": "원본 메타데이터·표본 프레임·화면 문구와 확보한 자동자막/전사 대조. 음악·부정확 전사는 제외. 전체 연속 시청을 의미하지 않음."
+    },
+    {
+      "id": "-supV-HaHRA",
+      "group": "field",
+      "label": "실전",
+      "moments": [
+        {
+          "s": 2,
+          "label": "고개와 손 위치의 준비"
+        },
+        {
+          "s": 18,
+          "label": "몸통 백스윙과 제자리 회전"
+        },
+        {
+          "s": 35,
+          "label": "손목과 오른팔 연결"
+        },
+        {
+          "s": 49,
+          "label": "왼쪽 지지와 하강 설명"
+        }
+      ],
+      "source": "https://www.youtube.com/watch?v=-supV-HaHRA",
+      "frames": [
+        {
+          "src": "media/golf-frames/-supV-HaHRA-1.webp",
+          "time": 4,
+          "label": "설명·준비 장면",
+          "width": 320,
+          "height": 568
+        },
+        {
+          "src": "media/golf-frames/-supV-HaHRA-2.webp",
+          "time": 52,
+          "label": "핵심 동작·비교 장면",
+          "width": 320,
+          "height": 568
+        }
+      ],
+      "evidence": "원본 메타데이터·표본 프레임·화면 문구와 확보한 자동자막/전사 대조. 음악·부정확 전사는 제외. 전체 연속 시청을 의미하지 않음."
+    },
+    {
+      "id": "bQ3uI8dJZXM",
+      "group": "field",
+      "label": "실전",
+      "moments": [
+        {
+          "s": 0,
+          "label": "공 위치와 셋업 표시"
+        },
+        {
+          "s": 10,
+          "label": "어깨·클럽 경로의 표시 비교"
+        }
+      ],
+      "source": "https://www.youtube.com/watch?v=bQ3uI8dJZXM",
+      "frames": [
+        {
+          "src": "media/golf-frames/bQ3uI8dJZXM-1.webp",
+          "time": 5,
+          "label": "설명·준비 장면",
+          "width": 320,
+          "height": 568
+        },
+        {
+          "src": "media/golf-frames/bQ3uI8dJZXM-2.webp",
+          "time": 18,
+          "label": "핵심 동작·비교 장면",
+          "width": 320,
+          "height": 568
+        }
+      ],
+      "evidence": "원본 메타데이터·표본 프레임·화면 문구와 확보한 자동자막/전사 대조. 음악·부정확 전사는 제외. 전체 연속 시청을 의미하지 않음."
+    },
+    {
+      "id": "QQD73f7SiOk",
+      "group": "field",
+      "label": "실전",
+      "moments": [
+        {
+          "s": 3,
+          "label": "어깨부터 손까지 힘을 빼는 설명"
+        },
+        {
+          "s": 12,
+          "label": "하체 체중 이동"
+        },
+        {
+          "s": 18,
+          "label": "골반과 하체 회전"
+        }
+      ],
+      "source": "https://www.youtube.com/watch?v=QQD73f7SiOk",
+      "frames": [
+        {
+          "src": "media/golf-frames/QQD73f7SiOk-1.webp",
+          "time": 7,
+          "label": "설명·준비 장면",
+          "width": 320,
+          "height": 568
+        },
+        {
+          "src": "media/golf-frames/QQD73f7SiOk-2.webp",
+          "time": 22,
+          "label": "핵심 동작·비교 장면",
+          "width": 320,
+          "height": 568
+        }
+      ],
+      "evidence": "원본 메타데이터·표본 프레임·화면 문구와 확보한 자동자막/전사 대조. 음악·부정확 전사는 제외. 전체 연속 시청을 의미하지 않음."
+    },
+    {
+      "id": "tiktok-7713422263621537044",
+      "group": "common",
+      "label": "스윙 일반",
+      "moments": [
+        {
+          "s": 0,
+          "label": "팔과 손의 하강 감각"
+        },
+        {
+          "s": 11,
+          "label": "탑에서 한 박자 쉬는 감각"
+        },
+        {
+          "s": 18,
+          "label": "드로우와 오른손 감각"
+        },
+        {
+          "s": 25,
+          "label": "손을 내리고 회전하는 순서"
+        },
+        {
+          "s": 33,
+          "label": "드라이버 머리 위치 설명"
+        },
+        {
+          "s": 42,
+          "label": "왼발과 피니시 감각"
+        },
+        {
+          "s": 51,
+          "label": "체중 이동의 비교"
+        },
+        {
+          "s": 54,
+          "label": "손을 주머니 쪽으로 내리는 감각"
+        }
+      ],
+      "source": "https://www.tiktok.com/@user3184554382290/video/7713422263621537044",
+      "frames": [
+        {
+          "src": "media/golf-frames/tiktok-7713422263621537044-1.webp",
+          "time": 3,
+          "label": "설명·준비 장면",
+          "width": 320,
+          "height": 568
+        },
+        {
+          "src": "media/golf-frames/tiktok-7713422263621537044-2.webp",
+          "time": 54,
+          "label": "핵심 동작·비교 장면",
+          "width": 320,
+          "height": 568
+        }
+      ],
+      "evidence": "원본 메타데이터·표본 프레임·화면 문구와 확보한 자동자막/전사 대조. 음악·부정확 전사는 제외. 전체 연속 시청을 의미하지 않음."
+    }
+  ],
+  "limitations": [
+    "중복 링크2건을 합치고 기존2편의 ID·등록 이력을 보존했습니다.",
+    "자막·표본 프레임·원음 전사의 범위에서 대조했으며 전체 연속 시청은 아닙니다."
+  ],
+  "playbackChecks": [
+    {
+      "id": "siOLF81OoyE",
+      "seconds": 150,
+      "displayed": "2:30",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "siOLF81OoyE",
+      "seconds": 204,
+      "displayed": "3:24",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "siOLF81OoyE",
+      "seconds": 230,
+      "displayed": "3:50",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "siOLF81OoyE",
+      "seconds": 850,
+      "displayed": "14:10",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "onj2r42XXlg",
+      "seconds": 1,
+      "displayed": "0:01",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "onj2r42XXlg",
+      "seconds": 3,
+      "displayed": "0:03",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "Aj1UEMYPxBg",
+      "seconds": 20,
+      "displayed": "0:20",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "Aj1UEMYPxBg",
+      "seconds": 40,
+      "displayed": "0:40",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "NRnKLEgrhJo",
+      "seconds": 5,
+      "displayed": "0:05",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "NRnKLEgrhJo",
+      "seconds": 11,
+      "displayed": "0:11",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "bi497i7aP0k",
+      "seconds": 1,
+      "displayed": "0:01",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "bi497i7aP0k",
+      "seconds": 7,
+      "displayed": "0:07",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "nubB-U_cuLo",
+      "seconds": 2,
+      "displayed": "0:02",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "nubB-U_cuLo",
+      "seconds": 5,
+      "displayed": "0:05",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "hn2TPNRi63Q",
+      "seconds": 9,
+      "displayed": "0:09",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "hn2TPNRi63Q",
+      "seconds": 18,
+      "displayed": "0:18",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "sNrfcezqWEc",
+      "seconds": 0,
+      "displayed": "0:00",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "sNrfcezqWEc",
+      "seconds": 2,
+      "displayed": "0:02",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "aF_esT6yx-Q",
+      "seconds": 35,
+      "displayed": "0:35",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "aF_esT6yx-Q",
+      "seconds": 106,
+      "displayed": "1:46",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "aF_esT6yx-Q",
+      "seconds": 133,
+      "displayed": "2:13",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "JJpz7gQR0gE",
+      "seconds": 0,
+      "displayed": "0:00",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "JJpz7gQR0gE",
+      "seconds": 9,
+      "displayed": "0:09",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "aVTjDb-XawM",
+      "seconds": 0,
+      "displayed": "0:00",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "aVTjDb-XawM",
+      "seconds": 5,
+      "displayed": "0:05",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "K3BBbYzG-WY",
+      "seconds": 14,
+      "displayed": "0:14",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "K3BBbYzG-WY",
+      "seconds": 45,
+      "displayed": "0:45",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "pLHOif1wKf8",
+      "seconds": 0,
+      "displayed": "0:00",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "pLHOif1wKf8",
+      "seconds": 14,
+      "displayed": "0:14",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "pLHOif1wKf8",
+      "seconds": 46,
+      "displayed": "0:46",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "dX4HpAAhS0E",
+      "seconds": 12,
+      "displayed": "0:12",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "dX4HpAAhS0E",
+      "seconds": 36,
+      "displayed": "0:36",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "F51I7Xy2e_E",
+      "seconds": 17,
+      "displayed": "0:17",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "F51I7Xy2e_E",
+      "seconds": 31,
+      "displayed": "0:31",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "F51I7Xy2e_E",
+      "seconds": 73,
+      "displayed": "1:13",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "QBQhga--HiQ",
+      "seconds": 7,
+      "displayed": "0:07",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "QBQhga--HiQ",
+      "seconds": 15,
+      "displayed": "0:15",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "wVjG6ScHrIA",
+      "seconds": 1,
+      "displayed": "0:01",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "wVjG6ScHrIA",
+      "seconds": 9,
+      "displayed": "0:09",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "DvP1-Gp5kt8",
+      "seconds": 0,
+      "displayed": "0:00",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "DvP1-Gp5kt8",
+      "seconds": 28,
+      "displayed": "0:28",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "DvP1-Gp5kt8",
+      "seconds": 43,
+      "displayed": "0:43",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "gaoYU2-Lon0",
+      "seconds": 152,
+      "displayed": "2:32",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "gaoYU2-Lon0",
+      "seconds": 259,
+      "displayed": "4:19",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "gaoYU2-Lon0",
+      "seconds": 633,
+      "displayed": "10:33",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "gaoYU2-Lon0",
+      "seconds": 932,
+      "displayed": "15:32",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "gaoYU2-Lon0",
+      "seconds": 1226,
+      "displayed": "20:26",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "DoMEbBovZLw",
+      "seconds": 0,
+      "displayed": "0:00",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "DoMEbBovZLw",
+      "seconds": 8,
+      "displayed": "0:08",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "YsEoW-Xznyc",
+      "seconds": 3,
+      "displayed": "0:03",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "YsEoW-Xznyc",
+      "seconds": 49,
+      "displayed": "0:49",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "YsEoW-Xznyc",
+      "seconds": 71,
+      "displayed": "1:11",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "-supV-HaHRA",
+      "seconds": 2,
+      "displayed": "0:02",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "-supV-HaHRA",
+      "seconds": 18,
+      "displayed": "0:18",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "-supV-HaHRA",
+      "seconds": 35,
+      "displayed": "0:35",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "-supV-HaHRA",
+      "seconds": 49,
+      "displayed": "0:49",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "bQ3uI8dJZXM",
+      "seconds": 0,
+      "displayed": "0:00",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "bQ3uI8dJZXM",
+      "seconds": 10,
+      "displayed": "0:10",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "QQD73f7SiOk",
+      "seconds": 3,
+      "displayed": "0:03",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "QQD73f7SiOk",
+      "seconds": 12,
+      "displayed": "0:12",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "QQD73f7SiOk",
+      "seconds": 18,
+      "displayed": "0:18",
+      "method": "native-browser-preview-link-click",
+      "mainVideoIdMatched": true,
+      "playerTimeMatched": true
+    },
+    {
+      "id": "tiktok-7713422263621537044",
+      "seconds": 0,
+      "actualTime": 0,
+      "paused": true,
+      "ready": true,
+      "method": "native-browser-preview-link-click-saved-player",
+      "playerTimeMatched": true
+    },
+    {
+      "id": "tiktok-7713422263621537044",
+      "seconds": 11,
+      "actualTime": 11,
+      "paused": true,
+      "ready": true,
+      "method": "native-browser-preview-link-click-saved-player",
+      "playerTimeMatched": true
+    },
+    {
+      "id": "tiktok-7713422263621537044",
+      "seconds": 18,
+      "actualTime": 18,
+      "paused": true,
+      "ready": true,
+      "method": "native-browser-preview-link-click-saved-player",
+      "playerTimeMatched": true
+    },
+    {
+      "id": "tiktok-7713422263621537044",
+      "seconds": 25,
+      "actualTime": 25,
+      "paused": true,
+      "ready": true,
+      "method": "native-browser-preview-link-click-saved-player",
+      "playerTimeMatched": true
+    },
+    {
+      "id": "tiktok-7713422263621537044",
+      "seconds": 33,
+      "actualTime": 33,
+      "paused": true,
+      "ready": true,
+      "method": "native-browser-preview-link-click-saved-player",
+      "playerTimeMatched": true
+    },
+    {
+      "id": "tiktok-7713422263621537044",
+      "seconds": 42,
+      "actualTime": 42,
+      "paused": true,
+      "ready": true,
+      "method": "native-browser-preview-link-click-saved-player",
+      "playerTimeMatched": true
+    },
+    {
+      "id": "tiktok-7713422263621537044",
+      "seconds": 51,
+      "actualTime": 51,
+      "paused": true,
+      "ready": true,
+      "method": "native-browser-preview-link-click-saved-player",
+      "playerTimeMatched": true
+    },
+    {
+      "id": "tiktok-7713422263621537044",
+      "seconds": 54,
+      "actualTime": 54,
+      "paused": true,
+      "ready": true,
+      "method": "native-browser-preview-link-click-saved-player",
+      "playerTimeMatched": true
+    }
+  ]
+}

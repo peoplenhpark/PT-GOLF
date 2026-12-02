@@ -7,7 +7,10 @@ const dest = path.join(root, '_site');
 const context = {};
 vm.runInNewContext(fs.readFileSync(path.join(root, 'release-assets.js'), 'utf8'), context);
 const release = context.PTGolfRelease;
-const files = new Set([...release.shell, ...Object.values(release.exercises).flat(), 'sw.js', 'release.json',
+const golfContext={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,'js/golf-data.js'),'utf8'),golfContext);
+const savedVideos=golfContext.window.GolfContent.videos.map(v=>v.localSource).filter(Boolean);
+for(const file of savedVideos)if(!/^media\/golf-videos\/[A-Za-z0-9_-]+\.mp4$/.test(file))throw new Error('Invalid saved video path');
+const files = new Set(['media/golf-videos/player.html', ...savedVideos, ...release.shell, ...Object.values(release.exercises).flat(), 'sw.js', 'release.json',
   ...fs.readdirSync(path.join(root,'media/golf-frames')).filter(f=>f.endsWith('.webp')).map(f=>'media/golf-frames/'+f),
   'samples/pushdown-3d/index.html', ...fs.readdirSync(path.join(root, 'media/golf3d')).filter(f=>f.endsWith('.html')).map(f=>'media/golf3d/'+f)]);
 fs.mkdirSync(dest, { recursive: true });
