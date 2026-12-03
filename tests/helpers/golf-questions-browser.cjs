@@ -29,7 +29,7 @@ module.exports=async(browser,base)=>{
   // Optional one-field question needs no club, result, or daily focus selection.
   await p.goto(base+'#golf/now');await p.locator('.g-question-shortcut>a').click();const form=p.locator('[data-g-form=question]');await form.waitFor();assert.equal(await form.locator('textarea,input,select').count(),1);await form.locator('textarea').fill('작은 피니시에서 힘 빼는 방법은?');await p.reload();await form.waitFor();assert.equal(await form.locator('textarea').inputValue(),'작은 피니시에서 힘 빼는 방법은?');
   await p.evaluate(()=>{window.__set=Storage.prototype.setItem;Storage.prototype.setItem=function(k,v){if(k==='ptgolf_learning_v1')throw Error('full');return window.__set.call(this,k,v);};});await form.locator('button').click();assert.equal(await form.locator('textarea').inputValue(),'작은 피니시에서 힘 빼는 방법은?');assert.equal(await p.evaluate(()=>JSON.parse(localStorage.getItem('ptgolf_learning_v1')).questions.length),1);await p.evaluate(()=>{Storage.prototype.setItem=window.__set;});
-  await form.locator('button').click();await p.locator('.g-lesson-anchor').waitFor();assert.equal(await p.evaluate(()=>JSON.parse(localStorage.getItem('ptgolf_learning_v1')).questions.length),2);
+  await form.locator('button').click();await p.locator('.g-summary-list').waitFor();assert.equal(await p.evaluate(()=>JSON.parse(localStorage.getItem('ptgolf_learning_v1')).questions.length),2);
   await p.goto(base+'#golf/now');await p.locator('.g-question-shortcut summary').click();assert.match(await p.locator('.g-question-shortcut').innerText(),/작은 피니시/);
   assert.equal(await p.evaluate(()=>localStorage.getItem(Persistence.KEYS.coaching)),saved.ptgolf_coaching_v1);
   // Past answers remain editable and searchable even though daily entry is gone.

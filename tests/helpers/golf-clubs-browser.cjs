@@ -31,9 +31,9 @@ module.exports=async(browser,base,screenshot)=>{
   for(const theme of ['light','dark'])for(const width of [320,390,768]){
    await p.setViewportSize({width,height:844});await p.evaluate(t=>document.documentElement.setAttribute('data-theme',t),theme);assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
   }
-  await p.goto(base+'#golf/videos?golfClub=unknown');await p.locator('.g-club-filters').waitFor();assert.equal(await p.locator('.g-mini-detail').count(),counts.unknown);
+  await p.goto(base+'#golf/group/all?golfClub=unknown');await p.locator('.g-club-filters').waitFor();assert.equal(await p.locator('.g-mini-detail').count(),counts.unknown);
   assert.equal(await p.locator('.g-solo-card .g-mini-detail[href*="2tam4sbJQtM"]').count(),0);
-  await p.goto(base+'#golf/videos?golfClub=iron');await p.locator('.g-club-filters').waitFor();assert.equal(await p.locator('.g-mini-detail').count(),counts.iron);
+  await p.goto(base+'#golf/group/all?golfClub=iron');await p.locator('.g-club-filters').waitFor();assert.equal(await p.locator('.g-mini-detail').count(),counts.iron);
   assert.equal(await p.locator('.g-solo-card .g-mini-detail').first().getAttribute('href'),'#golf/videos/2tam4sbJQtM?golfClub=iron');
   await p.goto(base+'#golf/group/backswing');await p.locator('.g-club-filters').waitFor();assert.equal(await p.locator('.g-solo-card .g-mini-detail').first().getAttribute('href'),'#golf/videos/2tam4sbJQtM');
   if(screenshot){await p.setViewportSize({width:390,height:844});await p.evaluate(()=>document.documentElement.setAttribute('data-theme','light'));await p.screenshot({path:screenshot});}

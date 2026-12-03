@@ -41,16 +41,7 @@ criterionVideo.addedAt=new Date(latest).toISOString();criterionVideo.publishedAt
 assert(c.recentVideos(latest).some(v=>v.id===criterionVideo.id),'recent registration includes an older YouTube publication');
 criterionVideo.addedAt=savedAddedAt;criterionVideo.publishedAt=savedPublishedAt;
 vm.runInContext(`Date.now=()=>${latest+8*86400000}`,s.ctx);
-hub.render({golfTab:'videos'},s.api);
-assert(s.app.innerHTML.includes('7일 · 0편'));
-assert(s.app.innerHTML.includes('앱 등록일 기준'));
-assert(s.app.innerHTML.includes('최근 등록'));
-assert(s.app.innerHTML.includes('최근 등록 영상이 없습니다'));
-assert(!s.app.innerHTML.includes('아래 주제별 목록에도 표시됩니다'));
-assert(!s.app.innerHTML.includes('메모·레슨·집중 항목은 이 기기에 저장됩니다'));
-assert(!s.app.innerHTML.includes('g-mini-evidence'));
-assert.equal((s.app.innerHTML.match(/class="g-video-card g-video-mini"/g)||[]).length,6);
-assert.equal((s.app.innerHTML.match(/class="g-mini-takeaway"/g)||[]).length,6);
+hub.render({golfTab:'videos',golfGroup:'recent'},s.api);assert(s.app.innerHTML.includes('7일 · 0편'));assert(s.app.innerHTML.includes('최근 등록 영상이 없습니다'));assert(!s.app.innerHTML.includes('g-mini-evidence'));assert.equal((s.app.innerHTML.match(/class="g-video-card g-video-mini"/g)||[]).length,0);
 for (const note of seed.exercises.filter(x=>x.part==='golf')) {
   const related = c.relatedFor(note);
   assert(related.length>0&&related.length<=5);
@@ -97,7 +88,7 @@ hub.render({golfTab:'videos',golfId:'9YWDNMyTQy4'},s.api);
 for(const text of Object.values(editForm.values))assert(s.app.innerHTML.includes(text));
 assert(hub.searchRecords('내가 정리한 영상 이름').some(item=>item.id==='9YWDNMyTQy4'));
 hub.render({golfTab:'notes'},s.api);
-assert.equal((s.app.innerHTML.match(/class="g-note-summary"/g)||[]).length,4);
+assert.equal((s.app.innerHTML.match(/class="g-summary-row"/g)||[]).length,10);
 assert(s.app.innerHTML.includes('개인 연습 감각'));
 const searchForm={dataset:{gForm:'search'},values:{q:'드라이버'}};
 s.handlers.submit({target:{closest:()=>searchForm},preventDefault:()=>{}});
