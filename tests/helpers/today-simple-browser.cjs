@@ -14,7 +14,7 @@ module.exports=async(browser,base)=>{
    await p.locator('.exercise-quicknav>summary').click();const panel=await p.locator('.exercise-quickpanel').boundingBox(),bar=await p.locator('.tabbar').boundingBox();assert(panel.y>=0&&panel.y+panel.height<=bar.y);await p.keyboard.press('Escape');assert.equal(await p.locator('.exercise-quicknav').getAttribute('open'),null);
   }
   await p.locator('.exercise-quicknav>summary').click();await p.locator('.exercise-quickpanel a[href="#ht?cat=all&start=library"]').click();await p.locator('#ht-library-title').waitFor();assert.equal(await p.locator('.ht-materials').count(),1);assert.equal(await p.locator('#ht-routine').count(),0);assert.equal(await p.locator('.pt-exercise-grid .ex').count(),63);await p.reload();assert.equal(await p.locator('.ht-materials').count(),1);
-  await p.goto(base+'#golf/videos');await p.locator('.g-summary-list').waitFor();assert.equal(await p.locator('.g-summary-row').count(),263);assert.equal(await p.locator('.g-summary-page img').count(),0);
+  await p.goto(base+'#golf/videos');await p.locator('.g-summary-list').waitFor();assert.equal(await p.locator('.g-summary-row').count(),272);assert.equal(await p.locator('.g-summary-page img').count(),0);
   assert.equal(await p.evaluate(()=>localStorage.getItem(Persistence.KEYS.overlay)),before);assert.deepEqual(await p.evaluate(()=>{const q=TrainingQuestions.collect();return [q.rows.length,q.deferred.length];}),[0,8]);assert.deepEqual(errors,[]);
   console.log('PASS: today/HT shared routine, rest days, folded duplicate guidance/library/recent videos, direct/reloaded library links, 320/390/430px themes, menu keyboard dismissal, preserved memo and 0 active / 8 deferred.');
  }finally{await c.close();}

@@ -3731,6 +3731,195 @@
           "label": "손을 주머니 쪽으로 내리는 감각"
         }
       ]
+    },
+    {
+      "id": "SMqQWPzSoIo",
+      "source": "https://www.youtube.com/watch?v=SMqQWPzSoIo",
+      "message": "가슴 높이 수평 스윙을 어드레스로 잇고, 높은 티의 작은 스윙과 원래 티 높이를 비교합니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-04",
+      "moments": [
+        {
+          "s": 18,
+          "label": "가슴 높이에서 옆으로 휘두르기"
+        },
+        {
+          "s": 29,
+          "label": "어드레스에서도 같은 회전 감각"
+        },
+        {
+          "s": 44,
+          "label": "티 높이를 바꾼 작은 스윙"
+        }
+      ]
+    },
+    {
+      "id": "d3X_U3shoh0",
+      "source": "https://www.youtube.com/watch?v=d3X_U3shoh0",
+      "message": "어깨를 밀어 축이 흔들리는 시범과, 백스윙의 오른쪽 열기·다운스윙의 왼쪽 열기를 비교합니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-04",
+      "moments": [
+        {
+          "s": 18,
+          "label": "어깨를 밀며 축이 흔들리는 비교"
+        },
+        {
+          "s": 40,
+          "label": "백스윙에서 오른쪽 열기"
+        },
+        {
+          "s": 51,
+          "label": "다운스윙에서 왼쪽 열기"
+        }
+      ]
+    },
+    {
+      "id": "Qzii1CBAabU",
+      "source": "https://www.youtube.com/watch?v=Qzii1CBAabU",
+      "message": "팔만 쓰는 부분 스윙에서 하체를 더하고, 왼발을 밟으며 지면을 차는 연습으로 이어갑니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-04",
+      "moments": [
+        {
+          "s": 0,
+          "label": "팔만으로 부분 스윙"
+        },
+        {
+          "s": 7,
+          "label": "하체를 함께 사용"
+        },
+        {
+          "s": 16,
+          "label": "왼발을 밟으며 지면을 차는 연습"
+        }
+      ]
+    },
+    {
+      "id": "bOLPELc8VH4",
+      "source": "https://www.youtube.com/watch?v=bOLPELc8VH4",
+      "message": "하체 과고정·왼팔 억지 펴기를 줄이고, 턱과 어깨를 억지로 고정하지 않는 감각을 나눠 봅니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-04",
+      "moments": [
+        {
+          "s": 3,
+          "label": "왼무릎과 골반의 자연스러운 움직임"
+        },
+        {
+          "s": 28,
+          "label": "왼팔을 억지로 펴지 않는 여유"
+        },
+        {
+          "s": 53,
+          "label": "턱·어깨 고정을 줄이는 감각"
+        }
+      ]
+    },
+    {
+      "id": "2l_chWfrXD4",
+      "source": "https://www.youtube.com/watch?v=2l_chWfrXD4",
+      "message": "드라이버 시범과 제작자 설명에서 오른팔의 급한 접힘과 클럽의 과도한 안쪽 진입을 확인합니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-04",
+      "moments": [
+        {
+          "s": 0,
+          "label": "오른팔·클럽 경로의 짧은 백스윙 시범"
+        }
+      ]
+    },
+    {
+      "id": "66UT75CU2SQ",
+      "source": "https://www.youtube.com/watch?v=66UT75CU2SQ",
+      "message": "7번 아이언의 공·손 위치, 백스윙, 왼발 전환과 손목 이완을 순서대로 복습합니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-04",
+      "moments": [
+        {
+          "s": 0,
+          "label": "7번 아이언의 공·손 위치"
+        },
+        {
+          "s": 10,
+          "label": "체중과 삼각형의 테이크어웨이"
+        },
+        {
+          "s": 17,
+          "label": "오른손목·팔꿈치의 백스윙"
+        },
+        {
+          "s": 29,
+          "label": "왼발 전환과 골반 공간"
+        },
+        {
+          "s": 44,
+          "label": "핸드퍼스트·다운블로 설명"
+        },
+        {
+          "s": 53,
+          "label": "그립과 손목 이완·릴리즈"
+        }
+      ]
+    },
+    {
+      "id": "Qzt7lZ7qE5k",
+      "source": "https://www.youtube.com/watch?v=Qzt7lZ7qE5k",
+      "message": "왼손으로 오른어깨를 잡고 오른팔 회전으로 헤드를 보내는 시범을 하체 회전과 연결합니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-04",
+      "moments": [
+        {
+          "s": 10,
+          "label": "오른어깨를 잡은 한 팔 연습"
+        },
+        {
+          "s": 24,
+          "label": "손목 대신 오른팔의 옆 회전"
+        },
+        {
+          "s": 40,
+          "label": "하체 회전을 더한 연결"
+        }
+      ]
+    },
+    {
+      "id": "yNo4jjeNQY4",
+      "source": "https://www.youtube.com/watch?v=yNo4jjeNQY4",
+      "message": "어깨 긴장 완화, 헤드 무게를 느끼는 하강, 왼쪽 체중 전환을 세 가지로 나눠 비교합니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-04",
+      "moments": [
+        {
+          "s": 0,
+          "label": "어깨를 올렸다 내리고 부드럽게 회전"
+        },
+        {
+          "s": 20,
+          "label": "헤드 무게와 중력의 하강 감각"
+        },
+        {
+          "s": 43,
+          "label": "왼쪽 체중 전환과 골반 열기"
+        }
+      ]
+    },
+    {
+      "id": "6eGRH2h32tc",
+      "source": "https://www.youtube.com/watch?v=6eGRH2h32tc",
+      "message": "팔로 직접 공을 맞추려는 의도를 줄이고, 팔 힘을 뺀 채 몸 회전에 따라 휘둘리는 감각을 봅니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-04",
+      "moments": [
+        {
+          "s": 15,
+          "label": "직접 맞추려는 의도를 줄이기"
+        },
+        {
+          "s": 28,
+          "label": "팔을 두고 몸 회전으로 휘두르는 연습"
+        }
+      ]
     }
   ],
   "updatedAt": "2026-11-05"
