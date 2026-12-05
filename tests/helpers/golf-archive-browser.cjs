@@ -16,7 +16,7 @@ module.exports=async(browser,base,screenshot)=>{
   await p.locator('[data-g=archive-filter]').click();assert(p.url().includes('golfArchive=only'));assert.equal(await p.locator('.g-key-row').count(),1);assert.equal(await p.locator('[data-video-id="TYq-Fge2LSA"] .g-archive-badge').innerText(),'보관');
   await p.locator('[data-g-club=both]').click();assert(p.url().includes('golfArchive=only'));await p.reload();await p.locator('[data-video-id="TYq-Fge2LSA"]').waitFor();
   await p.locator('[data-video-id="TYq-Fge2LSA"] .g-key-row-head a').click();await p.locator('#g-video-memo').waitFor();assert(p.url().includes('golfArchive=only'));await p.locator('[data-g=archive-video]').click();assert.equal(await p.locator('[data-g=archive-video]').getAttribute('aria-pressed'),'false');
-  await p.goto(base+'#golf/video-favorites');await p.locator('.g-video-mini').waitFor();assert.equal(await p.locator('.g-video-mini').count(),1);
+  await p.goto(base+'#golf/video-favorites');await p.locator('.g-summary-row').waitFor();assert.equal(await p.locator('.g-summary-row').count(),1);
   // A second tab can save a draft without undoing a concurrently changed archive flag.
   const second=await context.newPage();await second.goto(base+'#golf/videos/TYq-Fge2LSA');await second.locator('#g-video-memo').fill('다른 탭의 메모');await second.waitForTimeout(250);
   await p.goto(base+'#golf/videos/TYq-Fge2LSA');await p.locator('[data-g=archive-video]').click();await second.waitForTimeout(100);await second.locator('[data-g-form=video] button').click();
@@ -24,7 +24,7 @@ module.exports=async(browser,base,screenshot)=>{
   for(const id of ['hxXJnJRKKcE','2tam4sbJQtM','aaOw2sdp-io','z9lAaO2IefM']){await p.goto(base+'#golf/videos/'+id);await p.locator('[data-g=archive-video]').click();}
   await p.goto(base+'#golf/now');await p.locator('.g-final-lesson-practice').waitFor();assert.equal(await p.locator('.g-daily-pin,.g-stage-practice').count(),0);assert.equal(await p.locator('.g-final-practice-steps li').count(),4);assert.equal(await p.locator('.g-final-lesson-practice a[href="#golf/videos/2tam4sbJQtM"]').count(),0);
   await p.goto(base+'#golf/lessons/lesson_20261005_first');await p.locator('.g-lesson-videos').waitFor();assert(await p.locator('.g-lesson-videos a[href="#golf/videos/aaOw2sdp-io"]').count());assert(await p.locator('.g-lesson-videos .g-archive-badge').count());
-  await p.goto(base+'#golf/field');await p.locator('#g-field-title').waitFor();await p.locator('.g-summary-tools>summary').click();assert.equal(await p.locator('.g-mini-detail[href*="z9lAaO2IefM"]').count(),0);await p.locator('[data-g=archive-filter]').click();assert.equal(await p.locator('[data-video-id="z9lAaO2IefM"]').count(),1);
+  await p.goto(base+'#golf/field');await p.locator('#g-field-title').waitFor();await p.locator('.g-summary-tools>summary').click();assert.equal(await p.locator('.g-summary-detail[href*="z9lAaO2IefM"]').count(),0);await p.locator('[data-g=archive-filter]').click();assert.equal(await p.locator('[data-video-id="z9lAaO2IefM"]').count(),1);
   assert.equal(await p.locator('.g-key-row').count(),5);assert.equal(await p.locator('.g-frame').count(),0);
   await p.locator('[data-video-id="z9lAaO2IefM"] [data-g=restore-archived-video]').click();assert.equal(await p.locator('.g-key-row').count(),4);assert.equal(await p.locator('[data-video-id="z9lAaO2IefM"]').count(),0);
   assert.equal(await p.evaluate(()=>JSON.parse(localStorage.getItem('ptgolf_learning_v1')).videoNotes.z9lAaO2IefM.archived),false);

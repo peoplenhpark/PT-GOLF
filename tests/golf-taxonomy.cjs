@@ -25,15 +25,15 @@ for(const p of ['js/golf-practice.js','js/golf-frames.js','js/golf.js'])vm.runIn
 const hub=ctx.window.GolfHub,app={innerHTML:'',querySelector:()=>null},api={app,tabbar:()=>'',exRow:()=>''};
 for(const s of c.videoSections){
  hub.render({golfTab:'videos',golfGroup:s.id},api);
- assert.equal((app.innerHTML.match(/class="g-representative-label"/g)||[]).length,3);
+ assert.equal((app.innerHTML.match(/class="g-category-guide"/g)||[]).length,3);
  assert.equal((app.innerHTML.match(/class="g-practice-focus"/g)||[]).length,s.id==='backswing'?3:0);
  assert.equal((app.innerHTML.match(/class="g-practice-cue"/g)||[]).length,s.id==='backswing'?0:3);
  assert(!app.innerHTML.includes('<details class="g-practice-guide"'));
  for(const g of s.groups){hub.render({golfTab:'videos',golfGroup:g},api);assert(app.innerHTML.includes('확인 3가지')||app.innerHTML.includes('확인할 세 가지'));}
 }
 hub.render({golfTab:'videos',golfGroup:'backswing-top'},api);assert(app.innerHTML.indexOf('g-group-backswing-setup')>0);
-assert.equal(app.innerHTML.match(/class="g-mini-detail" href="#golf\/videos\/([^"]+)"/)[1],'2tam4sbJQtM');
-for(const [tag,count] of [['백스윙 시 몸통 회전',8],['백스윙 시 오른팔 위치',4]]){hub.render({golfTab:'topic',golfId:tag},api);assert.equal((app.innerHTML.match(/class="g-mini-detail"/g)||[]).length,count);}
+assert.equal(app.innerHTML.match(/class="g-summary-detail" href="#golf\/videos\/([^"]+)"/)[1],'2tam4sbJQtM');
+for(const [tag,count] of [['백스윙 시 몸통 회전',8],['백스윙 시 오른팔 위치',4]]){hub.render({golfTab:'topic',golfId:tag},api);assert.equal((app.innerHTML.match(/class="g-summary-detail"/g)||[]).length,count);}
 hidden.add('2tam4sbJQtM');hub.render({golfTab:'videos',golfGroup:'backswing'},api);
 assert(!app.innerHTML.includes('href="#golf/videos/2tam4sbJQtM"'));assert.equal(hub.pinnedPractice(),'');
 assert(hub.stagePractice().includes('#golf/group/follow-through'));
@@ -46,8 +46,8 @@ for(const id of ['U4nn7s20ACc','cQiwXcbWZc4']){
 }
 const shared=c.videos.find(v=>v.id==='dBsZdo7VEAA');assert.equal(c.videoGroupFor(shared).id,'common');assert.equal(shared.classificationReview.status,'common');
 assert.deepEqual(Array.from(shared.sharedSections),['impact','follow-through']);
-for(const selected of ['common','all']){hub.render({golfTab:'videos',golfGroup:selected},api);assert.equal((app.innerHTML.match(/class="g-mini-detail" href="#golf\/videos\/dBsZdo7VEAA"/g)||[]).length,1);}
-for(const selected of ['impact','follow-through','impact-release','follow-flow']){hub.render({golfTab:'videos',golfGroup:selected},api);assert(app.innerHTML.includes('class="g-shared-references"'));assert(app.innerHTML.includes('href="#golf/videos/dBsZdo7VEAA"'));assert(!app.innerHTML.includes('class="g-mini-detail" href="#golf/videos/dBsZdo7VEAA"'));}
+for(const selected of ['common','all']){hub.render({golfTab:'videos',golfGroup:selected},api);assert.equal((app.innerHTML.match(/class="g-summary-detail" href="#golf\/videos\/dBsZdo7VEAA"/g)||[]).length,1);}
+for(const selected of ['impact','follow-through','impact-release','follow-flow']){hub.render({golfTab:'videos',golfGroup:selected},api);assert(app.innerHTML.includes('class="g-shared-references"'));assert(app.innerHTML.includes('href="#golf/videos/dBsZdo7VEAA"'));assert.equal((app.innerHTML.match(/data-summary-id="dBsZdo7VEAA"/g)||[]).length,1);assert(!app.innerHTML.includes('<img'));}
 hub.render({golfTab:'videos',golfGroup:'backswing'},api);assert(app.innerHTML.includes('href="#golf/videos/j1USTUwFnRI"'));assert(!app.innerHTML.includes('href="#golf/videos/dBsZdo7VEAA"'));
 hub.render({golfTab:'videos',golfGroup:'review'},api);assert(app.innerHTML.includes('현재 미분류 영상이 없습니다.'));assert(!app.innerHTML.includes('>미분류 0편'));
 hidden.add(shared.id);hub.render({golfTab:'videos',golfGroup:'impact'},api);assert(!app.innerHTML.includes('href="#golf/videos/dBsZdo7VEAA"'));assert(!app.innerHTML.includes('>공통 0편'));hidden.delete(shared.id);

@@ -64,16 +64,16 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   await page.locator('#search-input').fill('회귀 검사');
   await page.locator('.search-result').first().waitFor();await page.reload();await page.locator('#search-input').waitFor();assert.equal(await page.locator('#search-input').inputValue(),'회귀 검사');
   await page.locator('.search-result').first().click();await page.locator('.d-title').waitFor();await page.locator('#history-back').click();await page.locator('#search-input').waitFor();assert.equal(await page.locator('#search-input').inputValue(),'회귀 검사');
-  await page.locator('[data-nav=golf]').click();await page.locator('.coach-tabs').waitFor();assert.match(page.url(),/#golf\/now/);await page.goto(base+'#golf/lessons');await page.locator('.g-summary-list').waitFor();await page.locator('.g-tabs a[href="#golf/videos"]').click();await page.locator('.g-summary-list').waitFor();assert.equal(await page.locator('.g-summary-row').count(),272);assert.equal(await page.locator('.g-summary-page img').count(),0);await page.goto(base+'#golf/group/recent');await page.locator('.g-video-grid:visible').first().waitFor();
-  assert((await page.locator('.g-mini-takeaway').count())>0,'golf list shows practical takeaways');
-  assert.equal(await page.locator('.g-mini-takeaway').first().evaluate(el=>!!el.textContent.trim()),true);
+  await page.locator('[data-nav=golf]').click();await page.locator('.coach-tabs').waitFor();assert.match(page.url(),/#golf\/now/);await page.goto(base+'#golf/lessons');await page.locator('.g-summary-list').waitFor();await page.locator('.g-tabs a[href="#golf/videos"]').click();await page.locator('.g-summary-list').waitFor();assert.equal(await page.locator('.g-summary-row').count(),272);assert.equal(await page.locator('.g-summary-page img').count(),0);await page.goto(base+'#golf/group/recent');await page.locator('.g-summary-row:visible').first().waitFor();
+  assert((await page.locator('.g-summary-row').count())>0,'golf list shows summaries');
+  assert.equal(await page.locator('.g-summary-row dl>div').count(),3*await page.locator('.g-summary-row').count());
   assert.match(await page.locator('.g-date-basis').textContent(),/앱 등록·재등록일 기준/);
-  assert.match(await page.locator('.g-mini-date').first().textContent(),/등록/);
+  assert.equal(await page.locator('.g-hub img').count(),0);
   const registeredRecent=await page.evaluate(()=>window.GolfContent.recentVideos(Date.parse('2026-09-30T16:00:00+09:00')).map(v=>v.id));
   assert.deepEqual(registeredRecent.slice(0,2),['ldkU0D_Ylms','M-ryH3IhUXI'],'same-time registrations keep source order');
   assert(registeredRecent.includes('t_9sQjrS2o4'),'older YouTube video is recent by app registration');
-  assert.equal(await page.locator('.g-mini-detail').first().getAttribute('aria-label'),null,'takeaway remains in the link accessible text after duplicate badges are removed');
-  await page.goto(base+'#golf/videos');await page.locator('.g-summary-tools>summary').click();await page.locator('.g-summary-tools a[href="#golf/group/all"]').click();await page.waitForFunction(()=>document.querySelectorAll('.g-video-card').length===272);await page.waitForTimeout(200);await page.evaluate(()=>window.scrollTo({top:600,behavior:'instant'}));await page.waitForFunction(()=>Math.abs(window.scrollY-600)<10&&Math.abs((history.state?.scrollY||0)-600)<10);await page.reload();await page.locator('.g-video-grid:visible').first().waitFor();await page.waitForFunction(()=>Math.abs(window.scrollY-600)<10);
+  assert.equal(await page.locator('.g-summary-title').first().getAttribute('aria-label'),null,'takeaway remains in the link accessible text after duplicate badges are removed');
+  await page.goto(base+'#golf/videos');await page.locator('.g-summary-tools>summary').click();await page.locator('.g-summary-tools a[href="#golf/group/all"]').click();await page.waitForFunction(()=>document.querySelectorAll('.g-summary-row').length===272);await page.waitForTimeout(200);await page.evaluate(()=>window.scrollTo({top:600,behavior:'instant'}));await page.waitForFunction(()=>Math.abs(window.scrollY-600)<10&&Math.abs((history.state?.scrollY||0)-600)<10);await page.reload();await page.locator('.g-summary-row:visible').first().waitFor();await page.waitForFunction(()=>Math.abs(window.scrollY-600)<10);
   const group=page.locator('.g-video-groups a[href*="/group/"]').first();await group.click();await page.locator('.g-tabs a[href="#golf/videos"]').click();assert.equal(new URL(page.url()).hash,'#golf/videos');
   assert.equal(await page.locator('.g-video-card .g-delete-video').count(),0,'video lists do not show delete actions');
   await page.locator('.g-summary-tools>summary').click();await page.locator('.g-club-filters a[data-g-club=""]').click();await page.locator('a[href="#golf/videos/5glZX2pq15o"]').first().click();await page.locator('[data-g-form=video]').waitFor();
@@ -85,21 +85,21 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   const beforePractice=await page.evaluate(()=>JSON.parse(localStorage.getItem('ptgolf_learning_v1'))||{lessons:[],questions:[],focus:[],videoNotes:{}});
   await page.goto(base+'#golf/today');await page.locator('.g-final-lesson-practice').waitFor();assert.equal(await page.locator('[data-g-form=practice]').count(),0);assert.match(page.url(),/#golf\/now/);
   const afterPractice=await page.evaluate(()=>JSON.parse(localStorage.getItem('ptgolf_learning_v1'))||{lessons:[],questions:[],focus:[],videoNotes:{}});for(const k of ['lessons','questions','focus','videoNotes'])assert.deepEqual(afterPractice[k],beforePractice[k]);
-  await page.goto(base+'#golf/group/all');await page.locator('.g-frame').first().waitFor();
-  assert(await page.locator('.g-video-card').evaluateAll(cards=>cards.every(c=>{const link=c.querySelector('.g-mini-detail,.g-card-title'),id=decodeURIComponent((link?.getAttribute('href')||'').split('/').pop().split('?')[0]),v=GolfContent.videos.find(v=>v.id===id),n=c.querySelectorAll('.g-frame img').length;return v?.addedAt>='2026-12-04'?[0,2].includes(n):n===2;})));
-  const frameUrls=await page.locator('.g-frame img').evaluateAll(images=>[...new Set(images.map(im=>im.src))]);assert.equal(frameUrls.length,await page.evaluate(()=>Object.values(GolfFrames).flat().length));
+  await page.goto(base+'#golf/group/all');await page.locator('.g-summary-row').first().waitFor();
+  assert.equal(await page.locator('.g-summary-row').count(),272);assert.equal(await page.locator('.g-hub img').count(),0);
+  const frameUrls=await page.evaluate(()=>[...new Set(Object.values(GolfFrames).flat().map(f=>new URL(f.src,location.href).href))]);assert.equal(frameUrls.length,await page.evaluate(()=>Object.values(GolfFrames).flat().length));
   for(const url of frameUrls){const r=await page.request.get(url);assert(r.ok(),url+' must ship in built site');}
   // A tagged video keeps one memo/status across group, tag and lesson views.
   const beforeBackswing=await page.evaluate(()=>JSON.parse(localStorage.getItem('ptgolf_learning_v1'))||{lessons:[],questions:[],focus:[],videoNotes:{}});
   await page.goto(base+'#golf/group/backswing-top');await page.locator('#g-group-backswing-setup').waitFor();
-  assert.equal(await page.locator('.g-video-mini').count(),50);
-  assert.deepEqual(await page.locator('.g-mini-detail').evaluateAll(es=>es.slice(0,3).map(e=>e.getAttribute('href').split('/').at(-1))),['2tam4sbJQtM','MIx8BbSocFI','zT6zJCJ59js']);
+  assert.equal(await page.locator('.g-summary-row').count(),await page.evaluate(()=>GolfContent.videoGroups.filter(g=>GolfContent.videoSections.find(s=>s.id==='backswing').groups.includes(g.id)).reduce((n,g)=>n+g.videoIds.length,0)+GolfContent.videos.filter(v=>(v.sharedSections||[]).includes('backswing')).length));
+  assert.deepEqual(await page.locator('.g-summary-detail').evaluateAll(es=>es.slice(0,3).map(e=>e.getAttribute('href').split('/').at(-1))),['2tam4sbJQtM','MIx8BbSocFI','zT6zJCJ59js']);
   await page.locator('.g-video-section>.g-tags a').filter({hasText:'백스윙 시 몸통 회전'}).first().click();
-  await page.getByRole('heading',{name:'백스윙 시 몸통 회전',exact:true}).waitFor();assert.equal(await page.locator('.g-video-mini').count(),8);
+  await page.getByRole('heading',{name:'백스윙 시 몸통 회전',exact:true}).waitFor();assert.equal(await page.locator('.g-summary-row').count(),8);
   await page.goto(base+'#golf/videos/aaOw2sdp-io');await page.locator('#g-video-status').waitFor();assert.equal(await page.locator('#g-video-status').inputValue(),'참고 중');
   await page.locator('#g-video-status').selectOption('프로에게 질문');await page.locator('#g-video-memo').fill('검증: 편안함은 좋음, 타점 4/5. 오른팔 위치 질문');await page.locator('[data-g-form=video] button').click();
   await page.reload();await page.locator('#g-video-status').waitFor();assert.equal(await page.locator('#g-video-status').inputValue(),'프로에게 질문');assert.match(await page.locator('#g-video-memo').inputValue(),/타점 4\/5/);
-  await page.goto(base+'#golf/topic/'+encodeURIComponent('백스윙 시 오른팔 위치'));await page.locator('.g-video-mini').first().waitFor();assert.equal(await page.locator('.g-video-mini').count(),4);assert.match(await page.locator('.g-review-memo').textContent(),/타점 4\/5/);
+  await page.goto(base+'#golf/topic/'+encodeURIComponent('백스윙 시 오른팔 위치'));await page.locator('.g-summary-row').first().waitFor();assert.equal(await page.locator('.g-summary-row').count(),4);await page.locator('.g-summary-detail[href="#golf/videos/aaOw2sdp-io"]').click();await page.locator('#g-video-memo').waitFor();assert.match(await page.locator('#g-video-memo').inputValue(),/타점 4\/5/);
   await page.goto(base+'#golf/lessons/lesson_20261005_first');await page.locator('.g-lesson-videos').waitFor();assert.equal(await page.locator('.g-lesson-videos>.g-video-grid>.g-video-mini').count(),1);assert.match(await page.locator('.g-lesson-videos').innerText(),/프로에게 질문/);
   const afterBackswing=await page.evaluate(()=>JSON.parse(localStorage.getItem('ptgolf_learning_v1'))||{lessons:[],questions:[],focus:[],videoNotes:{}});for(const key of ['lessons','questions','focus','practiceRecords'])assert.deepEqual(afterBackswing[key],beforeBackswing[key]);for(const [id,note]of Object.entries(beforeBackswing.videoNotes))assert.deepEqual(afterBackswing.videoNotes[id],note);
   for(const width of [320,390,768])for(const hash of ['#golf/group/backswing-top','#golf/topic/'+encodeURIComponent('백스윙 시 몸통 회전'),'#golf/videos/NYY2HRNojPc','#golf/notes/1004','#golf/lessons','#golf/videos']){
@@ -150,11 +150,9 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   assert.equal(await page.locator('[data-g=restore-video]').count(),0);
   await page.goto(base+'#golf/notes');await page.locator('.g-summary-list').waitFor();assert.equal(await page.locator('.g-summary-row').count(),10);await page.locator('.g-summary-title[href="#exercise/golf_driver"]').click();await page.locator('.personal-note-label').waitFor();assert.match(await page.locator('.personal-note-label').textContent(),/개인 연습 감각/);
   for(const width of [320,390,768]){
-   await page.setViewportSize({width,height:844});await page.goto(base+'#golf/group/all');await page.locator('.g-video-grid:visible').first().waitFor();
+   await page.setViewportSize({width,height:844});await page.goto(base+'#golf/group/all');await page.locator('.g-summary-row:visible').first().waitFor();
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true,'no golf overflow at '+width);
-   const gridColumns=await page.locator('.g-video-grid').evaluateAll(items=>items.map(el=>({width:el.getBoundingClientRect().width,columns:getComputedStyle(el).gridTemplateColumns.trim().split(/\s+/).length})));
-   for(const grid of gridColumns)assert.equal(grid.columns,grid.width>=500?3:2,'parallel golf cards at '+width);
-   assert.equal(await page.locator('.g-mini-takeaway').evaluateAll(items=>items.every(item=>item.scrollHeight<=item.clientHeight+1)),true,'golf takeaways are not clipped at '+width);
+   assert.equal(await page.locator('.g-hub img').count(),0);assert.equal(await page.locator('.g-summary-row dl>div').count(),3*await page.locator('.g-summary-row').count());
    if(process.env.PTGOLF_SCREENSHOT_DIR){fs.mkdirSync(process.env.PTGOLF_SCREENSHOT_DIR,{recursive:true});await page.screenshot({path:path.join(process.env.PTGOLF_SCREENSHOT_DIR,'golf-'+width+'.png'),fullPage:false});}
    await page.goto(base+'#exercise/pt_latpulldown');await page.locator('.grip-guide').waitFor();assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true,'no lat grip overflow at '+width);if(process.env.PTGOLF_SCREENSHOT_DIR)await page.screenshot({path:path.join(process.env.PTGOLF_SCREENSHOT_DIR,'lat-grip-'+width+'.png'),fullPage:true});
   }
@@ -350,7 +348,7 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   for(const [pt,ht] of [['pt_latpulldown','ht_latpulldown_reference'],['pt_seatedrow','ht_upper_elbows'],['pt_dumbbell_press','ht_chest_six'],['pt_lunge','ht_bulgarian_split_squat']]){await page.goto(base+'#exercise/'+pt);await page.locator('a[href="#exercise/'+ht+'"]').waitFor();await page.locator('a[href="#exercise/'+ht+'"]').click();await page.locator('a[href="#exercise/'+pt+'"]').waitFor();}
   await page.goto(base+'#golf/videos');await page.locator('.g-video-groups').waitFor();assert.equal(await page.locator('a[href="#golf/videos/WWtv4x3uz-M"]').count(),0);assert.deepEqual(errors,[]);
   await page.goto(base+'#golf/group/impact-release');await page.locator('#g-group-impact-release').waitFor();
-  assert.equal(await page.locator('.g-representative .g-video-mini').count(),1);
+  assert.equal(await page.locator('.g-summary-row').count(),await page.evaluate(()=>GolfContent.videoGroups.find(g=>g.id==='impact-release').videoIds.length+GolfContent.videos.filter(v=>(v.sharedGroups||[]).includes('impact-release')).length));
   for(const width of [320,390,768]){await page.setViewportSize({width,height:844});assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));}
   for(const id of ['BvnGOkOMo68']){await page.goto(base+'#golf/videos/'+id);await page.locator('.g-frame img').first().waitFor();await page.waitForFunction(()=>document.querySelectorAll('.g-frame img').length===2&&[...document.querySelectorAll('.g-frame img')].every(i=>i.complete&&i.naturalWidth>0));assert(await page.locator('a[href="#golf/group/impact-release"]').count());}
   // Visible library hierarchy, keyboard navigation and readable light/dark menus.
@@ -358,11 +356,12 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   await page.locator('.g-library-cards a[href="#golf/group/downswing"]').click();await page.locator('.g-subsections').waitFor();assert.equal(await page.locator('.g-subsections a').count(),4);
   await page.locator('.g-subsections a[href="#golf/group/downswing-shift"]').focus();await page.keyboard.press('Enter');await page.locator('#g-group-downswing-shift').waitFor();assert.equal(await page.locator('.g-subsections a[aria-current=page]').getAttribute('href'),'#golf/group/downswing-shift');assert.equal(await page.locator('.g-video-groups a[aria-current=location]').getAttribute('href'),'#golf/group/downswing');
   for(const theme of ['light','dark'])for(const width of [320,390,768]){await page.evaluate(theme=>document.documentElement.setAttribute('data-theme',theme),theme);await page.setViewportSize({width,height:844});assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));assert(await page.locator('.g-video-groups').evaluate(e=>e.scrollWidth<=e.clientWidth));assert(await page.locator('.g-video-groups a').evaluateAll(es=>es.every(e=>e.getBoundingClientRect().height>=44)));await page.evaluate(()=>scrollTo(0,1000));const tabs=await page.locator('.g-tabs').boundingBox(),themeButton=await page.locator('#theme-btn').boundingBox();assert(tabs.y>=themeButton.y+themeButton.height&&tabs.y<80,'sticky menu clears theme control');}
-  await page.goto(base+'#golf/group/shots');await page.locator('#g-group-impact-release').waitFor();assert.equal(await page.locator('.g-video-card').count(),1);
-  await page.goto(base+'#golf/group/wood');await page.locator('#g-group-impact-release').waitFor();assert.equal(await page.locator('.g-video-card').count(),1);
+  await page.goto(base+'#golf/group/shots');await page.locator('#g-group-impact-release').waitFor();assert.equal(await page.locator('.g-summary-row').count(),1);
+  await page.goto(base+'#golf/group/wood');await page.locator('#g-group-impact-release').waitFor();assert.equal(await page.locator('.g-summary-row').count(),1);
   assert(await page.locator('.g-breadcrumb').innerText().then(t=>t.includes('우드')));
   for(const id of ["DYtWZFKkKas","te5CN12g0Mc","eRSTJTcMFjE","qVHPT2eU5gY","qQbCq_QXB0A","G6VjK_afBng"]){await page.goto(base+'#golf/videos/'+id);await page.waitForFunction(()=>document.querySelectorAll('.g-frame img').length===2&&[...document.querySelectorAll('.g-frame img')].every(i=>i.complete&&i.naturalWidth>0));}
-  await page.goto(base+'#golf/group/recent');await page.locator('.g-video-section').waitFor();assert.equal(await page.locator('.g-video-card').count(),await page.evaluate(()=>window.GolfContent.recentVideos().length));assert.deepEqual(errors,[]);
+  await page.goto(base+'#golf/group/recent');await page.locator('.g-video-section').waitFor();assert.equal(await page.locator('.g-summary-row').count(),await page.evaluate(()=>window.GolfContent.recentVideos().length));assert.deepEqual(errors,[]);
+  await require('./helpers/golf-category-summary-browser.cjs')(browser,base);
   await require('./helpers/golf-summary-list-browser.cjs')(browser,base);
   await require('./helpers/golf-category-tabs-browser.cjs')(browser,base);
   await require('./helpers/reference-batch-1204-browser.cjs')(browser,base);

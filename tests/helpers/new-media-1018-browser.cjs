@@ -6,7 +6,7 @@ module.exports=async(browser,base,screenshotDir)=>{
    await p.goto(base+'#golf/videos/'+id);await p.locator('.g-frame img').first().waitFor();
    await p.waitForFunction(()=>[...document.querySelector('.g-frame-pair').querySelectorAll('img')].every(i=>i.complete&&i.naturalWidth>0));assert.equal(await p.locator('.g-frame-pair').first().locator('img').count(),2);
   }
-  await p.goto(base+'#golf/group/common');await p.locator('.g-mini-detail[href="#golf/videos/j1USTUwFnRI"]').waitFor();
+  await p.goto(base+'#golf/group/common');await p.locator('.g-summary-detail[href="#golf/videos/j1USTUwFnRI"]').waitFor();
   assert.equal(await p.evaluate(()=>GolfContent.videos.filter(v=>v.id==='3xsgQurjqtI').length),0);
   await p.goto(base+'#exercise/ht_squat_comparison');await p.locator('#training-movement').waitFor();
   await p.locator('.memo-edit').click();await p.locator('#memo-input').fill('HT 자세 비교 메모');await p.locator('#memo-save').click();

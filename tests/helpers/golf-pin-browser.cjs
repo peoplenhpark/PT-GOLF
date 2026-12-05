@@ -18,7 +18,7 @@ module.exports=async(browser,base)=>{
    await p.setViewportSize({width,height:844});await p.evaluate(t=>document.documentElement.setAttribute('data-theme',t),theme);
    assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
   }
-  await p.goto(base+'#golf/group/all');await p.locator('.g-daily-pin').waitFor();
+  await p.goto(base+'#golf/group/all');await p.locator('.g-category-guide>summary').first().click();await p.locator('.g-daily-pin').waitFor();
   const practice=await p.evaluate(()=>({steps:GolfContent.practicePin.steps,checks:GolfContent.practicePin.checks}));
   await p.locator('.g-daily-pin .g-daily-title').click();await p.locator('#g-video-memo').waitFor();assert(p.url().includes('hxXJnJRKKcE'));
   assert.deepEqual(await p.locator('.g-daily-detail ol li').allTextContents(),practice.steps);assert.deepEqual(await p.locator('.g-daily-detail ul li').allTextContents(),practice.checks);
@@ -27,13 +27,13 @@ module.exports=async(browser,base)=>{
   assert(await p.locator('.g-daily-detail a[href="#golf/now"]').isVisible());
   await p.locator('#g-video-memo').fill('상시 연습 메모');await p.getByRole('button',{name:'메모 저장',exact:true}).click();await p.reload();await p.locator('#g-video-memo').waitFor();assert.equal(await p.locator('#g-video-memo').inputValue(),'상시 연습 메모');
   for(const route of ['golf/group/all','golf/group/recent','golf/group/common']){
-   await p.goto(base+'#'+route);await p.locator('.g-daily-pin').waitFor();assert(await p.locator('.g-daily-actions a[href="#golf/now"]').isVisible());
+   await p.goto(base+'#'+route);await p.locator('.g-category-guide>summary').first().click();await p.locator('.g-daily-pin').waitFor();assert(await p.locator('.g-daily-actions a[href="#golf/now"]').isVisible());
    assert(await p.evaluate(()=>document.querySelector('.g-daily-pin').compareDocumentPosition(document.querySelector('.g-library-heading'))&Node.DOCUMENT_POSITION_FOLLOWING));
   }
-  assert.equal(await p.locator('.g-mini-detail').first().getAttribute('href'),'#golf/videos/hxXJnJRKKcE');
+  assert.equal(await p.locator('.g-summary-detail').first().getAttribute('href'),'#golf/videos/hxXJnJRKKcE');
   await p.goto(base+'#golf/group/all?golfClub=iron');await p.locator('.g-club-filters').waitFor();assert.equal(await p.locator('.g-daily-pin').count(),0);
-  await p.goto(base+'#golf/group/backswing');await p.locator('.g-solo-card').waitFor();assert.equal(await p.locator('.g-solo-card .g-mini-detail').first().getAttribute('href'),'#golf/videos/2tam4sbJQtM');
-  await p.clock.setFixedTime(new Date('2030-01-01T12:00:00+09:00'));await p.goto(base+'#golf/group/recent');await p.locator('.g-daily-pin').waitFor();assert.match(await p.locator('.g-video-section header').innerText(),/0편/);
+  await p.goto(base+'#golf/group/backswing');await p.locator('.g-summary-row').first().waitFor();assert.equal(await p.locator('.g-summary-detail').first().getAttribute('href'),'#golf/videos/2tam4sbJQtM');
+  await p.clock.setFixedTime(new Date('2030-01-01T12:00:00+09:00'));await p.goto(base+'#golf/group/recent');await p.locator('.g-category-guide>summary').first().click();await p.locator('.g-daily-pin').waitFor();assert.match(await p.locator('.g-video-section header').innerText(),/0편/);
   assert.deepEqual(errors,[]);console.log('PASS: focused Now without old pins, library practice guide with visible 3+3, correct video/memo, club filters, recent expiry, old backswing pin and mobile themes.');
  }finally{await context.close();}
 };
