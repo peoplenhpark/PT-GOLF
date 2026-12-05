@@ -1126,7 +1126,7 @@ const Theme = (() => {
   function setSeg(id,v){document.getElementById(id).value=v;}
   function getSeg(id){return document.getElementById(id).value||'pt';}
 
-  function golfConfig() { return { app, go, toast, exRow, tabbar, personalGroups, videoListReturn:navigation.videoListReturn, refresh: render, confirmDeletion, openDeletionIssue, issueUrl: DeletionFlow.issueUrl }; }
+  function golfConfig() { return { app, go, toast, exRow, tabbar, personalGroups, videoListReturn:navigation.videoListReturn, videoOpened:navigation.videoOpened, refresh: render, confirmDeletion, openDeletionIssue, issueUrl: DeletionFlow.issueUrl }; }
   try{Persistence.retireCoaching();}catch(error){console.warn('보관 기록 정리 실패',error);}
   try{window.GolfHub?.configure(golfConfig());}catch(error){console.warn('골프 초기화 실패',error);}
   Store.init().then(()=>{

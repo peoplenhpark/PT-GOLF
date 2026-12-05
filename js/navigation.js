@@ -133,7 +133,7 @@ window.AppNavigation = (() => {
     if('scrollRestoration' in history)history.scrollRestoration='manual';
     function sync(v){history.replaceState({...history.state,ptgolfView:{...v},ptgolfHash:hashFor(v)},'',location.pathname+location.search+hashFor(v));}
     function start(v){window.GolfHub?.importOpenedVideos?.(Object.values(lastVideos));started=true;takeExternal(true);restoring=true;history.replaceState({...history.state,ptgolfView:{...v},ptgolfIndex:index,ptgolfSession:token,ptgolfHash:hashFor(v),...(positions[index]||{})},'',location.pathname+location.search+hashFor(v));saveSession();}
-    return {write,read,sync,start,saveScroll,restoreScroll,videoListReturn,returnToVideoList,get index(){return index},get max(){return max}};
+    return {write,read,sync,start,saveScroll,restoreScroll,videoListReturn,returnToVideoList,videoOpened:id=>{if(typeof id==='string')rememberVideo({dataset:{videoSource:id}});},get index(){return index},get max(){return max}};
   }
   return {hashFor,fromHash,create};
 })();

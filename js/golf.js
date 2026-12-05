@@ -825,6 +825,7 @@ window.GolfHub = (() => {
       if(b.dataset.g==='clear-filter') return go(current.golfTab,null,{golfTopic:null});
       if(b.dataset.g==='unpin') { if(change(s=>{const f=s.focus.find(x=>x.id===id);if(f){f.active=false;f.ended=stamp();}})){api.toast('집중 항목을 해제하고 이력에 남겼습니다.');api.refresh();} return; }
       if(b.dataset.g==='play' && video(id)) {
+        if(api.videoOpened)api.videoOpened(id);else recordVideoOpen(id);
         const savedVideo=video(id);if(savedVideo?.localSource){const player=document.createElement('video');player.src=savedVideo.localSource;player.controls=true;player.playsInline=true;player.autoplay=true;player.preload='metadata';document.getElementById('g-player').replaceChildren(player);return;}
         const f=document.createElement('iframe'); f.src=`https://www.youtube-nocookie.com/embed/${e(content.sourceIdFor(video(id)))}?autoplay=1&playsinline=1&rel=0`;
         f.title=video(id).title; f.allow='autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen=true;
