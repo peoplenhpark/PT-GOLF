@@ -869,6 +869,7 @@ const Theme = (() => {
     }
     const scopeButton=ev.target.closest('[data-scope]');
     if(scopeButton){view.scope=scopeButton.dataset.scope;navigation.sync(view);render();return;}
+    if(ev.target.closest('[data-video-list-back]')&&navigation.returnToVideoList()){ev.preventDefault();return;}
     const link=ev.target.closest('a[href^="#"]');
     if(link&&!link.hasAttribute('data-open')&&!link.hasAttribute('data-part-open')){
       ev.preventDefault();const next=AppNavigation.fromHash(link.getAttribute('href'));go(next.name,next);return;
@@ -1125,7 +1126,7 @@ const Theme = (() => {
   function setSeg(id,v){document.getElementById(id).value=v;}
   function getSeg(id){return document.getElementById(id).value||'pt';}
 
-  function golfConfig() { return { app, go, toast, exRow, tabbar, personalGroups, refresh: render, confirmDeletion, openDeletionIssue, issueUrl: DeletionFlow.issueUrl }; }
+  function golfConfig() { return { app, go, toast, exRow, tabbar, personalGroups, videoListReturn:navigation.videoListReturn, refresh: render, confirmDeletion, openDeletionIssue, issueUrl: DeletionFlow.issueUrl }; }
   try{Persistence.retireCoaching();}catch(error){console.warn('보관 기록 정리 실패',error);}
   try{window.GolfHub?.configure(golfConfig());}catch(error){console.warn('골프 초기화 실패',error);}
   Store.init().then(()=>{

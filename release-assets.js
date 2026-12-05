@@ -2,7 +2,7 @@
 globalThis.PTGolfRelease = {
   "version": "239",
   "displayVersion": "4.5",
-  "revision": "5fc2632faccebed7",
+  "revision": "1737ab7d04072ddf",
   "shell": [
     "css/coach.css",
     "css/golf.css",

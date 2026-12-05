@@ -2,7 +2,7 @@ const assert=require('node:assert/strict');
 module.exports=async(browser,base,screenshot)=>{
  const context=await browser.newContext({viewport:{width:390,height:844}}),p=await context.newPage(),errors=[];
  p.on('pageerror',e=>errors.push(e.message));
- const openTools=async()=>{const tools=p.locator('.g-category-tools');if(await tools.count()&&await tools.getAttribute('open')===null)await tools.locator(':scope>summary').click();};
+ const openTools=async()=>{const tools=p.locator('.g-category-tools');await tools.waitFor({state:'attached'});if(await tools.count()&&await tools.getAttribute('open')===null)await tools.locator(':scope>summary').click();};
  try{
   await p.goto(base+'#golf/group/all');await openTools();await p.locator('.g-club-filters').waitFor();
   assert.equal(await p.locator('.g-video-groups>a').count(),4);

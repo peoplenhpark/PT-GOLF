@@ -47,20 +47,31 @@ window.AppNavigation = (() => {
     let token=history.state?.ptgolfSession || String(Date.now())+'-'+Math.random();
     let index=Number.isInteger(history.state?.ptgolfIndex)?history.state.ptgolfIndex:0;
     let max=session?.token===token?Math.max(index,session.max||0):index;
-    let positions=session?.token===token?(session.positions||{}):{},restoring=false;
-    function saveSession(){try{sessionStorage.setItem(key,JSON.stringify({token,max,positions}));}catch{}}
+    let positions=session?.token===token?(session.positions||{}):{},restoring=false,restoreId=0,started=false;
+    let externalReturn=session?.externalReturn;
+    if(!externalReturn||typeof externalReturn.hash!=='string'||!Number.isFinite(externalReturn.position?.scrollY)||!Number.isFinite(externalReturn.position?.scrollTop))externalReturn=null;
+    function saveSession(){try{sessionStorage.setItem(key,JSON.stringify({token,max,positions,externalReturn}));}catch{}}
     function saveScroll() {
       const s=history.state;
       if(s?.ptgolfSession!==token)return;
       if(restoring)return;
-      positions[index]={scrollY:window.scrollY||0,scrollTop:document.querySelector('.scr')?.scrollTop||0};saveSession();
+      positions[index]=externalReturn?.token===token&&externalReturn.index===index&&externalReturn.hash===location.hash?{...externalReturn.position}:{scrollY:window.scrollY||0,scrollTop:document.querySelector('.scr')?.scrollTop||0};saveSession();
       history.replaceState({...s,...positions[index]},'',location.href);
     }
+    const isVideoList=v=>v?.name==='golf-hub'&&(v.golfTab==='topic'||!v.golfId&&['videos','video-favorites','field','screen','key-messages','added','lessons','notes'].includes(v.golfTab));
+    function videoListReturn(){
+      const origin=history.state?.ptgolfVideoOrigin;
+      return origin?.token===token&&Number.isInteger(origin.index)&&origin.index>=0&&origin.index<index&&isVideoList(origin.view)&&origin.hash===hashFor(origin.view)?origin:null;
+    }
+    function returnToVideoList(){const origin=videoListReturn();if(!origin)return false;history.go(origin.index-index);return true;}
     function write(v,mode='push') {
       saveScroll();
+      const old=history.state,detail=v.name==='golf-hub'&&v.golfId&&['videos','video-edit'].includes(v.golfTab);
+      const origin=detail?(isVideoList(old?.ptgolfView)&&old.ptgolfHash===location.hash?{token,index,view:old.ptgolfView,hash:old.ptgolfHash}:videoListReturn()):null;
+      externalReturn=null;
       if(mode==='push'){index++;max=index;positions[index]={scrollY:0,scrollTop:0};Object.keys(positions).filter(k=>Number(k)>index).forEach(k=>delete positions[k]);}
       const previous=mode==='replace'?history.state:{};
-      history[mode==='push'?'pushState':'replaceState']({...previous,ptgolfView:{...v},ptgolfIndex:index,ptgolfSession:token,ptgolfHash:hashFor(v),...(mode==='push'?{scrollY:0,scrollTop:0}:{})},'',location.pathname+location.search+hashFor(v));
+      history[mode==='push'?'pushState':'replaceState']({...previous,ptgolfView:{...v},ptgolfIndex:index,ptgolfSession:token,ptgolfHash:hashFor(v),ptgolfVideoOrigin:origin,...(mode==='push'?{scrollY:0,scrollTop:0}:{})},'',location.pathname+location.search+hashFor(v));
       saveSession();
     }
     function read(state=history.state) {
@@ -69,14 +80,35 @@ window.AppNavigation = (() => {
       max=Math.max(max,index);saveSession();
       return state?.ptgolfView && (!state.ptgolfHash || state.ptgolfHash===location.hash)?{...state.ptgolfView}:fromHash(location.hash);
     }
-    function restoreScroll(){const s=positions[index]||history.state;restoring=true;requestAnimationFrame(()=>{window.scrollTo(0,s?.scrollY||0);const el=document.querySelector('.scr');if(el)el.scrollTop=s?.scrollTop||0;requestAnimationFrame(()=>{restoring=false;});});}
+    function restoreScroll(){
+      const s=positions[index]||history.state,id=++restoreId;restoring=true;
+      requestAnimationFrame(()=>{if(id!==restoreId)return;const el=document.querySelector('.scr');if(el)el.scrollTop=s?.scrollTop||0;const a=s?.anchor,row=a&&/^[\w-]{1,100}$/.test(a.id)&&Number.isFinite(a.top)?document.querySelector('.g-summary-row[data-summary-id="'+a.id+'"]'):null;window.scrollTo(0,row?Math.max(0,window.scrollY+row.getBoundingClientRect().top-a.top):s?.scrollY||0);requestAnimationFrame(()=>{if(id===restoreId)restoring=false;});});
+    }
+    function takeExternal(boot=false){
+      const saved=externalReturn;if(!saved)return false;
+      const valid=saved.hash===location.hash&&(boot||saved.token===token&&saved.index===index)&&Number.isFinite(saved.position?.scrollY)&&saved.position.scrollY>=0&&Number.isFinite(saved.position?.scrollTop)&&saved.position.scrollTop>=0;
+      externalReturn=null;if(valid)positions[index]={...saved.position};saveSession();return valid;
+    }
+    function resumeExternal(){if(started&&takeExternal())restoreScroll();}
+    document.addEventListener('click',event=>{
+      const link=event.target.closest?.('a[href]');
+      if(!link||link.target!=='_blank'||!link.closest('.g-hub')||link.getAttribute('href')?.startsWith('#'))return;
+      saveScroll();const row=link.closest('.g-summary-row'),anchor=row?{id:row.dataset.summaryId,top:row.getBoundingClientRect().top}:null;externalReturn={token,index,hash:location.hash,position:{scrollY:window.scrollY||0,scrollTop:document.querySelector('.scr')?.scrollTop||0,...(anchor?{anchor}:{})}};saveSession();
+    },true);
     window.addEventListener('pagehide',saveScroll);
     window.addEventListener('beforeunload',saveScroll);
-    document.addEventListener('scroll',()=>{if(!restoring)saveScroll();},{capture:true,passive:true});
+    window.addEventListener('pageshow',resumeExternal);
+    window.addEventListener('focus',resumeExternal);
+    document.addEventListener('visibilitychange',()=>{if(document.hidden)saveScroll();else resumeExternal();});
+    document.addEventListener('scroll',()=>{
+      if(restoring)return;
+      if(externalReturn&&!document.hidden&&document.hasFocus?.()&&Math.abs((window.scrollY||0)-externalReturn.position.scrollY)>1)externalReturn=null;
+      saveScroll();
+    },{capture:true,passive:true});
     if('scrollRestoration' in history)history.scrollRestoration='manual';
     function sync(v){history.replaceState({...history.state,ptgolfView:{...v},ptgolfHash:hashFor(v)},'',location.pathname+location.search+hashFor(v));}
-    function start(v){history.replaceState({...history.state,ptgolfView:{...v},ptgolfIndex:index,ptgolfSession:token,ptgolfHash:hashFor(v),...(positions[index]||{})},'',location.pathname+location.search+hashFor(v));saveSession();}
-    return {write,read,sync,start,saveScroll,restoreScroll,get index(){return index},get max(){return max}};
+    function start(v){started=true;takeExternal(true);restoring=true;history.replaceState({...history.state,ptgolfView:{...v},ptgolfIndex:index,ptgolfSession:token,ptgolfHash:hashFor(v),...(positions[index]||{})},'',location.pathname+location.search+hashFor(v));saveSession();}
+    return {write,read,sync,start,saveScroll,restoreScroll,videoListReturn,returnToVideoList,get index(){return index},get max(){return max}};
   }
   return {hashFor,fromHash,create};
 })();
