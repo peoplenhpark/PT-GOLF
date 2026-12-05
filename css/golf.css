@@ -451,3 +451,12 @@
 
 /* Image-free index: one linked title and exactly three compact summary lines. */
 .g-summary-list{list-style:none;margin:0;padding:0}.g-summary-row{padding:14px 0;border-bottom:1px solid var(--line);min-width:0}.g-summary-title{display:flex;align-items:center;min-height:44px;font-size:16px;line-height:1.5;font-weight:750}.g-summary-row dl{margin:4px 0}.g-summary-row dl>div{display:grid;grid-template-columns:2.5em minmax(0,1fr);gap:7px;line-height:1.7;font-size:13px}.g-summary-row dt{font-weight:750;color:var(--sub)}.g-summary-row dd{margin:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--txt)}.g-summary-detail{display:inline-flex;align-items:center;min-height:44px;font-size:12px}.g-summary-tools{margin:20px 0}.g-summary-tools>summary{min-height:44px;padding:12px 0;cursor:pointer}.g-summary-row .g-summary-links{display:flex;flex-wrap:wrap;gap:5px 12px}.g-summary-row .g-summary-links a{display:inline-flex;align-items:center;min-height:44px;font-size:12px}.g-summary-page h2 small{font-size:12px;color:var(--sub)}
+
+/* Keep the chosen category and its videos together on mobile. */
+.g-hub .g-subsections{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;padding:0;border:0;background:none;margin:10px 0}
+.g-hub .g-subsections>a:first-child{grid-column:auto}
+.g-hub .g-subsections>a{min-height:44px;padding:6px 8px;font-size:13px;line-height:1.35}
+.g-subsections .g-step-number,.g-subsections small{display:none}
+.g-category-tools{margin:8px 0 12px}
+.g-category-tools>summary{display:list-item;min-height:44px;padding:11px 0;cursor:pointer;color:var(--sub);font-size:13px}
+.g-category-tools[open]{padding-bottom:12px;border-bottom:1px solid var(--line)}
