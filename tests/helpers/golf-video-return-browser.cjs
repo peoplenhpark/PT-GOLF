@@ -1,4 +1,4 @@
-const assert=require('node:assert/strict');
+const assert=require('node:assert/strict'),personalSnapshot=require('./personal-snapshot.cjs');
 module.exports=async(browser,base)=>{
  const c=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,serviceWorkers:'block'}),p=await c.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));
  await c.route('https://www.youtube.com/**',r=>r.fulfill({contentType:'text/html',body:'<title>External video fixture</title><p>Video return test</p>'}));
@@ -7,7 +7,7 @@ module.exports=async(browser,base)=>{
  const openSource=async saved=>{const [popup]=await Promise.all([p.waitForEvent('popup'),p.locator('[data-summary-id="'+saved.id+'"] .g-summary-title').click()]);await popup.waitForLoadState();return popup;};
  try{
   await p.goto(base+'#golf/group/backswing');await p.locator('.g-summary-row').first().waitFor();await p.locator('.g-category-tools>summary').click();await p.locator('[data-g-club=driver]').click();await p.locator('.g-summary-row').nth(5).waitFor();
-  const personal=await p.evaluate(()=>JSON.stringify({...localStorage}));
+  const personal=await personalSnapshot(p);
   let saved=await scrollToRow(),popup=await openSource(saved);
   await p.evaluate(()=>{Object.defineProperty(document,'hidden',{configurable:true,value:true});document.dispatchEvent(new Event('visibilitychange'));scrollTo(0,0);});await p.waitForTimeout(100);
   await popup.close();await p.bringToFront();await p.evaluate(()=>{delete document.hidden;document.dispatchEvent(new Event('visibilitychange'));window.dispatchEvent(new Event('focus'));});await returned(saved);
@@ -21,7 +21,7 @@ module.exports=async(browser,base)=>{
   await p.locator('[data-summary-id="'+saved.id+'"] .g-summary-detail').click();await p.locator('#g-video-memo').waitFor();await p.reload();await p.locator('#g-video-memo').waitFor();await p.locator('[data-video-list-back]').click();await p.locator('.g-summary-row').first().waitFor();await returned(saved);
   // A fresh category is not pulled back to a prior outbound checkpoint.
   await p.locator('.g-category-tabs a[href*="group/downswing"]').click();await p.locator('#g-group-downswing-shift').waitFor();await p.waitForFunction(()=>scrollY===0);assert.match(p.url(),/group\/downswing/);await p.evaluate(()=>window.dispatchEvent(new Event('focus')));await p.waitForTimeout(100);assert.equal(await p.evaluate(()=>scrollY),0);
-  assert.equal(await p.evaluate(()=>JSON.stringify({...localStorage})),personal);assert.deepEqual(errors,[]);
+  assert.deepEqual(await personalSnapshot(p),personal);assert.deepEqual(errors,[]);
   console.log('PASS: mobile source popup/visibility return, discarded-document reload, category+driver+scroll preservation, browser Back and reloaded detail list return, fresh category reset, readonly personal data.');
  }finally{await c.close();}
 };

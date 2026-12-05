@@ -13,7 +13,7 @@ window.AppNavigation = (() => {
     if (v.name === 'golf-hub') {
       path = v.golfGroup && v.golfTab==='videos' && !v.golfId ? '#golf/group/'+encode(v.golfGroup) :
         '#golf/'+(v.golfTab || 'lessons')+(v.golfId?'/'+encode(v.golfId):'');
-      for (const key of ['golfQuery','golfTopic','golfClub','golfArchive','cat','sourceKind','sourceId']) if(v[key]) p.set(key,v[key]);
+      for (const key of ['golfQuery','golfTopic','golfClub','golfArchive','golfSeen','cat','sourceKind','sourceId']) if(v[key]) p.set(key,v[key]);
     }
     return path + (p.size ? '?' + p : '');
   }
@@ -32,9 +32,10 @@ window.AppNavigation = (() => {
     if(a==='calendar') return {name:'calendar',calYear:p.has('year')?Number(p.get('year')):undefined,calMonth:p.has('month')?Number(p.get('month')):undefined};
     if(a==='search') return {name:'search',q:p.get('q')||'',scope:p.get('scope')||'all'};
     if(a==='golf') {
-      const v={name:'golf-hub',part:'golf',golfTab:b||'lessons',golfId:c||null,golfGroup:null,golfQuery:'',golfTopic:null,golfClub:null,cat:null,sourceKind:null,sourceId:null};
+      const v={name:'golf-hub',part:'golf',golfTab:b||'lessons',golfId:c||null,golfGroup:null,golfQuery:'',golfTopic:null,golfClub:null,golfSeen:null,cat:null,sourceKind:null,sourceId:null};
       if(b==='group') Object.assign(v,{golfTab:'videos',golfId:null,golfGroup:c});
-      for(const k of ['golfQuery','golfTopic','golfClub','golfArchive','cat','sourceKind','sourceId']) if(p.has(k))v[k]=p.get(k);
+      for(const k of ['golfQuery','golfTopic','golfClub','golfArchive','golfSeen','cat','sourceKind','sourceId']) if(p.has(k))v[k]=p.get(k);
+      if(!['unseen','seen'].includes(v.golfSeen))v.golfSeen=null;
       if(!['iron','driver','both','putter','unknown'].includes(v.golfClub))v.golfClub=null;
       if(['only','include'].includes(v.golfArchive))v.golfArchive='only';else delete v.golfArchive;
       return v;
@@ -67,18 +68,19 @@ window.AppNavigation = (() => {
     function applyLastVideo(){
       const id=lastVideos[location.hash];
       document.querySelectorAll('.g-summary-row').forEach(row=>{
-        const source=row.querySelector('[data-video-source]');if(!source)return;
-        const active=source.dataset.videoSource===id,markerId='g-last-video-'+source.dataset.videoSource;
+        const source=row.querySelector('.g-summary-title[data-video-source]');if(!source)return;
+        const active=source.dataset.videoSource===id&&(window.GolfHub?.isSeen?.(id)??true),markerId='g-last-video-'+source.dataset.videoSource;
         row.classList.toggle('g-last-video',active);
         let marker=row.querySelector('.g-last-video-marker');
         if(active){
-          if(!marker){marker=document.createElement('span');marker.className='g-last-video-marker';marker.id=markerId;marker.textContent='방금 본 영상';marker.title='마지막으로 연 영상';row.append(marker);}
+          if(!marker){marker=document.createElement('span');marker.className='g-last-video-marker';marker.id=markerId;marker.textContent='방금 본 영상';marker.title='마지막으로 연 영상';(row.querySelector('.g-seen-control')||row).append(marker);}
           source.setAttribute('aria-describedby',markerId);
         }else{marker?.remove();if(source.getAttribute('aria-describedby')===markerId)source.removeAttribute('aria-describedby');}
       });
     }
     function rememberVideo(link){
-      const id=link.dataset.videoSource||document.querySelector('[data-g-form="video"]')?.dataset.id;
+      const id=link.dataset.videoSource||link.closest('[data-video-id]')?.dataset.videoId||document.querySelector('[data-g-form="video"]')?.dataset.id;
+      if(id)window.GolfHub?.recordVideoOpen?.(id);
       const origin=videoListReturn(),hash=origin?.hash||(isVideoList(history.state?.ptgolfView)?location.hash:null);
       if(!hash||!id||!/^[-\w]{1,100}$/.test(id))return;
       delete lastVideos[hash];lastVideos[hash]=id;
@@ -111,7 +113,7 @@ window.AppNavigation = (() => {
       const valid=saved.hash===location.hash&&(boot||saved.token===token&&saved.index===index)&&Number.isFinite(saved.position?.scrollY)&&saved.position.scrollY>=0&&Number.isFinite(saved.position?.scrollTop)&&saved.position.scrollTop>=0;
       externalReturn=null;if(valid)positions[index]={...saved.position};saveSession();return valid;
     }
-    function resumeExternal(){if(started&&takeExternal()){applyLastVideo();restoreScroll();}}
+    function resumeExternal(){if(started&&takeExternal()){window.GolfHub?.refreshSeenList?.();applyLastVideo();restoreScroll();}}
     document.addEventListener('click',event=>{
       const link=event.target.closest?.('a[href]');
       if(!link||link.target!=='_blank'||!link.closest('.g-hub')||link.getAttribute('href')?.startsWith('#'))return;
@@ -130,7 +132,7 @@ window.AppNavigation = (() => {
     },{capture:true,passive:true});
     if('scrollRestoration' in history)history.scrollRestoration='manual';
     function sync(v){history.replaceState({...history.state,ptgolfView:{...v},ptgolfHash:hashFor(v)},'',location.pathname+location.search+hashFor(v));}
-    function start(v){started=true;takeExternal(true);restoring=true;history.replaceState({...history.state,ptgolfView:{...v},ptgolfIndex:index,ptgolfSession:token,ptgolfHash:hashFor(v),...(positions[index]||{})},'',location.pathname+location.search+hashFor(v));saveSession();}
+    function start(v){window.GolfHub?.importOpenedVideos?.(Object.values(lastVideos));started=true;takeExternal(true);restoring=true;history.replaceState({...history.state,ptgolfView:{...v},ptgolfIndex:index,ptgolfSession:token,ptgolfHash:hashFor(v),...(positions[index]||{})},'',location.pathname+location.search+hashFor(v));saveSession();}
     return {write,read,sync,start,saveScroll,restoreScroll,videoListReturn,returnToVideoList,get index(){return index},get max(){return max}};
   }
   return {hashFor,fromHash,create};
