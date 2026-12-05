@@ -460,3 +460,7 @@
 .g-category-tools{margin:8px 0 12px}
 .g-category-tools>summary{display:list-item;min-height:44px;padding:11px 0;cursor:pointer;color:var(--sub);font-size:13px}
 .g-category-tools[open]{padding-bottom:12px;border-bottom:1px solid var(--line)}
+
+/* A last-opened marker does not change row size or the restored scroll position. */
+.g-summary-row.g-last-video{position:relative;background:var(--golf-bg);outline:2px solid var(--golf);outline-offset:4px;border-radius:6px}
+.g-last-video-marker{position:absolute;right:0;bottom:24px;display:inline-flex;align-items:center;min-height:24px;padding:3px 8px;border:1px solid var(--golf);border-radius:999px;background:var(--card);color:var(--txt);font-size:11px;font-weight:750;line-height:1.4;pointer-events:none}

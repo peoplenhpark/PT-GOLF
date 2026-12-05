@@ -48,9 +48,10 @@ window.AppNavigation = (() => {
     let index=Number.isInteger(history.state?.ptgolfIndex)?history.state.ptgolfIndex:0;
     let max=session?.token===token?Math.max(index,session.max||0):index;
     let positions=session?.token===token?(session.positions||{}):{},restoring=false,restoreId=0,started=false;
+    const lastVideos=session?.lastVideos&&typeof session.lastVideos==='object'&&!Array.isArray(session.lastVideos)?session.lastVideos:{};
     let externalReturn=session?.externalReturn;
     if(!externalReturn||typeof externalReturn.hash!=='string'||!Number.isFinite(externalReturn.position?.scrollY)||!Number.isFinite(externalReturn.position?.scrollTop))externalReturn=null;
-    function saveSession(){try{sessionStorage.setItem(key,JSON.stringify({token,max,positions,externalReturn}));}catch{}}
+    function saveSession(){try{sessionStorage.setItem(key,JSON.stringify({token,max,positions,externalReturn,lastVideos}));}catch{}}
     function saveScroll() {
       const s=history.state;
       if(s?.ptgolfSession!==token)return;
@@ -62,6 +63,27 @@ window.AppNavigation = (() => {
     function videoListReturn(){
       const origin=history.state?.ptgolfVideoOrigin;
       return origin?.token===token&&Number.isInteger(origin.index)&&origin.index>=0&&origin.index<index&&isVideoList(origin.view)&&origin.hash===hashFor(origin.view)?origin:null;
+    }
+    function applyLastVideo(){
+      const id=lastVideos[location.hash];
+      document.querySelectorAll('.g-summary-row').forEach(row=>{
+        const source=row.querySelector('[data-video-source]');if(!source)return;
+        const active=source.dataset.videoSource===id,markerId='g-last-video-'+source.dataset.videoSource;
+        row.classList.toggle('g-last-video',active);
+        let marker=row.querySelector('.g-last-video-marker');
+        if(active){
+          if(!marker){marker=document.createElement('span');marker.className='g-last-video-marker';marker.id=markerId;marker.textContent='방금 본 영상';marker.title='마지막으로 연 영상';row.append(marker);}
+          source.setAttribute('aria-describedby',markerId);
+        }else{marker?.remove();if(source.getAttribute('aria-describedby')===markerId)source.removeAttribute('aria-describedby');}
+      });
+    }
+    function rememberVideo(link){
+      const id=link.dataset.videoSource||document.querySelector('[data-g-form="video"]')?.dataset.id;
+      const origin=videoListReturn(),hash=origin?.hash||(isVideoList(history.state?.ptgolfView)?location.hash:null);
+      if(!hash||!id||!/^[-\w]{1,100}$/.test(id))return;
+      delete lastVideos[hash];lastVideos[hash]=id;
+      const keys=Object.keys(lastVideos);if(keys.length>100)delete lastVideos[keys[0]];
+      saveSession();applyLastVideo();
     }
     function returnToVideoList(){const origin=videoListReturn();if(!origin)return false;history.go(origin.index-index);return true;}
     function write(v,mode='push') {
@@ -89,12 +111,13 @@ window.AppNavigation = (() => {
       const valid=saved.hash===location.hash&&(boot||saved.token===token&&saved.index===index)&&Number.isFinite(saved.position?.scrollY)&&saved.position.scrollY>=0&&Number.isFinite(saved.position?.scrollTop)&&saved.position.scrollTop>=0;
       externalReturn=null;if(valid)positions[index]={...saved.position};saveSession();return valid;
     }
-    function resumeExternal(){if(started&&takeExternal())restoreScroll();}
+    function resumeExternal(){if(started&&takeExternal()){applyLastVideo();restoreScroll();}}
     document.addEventListener('click',event=>{
       const link=event.target.closest?.('a[href]');
       if(!link||link.target!=='_blank'||!link.closest('.g-hub')||link.getAttribute('href')?.startsWith('#'))return;
-      saveScroll();const row=link.closest('.g-summary-row'),anchor=row?{id:row.dataset.summaryId,top:row.getBoundingClientRect().top}:null;externalReturn={token,index,hash:location.hash,position:{scrollY:window.scrollY||0,scrollTop:document.querySelector('.scr')?.scrollTop||0,...(anchor?{anchor}:{})}};saveSession();
+      rememberVideo(link);saveScroll();const row=link.closest('.g-summary-row'),anchor=row?{id:row.dataset.summaryId,top:row.getBoundingClientRect().top}:null;externalReturn={token,index,hash:location.hash,position:{scrollY:window.scrollY||0,scrollTop:document.querySelector('.scr')?.scrollTop||0,...(anchor?{anchor}:{})}};saveSession();
     },true);
+    window.addEventListener('ptgolf-screen-rendered',applyLastVideo);
     window.addEventListener('pagehide',saveScroll);
     window.addEventListener('beforeunload',saveScroll);
     window.addEventListener('pageshow',resumeExternal);
