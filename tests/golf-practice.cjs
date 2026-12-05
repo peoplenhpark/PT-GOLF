@@ -3,7 +3,7 @@ const root=path.resolve(__dirname,'..'),read=p=>fs.readFileSync(path.join(root,p
 const c={window:{},localStorage:{getItem:()=>null,setItem:()=>{},removeItem:()=>{}}};vm.createContext(c);
 for(const file of ['js/persistence.js','js/golf-data.js','js/golf-frames.js','js/golf-practice.js'])vm.runInContext(read(file),c);
 const {GolfContent,GolfFrames,GolfPractice,Persistence}=c.window;
-assert.deepEqual(Object.keys(GolfFrames).sort(),Array.from(GolfContent.videos,v=>v.id).sort());
+assert(Object.keys(GolfFrames).every(id=>GolfContent.videos.some(v=>v.id===id)));for(const v of GolfContent.videos.filter(v=>v.addedAt<'2026-12-04'))assert.equal(GolfFrames[v.id]?.length,2);
 const sources=JSON.parse(read('docs/golf-frames-2026-10-05.json'));
 for(const v of sources){
  assert.equal(v.frames.length,2);assert(v.frames[0].time<v.frames[1].time);

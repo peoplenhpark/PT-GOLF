@@ -86,8 +86,8 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   await page.goto(base+'#golf/today');await page.locator('.g-final-lesson-practice').waitFor();assert.equal(await page.locator('[data-g-form=practice]').count(),0);assert.match(page.url(),/#golf\/now/);
   const afterPractice=await page.evaluate(()=>JSON.parse(localStorage.getItem('ptgolf_learning_v1'))||{lessons:[],questions:[],focus:[],videoNotes:{}});for(const k of ['lessons','questions','focus','videoNotes'])assert.deepEqual(afterPractice[k],beforePractice[k]);
   await page.goto(base+'#golf/group/all');await page.locator('.g-frame').first().waitFor();
-  assert(await page.locator('.g-video-card').evaluateAll(cards=>cards.every(c=>c.querySelectorAll('.g-frame img').length===2)));
-  const frameUrls=await page.locator('.g-frame img').evaluateAll(images=>[...new Set(images.map(im=>im.src))]);assert.equal(frameUrls.length,544);
+  assert(await page.locator('.g-video-card').evaluateAll(cards=>cards.every(c=>{const link=c.querySelector('.g-mini-detail,.g-card-title'),id=decodeURIComponent((link?.getAttribute('href')||'').split('/').pop().split('?')[0]),v=GolfContent.videos.find(v=>v.id===id),n=c.querySelectorAll('.g-frame img').length;return v?.addedAt>='2026-12-04'?[0,2].includes(n):n===2;})));
+  const frameUrls=await page.locator('.g-frame img').evaluateAll(images=>[...new Set(images.map(im=>im.src))]);assert.equal(frameUrls.length,await page.evaluate(()=>Object.values(GolfFrames).flat().length));
   for(const url of frameUrls){const r=await page.request.get(url);assert(r.ok(),url+' must ship in built site');}
   // A tagged video keeps one memo/status across group, tag and lesson views.
   const beforeBackswing=await page.evaluate(()=>JSON.parse(localStorage.getItem('ptgolf_learning_v1'))||{lessons:[],questions:[],focus:[],videoNotes:{}});
@@ -372,6 +372,7 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   await require('./helpers/golf-clubs-browser.cjs')(browser,base);
   await require('./helpers/today-simple-browser.cjs')(browser,base);
   await require('./helpers/golf-archive-browser.cjs')(browser,base);
+  await require('./helpers/reference-no-images-browser.cjs')(browser,base);
   await require('./helpers/golf-field-browser.cjs')(browser,base);
   await require('./helpers/golf-compact-browser.cjs')(browser,base);
   await require('./helpers/pt-lowpulley-browser.cjs')(browser,base);
