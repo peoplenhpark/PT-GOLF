@@ -106,12 +106,13 @@ window.GolfHub = (() => {
   function refreshSeenList(){if(current?.golfSeen==='unseen'&&(!current.golfId||current.golfTab==='topic'))api.refresh();}
   function seenFilter(){
     const v=current||{},base=v.golfGroup?'#golf/group/'+encodeURIComponent(v.golfGroup):'#golf/'+(v.golfTab||'videos')+(v.golfId?'/'+encodeURIComponent(v.golfId):'');
-    const links=[['all','전체'],['unseen','안 본 영상만'],['seen','본 영상']].map(([mode,label])=>{const params=['golfClub','golfArchive','golfQuery','golfTopic','cat','sourceKind','sourceId'].filter(k=>v[k]).map(k=>k+'='+encodeURIComponent(v[k]));if(mode)params.push('golfSeen='+mode);return '<a data-g-seen="'+(mode||'all')+'" href="'+e(base+(params.length?'?'+params.join('&'):''))+'" '+((v.golfSeen||'unseen')===mode?'aria-current="page"':'')+'>'+label+'</a>';}).join('');
+    const modes=v.golfTab==='added'?[['unseen','안 본 영상만'],['all','전체']]:[['all','전체'],['unseen','안 본 영상만'],['seen','본 영상']];
+    const links=modes.map(([mode,label])=>{const params=['golfClub','golfArchive','golfQuery','golfTopic','cat','sourceKind','sourceId'].filter(k=>v[k]).map(k=>k+'='+encodeURIComponent(v[k]));if(mode)params.push('golfSeen='+mode);return '<a data-g-seen="'+(mode||'all')+'" href="'+e(base+(params.length?'?'+params.join('&'):''))+'" '+((v.golfSeen||'unseen')===mode?'aria-current="page"':'')+'>'+label+'</a>';}).join('');
     return '<nav class="g-seen-filter" aria-label="영상 보기">'+links+'</nav><p class="g-seen-help">영상 열기 기준 · 표시를 눌러 변경</p>';
   }
   function preserveSeenLinks(html){
-    if(!current?.golfSeen||current.golfSeen==='all')return html;
-    return html.replace(/<a\b[^>]*>/g,tag=>tag.includes('data-g-seen=')?tag:tag.replace(/href="(#golf\/(?:group\/[^?"<>]+|videos(?:\/[^?"<>]+)?|field|screen|video-favorites|key-messages|topic\/[^?"<>]+)(?:\?[^"<>]*)?)"/,(_,value)=>{const [path,query]=value.replace(/&amp;/g,'&').split('?'),parts=(query||'').split('&').filter(p=>p&&!p.startsWith('golfSeen='));parts.push('golfSeen='+current.golfSeen);return 'href="'+e(path+'?'+parts.join('&'))+'"';}));
+    if(!current?.golfSeen||current.golfSeen==='all'&&current.golfTab!=='added')return html;
+    return html.replace(/<a\b[^>]*>/g,tag=>tag.includes('data-g-seen=')?tag:tag.replace(/href="(#golf\/(?:group\/[^?"<>]+|videos(?:\/[^?"<>]+)?|added|field|screen|video-favorites|key-messages|topic\/[^?"<>]+)(?:\?[^"<>]*)?)"/,(_,value)=>{const [path,query]=value.replace(/&amp;/g,'&').split('?'),parts=(query||'').split('&').filter(p=>p&&!p.startsWith('golfSeen='));parts.push('golfSeen='+current.golfSeen);return 'href="'+e(path+'?'+parts.join('&'))+'"';}));
   }
   function finishSaved(form,message) {
     let cleared=true;
@@ -431,7 +432,7 @@ window.GolfHub = (() => {
     return `<nav class="coach-tabs" aria-label="골프 활용"><a href="#golf/now">지금 할 것</a></nav><div class="g-category-header"><nav class="g-tabs" aria-label="골프 자료">${[['lessons','레슨'],['notes','감각 노트'],['videos',archive?'보관영상':'영상'],['screen','스크린']].map(([id,label]) => `<a href="${id==='videos'&&archive?'#golf/key-messages?golfArchive=only':'#golf/'+id}" ${activeTab===id?'aria-current="page"':''}>${label}</a>`).join('')}</nav>${categoryTabs(selected)}</div>`;
   }
   function layout(body, selected='videos') {
-    if(current?.golfTab==='added'){api.app.innerHTML='<div class="scr g-hub batch-screen"><a class="back" href="#home">‹ 오늘 운동</a>'+body+'</div>'+api.tabbar('golf');return;}
+    if(current?.golfTab==='added'){api.app.innerHTML='<div class="scr g-hub batch-screen"><a class="back" href="#home">‹ 오늘 운동</a>'+seenFilter()+preserveSeenLinks(body)+'</div>'+api.tabbar('golf');return;}
 
     api.app.innerHTML = `<div class="scr g-hub" data-part="golf">${current?.golfId?'<button class="back" data-nav="home">‹ 홈</button>':''}<div class="hd"><h1>골프</h1></div>${preserveSeenLinks(tabs(selected))}${(!current?.golfId||current?.golfTab==='topic')&&['videos','video-favorites','field','screen','topic','key-messages'].includes(current?.golfTab)?seenFilter():''}${loadError?'<p role="alert">이 기기의 골프 기록을 불러오지 못했습니다. 새로고침해 다시 확인해 주세요.</p>':''}${preserveSeenLinks(preserveClubLinks(body))}</div>${api.tabbar('golf')}`;
     window.AppDrafts?.bind(api.app);
@@ -602,9 +603,9 @@ window.GolfHub = (() => {
     const filter=filters.find(([id])=>id===view.cat),selected=filter?.[0]||'',label=filter?.[1]||'';
     const terms=termsFor(view.golfQuery),search=text=>terms.every(t=>text.toLocaleLowerCase('ko').includes(t));
     const scope=batch.golfIds.map(video).filter(Boolean);
-    const golf=scope.filter(v=>selected!=='ht'&&(!selected|| (content.referenceCategories[v.id]||'').includes(label))&&search([videoTitle(v),v.originalTitle,v.channel,content.referenceCategories[v.id],content.keyMessages[v.id]?.text].join(' ')));
+    const golf=scope.filter(v=>seenMatches(v)&&selected!=='ht'&&(!selected|| (content.referenceCategories[v.id]||'').includes(label))&&search([videoTitle(v),v.originalTitle,v.channel,content.referenceCategories[v.id],content.keyMessages[v.id]?.text].join(' ')));
     const exercises=batch.exerciseIds.map(id=>Store.getById(id)).filter(Boolean).filter(x=>(!selected||selected==='ht')&&search('HT '+x.name+' 발 간격 하체 스쿼트'));
-    const row=v=>'<details class="batch-video" data-video-id="'+e(v.id)+'"><summary><span class="batch-kind">'+e(content.referenceCategories[v.id])+'</span><strong>'+e(videoTitle(v))+'</strong></summary><div class="batch-video-body">'+frames(v)+'<p>'+e(content.keyMessages[v.id]?.text||v.summary)+'</p>'+keyMessageLinks(v,content.keyMessages[v.id])+savedOptions(v)+archiveBadge(v)+'<a class="g-link" href="'+href('videos',v.id)+'">상세·내 메모 ›</a></div></details>';
+    const row=v=>'<details class="batch-video" data-video-id="'+e(v.id)+'"><summary><span class="batch-kind">'+e(content.referenceCategories[v.id])+'</span><strong>'+e(videoTitle(v))+'</strong></summary><div class="batch-video-body">'+frames(v)+'<p>'+e(content.keyMessages[v.id]?.text||v.summary)+'</p>'+keyMessageLinks(v,content.keyMessages[v.id])+savedOptions(v)+archiveBadge(v)+seenControl(v)+'<a class="g-link" href="'+href('videos',v.id)+'">상세·내 메모 ›</a></div></details>';
     const ht=exercises.map(x=>{const media=window.ExerciseMedia?.[x.id],variant=media?.variants?.[0]||media;return '<details class="batch-video" data-exercise-id="'+e(x.id)+'"><summary><span class="batch-kind">HT 참고운동</span><strong>'+e(x.name)+'</strong></summary><div class="batch-video-body"><div class="g-frame-pair">'+(variant?.images||[]).map((src,i)=>'<div class="g-frame"><img src="'+e(src)+'" alt="'+(i?'동작':'준비')+'" loading="lazy"></div>').join('')+'</div><p>발 간격별 하체 5동작 · 준비·동작 이미지와 전용 3D</p><a class="g-link" href="#exercise/'+e(x.id)+'">5동작·원본 시점·3D 보기 ›</a></div></details>';}).join('');
     layout('<section class="batch-page" aria-labelledby="batch-title"><h2 id="batch-title">이번 추가 영상 <small>'+ (golf.length+exercises.length)+'편</small></h2><p class="g-meta">'+e(batch.requestedAt.slice(5).replace('-','월 ')+'일')+' 요청 묶음 · 골프 '+scope.length+'편'+(batch.exerciseIds.length?' · HT '+batch.exerciseIds.length+'편':'')+'</p>'+(collections.length>1?'<nav class="batch-collections" aria-label="추가한 날짜">'+collections.slice().reverse().map(b=>'<a href="#golf/added?sourceId='+e(b.id)+'" '+(b.id===batch.id?'aria-current="page"':'')+'>'+e(b.requestedAt.slice(5).replace('-','.'))+' 모음</a>').join('')+'</nav>':'')+'<form class="batch-search" data-g-form="batch-search"><label for="batch-q">이번 영상에서 찾기</label><input id="batch-q" name="q" data-no-draft value="'+e(view.golfQuery||'')+'" placeholder="예: 힘 빼기, 눌러치기"><div><label class="sr-only" for="batch-category">분류</label><select id="batch-category" name="category" data-no-draft>'+filters.map(([id,t])=>'<option value="'+id+'" '+(id===selected?'selected':'')+'>'+t+'</option>').join('')+'</select><button class="g-btn">찾기</button></div></form><p class="g-meta">제목을 누르면 장면과 핵심 시점이 펼쳐집니다.</p>'+ht+golf.map(row).join('')+(!golf.length&&!exercises.length?'<p role="status">조건에 맞는 영상이 없습니다.</p>':'')+'</section>','videos');
   }
@@ -841,7 +842,7 @@ window.GolfHub = (() => {
     api.app.addEventListener('submit',ev=>{
       const form=ev.target.closest('[data-g-form]'); if(!form) return;
       ev.preventDefault(); const fd=new FormData(form), text=n=>String(fd.get(n)||'').trim(), all=n=>fd.getAll(n).map(String);
-      if(form.dataset.gForm==='batch-search')return go('added',null,{golfQuery:text('q'),cat:text('category')||null,golfClub:null,golfArchive:null,sourceId:current.sourceId||null});
+      if(form.dataset.gForm==='batch-search')return go('added',null,{golfQuery:text('q'),cat:text('category')||null,golfClub:null,golfArchive:null,golfSeen:current.golfSeen||'unseen',sourceId:current.sourceId||null});
       if(form.dataset.gForm==='key-search')return go('key-messages',null,{golfQuery:text('q'),cat:text('section')||null,golfClub:selectedClub()||null,golfArchive:current?.golfArchive||null});
       if(form.dataset.gForm==='search') return api.go('search',{q:text('q'),scope:'all'});
       if(form.dataset.gForm==='video') {

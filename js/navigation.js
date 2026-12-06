@@ -70,7 +70,7 @@ window.AppNavigation = (() => {
         return {...v,golfSeen:v.golfSeen||'unseen'};
       }catch{return null;}
     }
-    function resolveLibrary(v){return isLibrary(v)&&!v.golfSeen?{...v,golfSeen:savedLibrary()?.golfSeen||'unseen'}:v;}
+    function resolveLibrary(v){if(v?.name==='golf-hub'&&v.golfTab==='added'&&!v.golfSeen)return {...v,golfSeen:'unseen'};return isLibrary(v)&&!v.golfSeen?{...v,golfSeen:savedLibrary()?.golfSeen||'unseen'}:v;}
     function saveLibrary(v){
       if(!isLibrary(v))return;
       const stored={...v,golfId:v.golfTab==='topic'?v.golfId:null};
