@@ -3920,6 +3920,121 @@
           "label": "팔을 두고 몸 회전으로 휘두르는 연습"
         }
       ]
+    },
+    {
+      "id": "hWR3uQxyuD8",
+      "source": "https://www.youtube.com/watch?v=hWR3uQxyuD8",
+      "message": "오른쪽 어깨의 전방 이동과 하강을 비교하고 분리 그립에서 작은 원호로 연결합니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-06",
+      "moments": [
+        {
+          "s": 14,
+          "label": "오른쪽 어깨가 앞으로 나오는 동작 비교"
+        },
+        {
+          "s": 52,
+          "label": "손을 나눠 잡는 준비"
+        },
+        {
+          "s": 94,
+          "label": "샤프트와 발의 방향을 맞추는 부분 동작"
+        },
+        {
+          "s": 132,
+          "label": "손을 모아 작은 원호로 연결"
+        }
+      ]
+    },
+    {
+      "id": "w2or6cJpubk",
+      "source": "https://www.youtube.com/watch?v=w2or6cJpubk",
+      "message": "드라이버 슬로모션에서 임팩트까지 오른팔 굽힘과 헤드 통과를 비교합니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-06",
+      "moments": [
+        {
+          "s": 9,
+          "label": "임팩트까지 오른팔 굽힘 화면 안내"
+        }
+      ]
+    },
+    {
+      "id": "gkMc7gCA_eI",
+      "source": "https://www.youtube.com/watch?v=gkMc7gCA_eI",
+      "message": "왼손으로 오른팔꿈치를 잡고 몸통을 돌리는 부분 드릴입니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-06",
+      "moments": [
+        {
+          "s": 0,
+          "label": "팔꿈치를 잡고 몸통을 돌리는 드릴"
+        }
+      ]
+    },
+    {
+      "id": "nnN6cry9yA8",
+      "source": "https://www.youtube.com/watch?v=nnN6cry9yA8",
+      "message": "힙턴 자체와 상체가 뒤로 누워지는 동작을 구분하는 비교 자료입니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-06",
+      "moments": [
+        {
+          "s": 0,
+          "label": "힙턴과 슬라이스 질문·동작 비교"
+        }
+      ]
+    },
+    {
+      "id": "Vygvbux6EmI",
+      "source": "https://www.youtube.com/watch?v=Vygvbux6EmI",
+      "message": "가슴·골반의 출발과 팔이 떨어지는 순서를 도식으로 비교합니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-06",
+      "moments": [
+        {
+          "s": 0,
+          "label": "가슴·골반 출발과 팔 하강 순서"
+        }
+      ]
+    },
+    {
+      "id": "Mp-vixx6x8I",
+      "source": "https://www.youtube.com/watch?v=Mp-vixx6x8I",
+      "message": "몸이 먼저 돌거나 팔로 당기는 모습과 팔 전체의 회전 드릴을 비교합니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-06",
+      "moments": [
+        {
+          "s": 2,
+          "label": "몸이 먼저 돌거나 팔로 당기는 원인 설명"
+        },
+        {
+          "s": 18,
+          "label": "팔을 뻗어 회전하는 드릴"
+        },
+        {
+          "s": 40,
+          "label": "공을 보며 스윙으로 연결"
+        }
+      ]
+    },
+    {
+      "id": "arVcNZPDoBc",
+      "source": "https://www.youtube.com/watch?v=arVcNZPDoBc",
+      "message": "몸의 흐름 뒤 팔이 접히는 시범과 팔로 당기는 모습을 비교합니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-06",
+      "moments": [
+        {
+          "s": 1,
+          "label": "팔은 달려 있다는 원본 감각 설명"
+        },
+        {
+          "s": 25,
+          "label": "몸의 움직임 뒤 팔 접힘과 당김 비교"
+        }
+      ]
     }
   ],
   "updatedAt": "2026-11-05"
