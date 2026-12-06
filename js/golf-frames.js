@@ -784,22 +784,7 @@ window.GolfFrames = {
       "height": 426
     }
   ],
-  "JhE2A-kCaLI": [
-    {
-      "src": "media/golf-frames/JhE2A-kCaLI-1.webp",
-      "time": 4.94,
-      "label": "스윙 폭 시범",
-      "width": 240,
-      "height": 426
-    },
-    {
-      "src": "media/golf-frames/JhE2A-kCaLI-2.webp",
-      "time": 13.49,
-      "label": "몸과 클럽 통과",
-      "width": 240,
-      "height": 426
-    }
-  ],
+
   "2UR4UFtx1R0": [
     {
       "src": "media/golf-frames/2UR4UFtx1R0-1.webp",
@@ -880,22 +865,7 @@ window.GolfFrames = {
       "height": 426
     }
   ],
-  "0HjpF1MOwAw": [
-    {
-      "src": "media/golf-frames/0HjpF1MOwAw-1.webp",
-      "time": 2.64,
-      "label": "팔꿈치와 옆구리",
-      "width": 240,
-      "height": 426
-    },
-    {
-      "src": "media/golf-frames/0HjpF1MOwAw-2.webp",
-      "time": 4.8,
-      "label": "임팩트 손목 시범",
-      "width": 240,
-      "height": 426
-    }
-  ],
+
   "IMjI_VqsQsg": [
     {
       "src": "media/golf-frames/IMjI_VqsQsg-1.webp",
@@ -912,22 +882,7 @@ window.GolfFrames = {
       "height": 426
     }
   ],
-  "2CplOC4flsA": [
-    {
-      "src": "media/golf-frames/2CplOC4flsA-1.webp",
-      "time": 4.24,
-      "label": "전환과 손목",
-      "width": 240,
-      "height": 426
-    },
-    {
-      "src": "media/golf-frames/2CplOC4flsA-2.webp",
-      "time": 6.4,
-      "label": "팔꿈치와 회전",
-      "width": 240,
-      "height": 426
-    }
-  ],
+
   "g2AXYPKdCik": [
     {
       "src": "media/golf-frames/g2AXYPKdCik-1.webp",
@@ -3315,22 +3270,7 @@ Object.assign(window.GolfFrames,{
       "height": 568
     }
   ],
-  "kCF-3y8eteg": [
-    {
-      "src": "media/golf-frames/kCF-3y8eteg-1.webp",
-      "time": 1,
-      "label": "설명·준비 장면",
-      "width": 320,
-      "height": 568
-    },
-    {
-      "src": "media/golf-frames/kCF-3y8eteg-2.webp",
-      "time": 4,
-      "label": "핵심 동작·적용 장면",
-      "width": 320,
-      "height": 568
-    }
-  ],
+
   "w6sc7EW4tf0": [
     {
       "src": "media/golf-frames/w6sc7EW4tf0-1.webp",

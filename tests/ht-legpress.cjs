@@ -9,6 +9,6 @@ assert(seed.exercises.some(e=>e.id==='pt_legpress'));assert(ctx.window.ExerciseM
 const c=ctx.window.GolfContent;assert.equal(c.videos.filter(v=>v.id==='1lD1Lhk-2Lc').length,1);
 assert(!c.videos.some(v=>v.id==='Fk_3CjorpVA'));
 assert(!c.videoCollections['short-game'].includes('Fk_3CjorpVA'));
-for(const id of ['1lD1Lhk-2Lc','va8Oz-nSxcI','0HjpF1MOwAw','2CplOC4flsA'])assert(!c.videoGroupFor(c.videos.find(v=>v.id===id)).id.startsWith('backswing-'));
+for(const id of ['1lD1Lhk-2Lc','va8Oz-nSxcI','0HjpF1MOwAw','2CplOC4flsA'].filter(id=>!c.removedVideoIds.includes(id)))assert(!c.videoGroupFor(c.videos.find(v=>v.id===id)).id.startsWith('backswing-'));
 assert.equal(c.videoGroupFor(c.videos.find(v=>v.id==='g2AXYPKdCik')).id,'backswing-arm');
 console.log('PASS: requested HT leg-press retirement, no offline assets, preserved PT leg press and golf scope/deduplication.');

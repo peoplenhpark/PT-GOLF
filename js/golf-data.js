@@ -2602,44 +2602,7 @@ window.GolfContent = {
       "publishedAt": "2024-10-28T22:30:00.000Z",
       "addedAt": "2026-10-06T16:52:43.139Z"
     },
-    {
-      "id": "JhE2A-kCaLI",
-      "title": "스윙 폭·오른어깨·통과 경로 비교",
-      "originalTitle": "100만원 주고 배운 3가지 스윙 팁",
-      "channel": "GOLF ZZAL",
-      "duration": "0:19",
-      "durationSeconds": 19,
-      "presentation": "original",
-      "topics": [
-        "회전·순서",
-        "팔·타이밍"
-      ],
-      "evidence": "2026-10-07 원본 제목·설명란·10개 표본 장면과 화면 문구 확인. 전체 음성 전사는 하지 않았습니다.",
-      "summary": "여러 짧은 시범에서 스윙 폭, 오른어깨의 높이, 공을 통과하는 몸과 클럽의 관계를 비교합니다.",
-      "points": [
-        "서로 다른 세 가지 시범을 모은 편집 영상입니다.",
-        "화면 문구와 각 시범을 함께 보되 한 가지 교정으로 합치지 않습니다.",
-        "제목의 레슨 금액은 효과를 검증한 수치가 아닙니다."
-      ],
-      "moments": [
-        {
-          "s": 4.94,
-          "label": "스윙 폭 시범"
-        },
-        {
-          "s": 13.49,
-          "label": "몸과 클럽 통과"
-        }
-      ],
-      "connection": "첫 레슨의 오른팔 힘 빼기·몸통으로 넓게 시작을 우선하고, 이 영상에서 보이는 차이는 추가 질문으로 기록합니다.",
-      "question": "이 세 가지 시범 중 현재 제 레슨 과제에 필요한 내용과 보류할 내용은 무엇인가요?",
-      "observationPractice": {
-        "action": "여러 짧은 시범에서 스윙 폭, 오른어깨의 높이, 공을 통과하는 몸과 클럽의 관계를 비교합니다.",
-        "feel": "같은 각도의 내 스윙에서 스윙 폭·오른어깨·통과 경로 비교에 해당하는 구간을 비교하고, 현재 레슨 과제와 다른 느낌은 별도로 기록하세요."
-      },
-      "publishedAt": "2026-09-29T02:01:25.000Z",
-      "addedAt": "2026-10-06T16:52:43.139Z"
-    },
+
     {
       "id": "2UR4UFtx1R0",
       "title": "그립 · 오른손 검지 접촉 위치",
@@ -2826,43 +2789,7 @@ window.GolfContent = {
       "publishedAt": "2025-10-21T03:00:39.000Z",
       "addedAt": "2026-10-06T16:52:43.139Z"
     },
-    {
-      "id": "0HjpF1MOwAw",
-      "title": "임팩트 · 오른팔꿈치와 오른손 스냅",
-      "originalTitle": "프로들이 가볍게 쳐도 공이 멀리가는 비밀은 오른팔꿈치 옆구리에 붙이고 임팩트 구간에 오른손 스냅으로 임팩을 합니다",
-      "channel": "PuttingASMR",
-      "duration": "0:06",
-      "durationSeconds": 6,
-      "presentation": "original",
-      "topics": [
-        "팔·타이밍"
-      ],
-      "evidence": "2026-10-07 원본 제목·설명란·10개 표본 장면과 화면 문구 확인. 전체 음성 전사는 하지 않았습니다.",
-      "summary": "짧은 반복 시범과 화면 자막은 임팩트 구간의 오른팔꿈치·옆구리 관계와 오른손 스냅을 설명합니다.",
-      "points": [
-        "초록색 연습 도구로 임팩트 부근의 동작을 보여 줍니다.",
-        "백스윙의 오른팔 위치가 아니라 내려온 뒤의 팔과 손을 다룹니다.",
-        "손목 스냅을 의식하는 연습은 기존 레슨과 충돌하는지 먼저 확인할 참고 자료입니다."
-      ],
-      "moments": [
-        {
-          "s": 2.64,
-          "label": "팔꿈치와 옆구리"
-        },
-        {
-          "s": 4.8,
-          "label": "임팩트 손목 시범"
-        }
-      ],
-      "connection": "첫 레슨의 오른팔 힘 빼기·몸통으로 넓게 시작을 우선하고, 이 영상에서 보이는 차이는 추가 질문으로 기록합니다.",
-      "question": "임팩트 스냅을 강조하는 이 자료는 세부 조작을 줄이라는 제 레슨과 어떻게 구분해야 하나요?",
-      "observationPractice": {
-        "action": "짧은 반복 시범과 화면 자막은 임팩트 구간의 오른팔꿈치·옆구리 관계와 오른손 스냅을 설명합니다.",
-        "feel": "같은 각도의 내 스윙에서 임팩트 · 오른팔꿈치와 오른손 스냅에 해당하는 구간을 비교하고, 현재 레슨 과제와 다른 느낌은 별도로 기록하세요."
-      },
-      "publishedAt": "2026-10-02T02:55:21.000Z",
-      "addedAt": "2026-10-06T16:52:43.139Z"
-    },
+
     {
       "id": "IMjI_VqsQsg",
       "title": "회전 막힘 점검 · 오른발을 꽉 버티지 않기",
@@ -2926,43 +2853,7 @@ window.GolfContent = {
         "T2FBx83DXvg"
       ]
     },
-    {
-      "id": "2CplOC4flsA",
-      "title": "전환 · 오른손 힌지와 팔꿈치·몸통 연결",
-      "originalTitle": "빠르고 강하게 임팩 되면서 공이 총알처럼 날라갑니다 다운스윙 전환동작에서 오른손 힌지 만들고 오른팔꿈치 옆구리에 붙이면서 바디턴 하면",
-      "channel": "PuttingASMR",
-      "duration": "0:08",
-      "durationSeconds": 8,
-      "presentation": "original",
-      "topics": [
-        "팔·타이밍"
-      ],
-      "evidence": "2026-10-07 원본 제목·설명란·10개 표본 장면과 화면 문구 확인. 전체 음성 전사는 하지 않았습니다.",
-      "summary": "화면 자막과 시범은 다운스윙 전환에서 손목 힌지, 오른팔꿈치, 몸통 회전을 연결해 보여 줍니다.",
-      "points": [
-        "전체 스윙 뒤에 전환 구간을 나누어 보여 줍니다.",
-        "백스윙 시 몸통 회전과 구별해 다운스윙 자료로 분류했습니다.",
-        "속도·비거리 효과를 보장하거나 특정 팔꿈치 위치를 강제로 만들라는 처방은 아닙니다."
-      ],
-      "moments": [
-        {
-          "s": 4.24,
-          "label": "전환과 손목"
-        },
-        {
-          "s": 6.4,
-          "label": "팔꿈치와 회전"
-        }
-      ],
-      "connection": "첫 레슨의 오른팔 힘 빼기·몸통으로 넓게 시작을 우선하고, 이 영상에서 보이는 차이는 추가 질문으로 기록합니다.",
-      "question": "전환에서 손목과 팔꿈치를 따로 조작하지 않아도 이 연결이 나오는지 제 스윙으로 확인해 주세요.",
-      "observationPractice": {
-        "action": "화면 자막과 시범은 다운스윙 전환에서 손목 힌지, 오른팔꿈치, 몸통 회전을 연결해 보여 줍니다.",
-        "feel": "같은 각도의 내 스윙에서 전환 · 오른손 힌지와 팔꿈치·몸통 연결에 해당하는 구간을 비교하고, 현재 레슨 과제와 다른 느낌은 별도로 기록하세요."
-      },
-      "publishedAt": "2026-09-30T08:55:38.000Z",
-      "addedAt": "2026-10-06T16:52:43.139Z"
-    },
+
     {
       "id": "g2AXYPKdCik",
       "title": "백스윙·다운스윙의 겨드랑이 연결 비교",
@@ -4562,7 +4453,7 @@ window.GolfContent = {
         "회전·순서"
       ],
       "relatedVideoIds": [
-        "JhE2A-kCaLI",
+
         "ZBYKvzsKbyU",
         "WQbV4r6m2Ww"
       ],
@@ -9552,7 +9443,7 @@ window.GolfContent.videoGroups = [
       "xUgGGs2Rh3w",
       "1lD1Lhk-2Lc",
       "va8Oz-nSxcI",
-      "2CplOC4flsA",
+
       "ZVyCmpxNXa4",
       "eRSTJTcMFjE",
       "Ks-9y9yLols",
@@ -9743,7 +9634,7 @@ window.GolfContent.videoGroups = [
       "qJRYOqhK-2c",
       "qVHPT2eU5gY",
       "M-ryH3IhUXI",
-      "0HjpF1MOwAw",
+
       "XgPPBzZKzNM",
       "xys5zZWka6M",
       "VGya7_OVLYo",
@@ -9812,7 +9703,7 @@ window.GolfContent.videoGroups = [
     "videoIds": [
       "YD9lLDhvy8c",
       "-h77kU-fpjg",
-      "JhE2A-kCaLI",
+
       "dtnFgYXYfBE",
       "f4in6LXwJfs",
       "6DFYCkg5ChY",
@@ -10520,12 +10411,7 @@ window.GolfContent.clubReviews = {
     "reviewedAt": "2026-10-19",
     "basis": "source-explanation-or-demonstration"
   },
-  "JhE2A-kCaLI": {
-    "value": "unknown",
-    "reason": "여러 사람·여러 촬영의 스윙 팁이 편집되어 있습니다. 동일한 적용 클럽이나 공통 지침의 범위가 명확하지 않습니다.",
-    "reviewedAt": "2026-10-19",
-    "basis": "unresolved"
-  },
+
   "2UR4UFtx1R0": {
     "value": "unknown",
     "reason": "오른손 검지와 그립 접촉을 가까이 보여 주지만 두 클럽에 같은 방식으로 적용한다는 설명은 확인되지 않았습니다.",
@@ -10550,24 +10436,14 @@ window.GolfContent.clubReviews = {
     "reviewedAt": "2026-10-19",
     "basis": "source-explanation-or-demonstration"
   },
-  "0HjpF1MOwAw": {
-    "value": "unknown",
-    "reason": "막대를 든 팔꿈치·손목 시범이며 실제 클럽별 타격 조건과 적용 범위가 확인되지 않았습니다.",
-    "reviewedAt": "2026-10-19",
-    "basis": "unresolved"
-  },
+
   "IMjI_VqsQsg": {
     "value": "iron",
     "reason": "아이언을 이용해 오른발 지지와 회전 막힘을 비교하는 원본 시범을 확인했습니다.",
     "reviewedAt": "2026-10-19",
     "basis": "source-explanation-or-demonstration"
   },
-  "2CplOC4flsA": {
-    "value": "driver",
-    "reason": "원본 화면에 드라이버 스윙을 명시하고 티샷·큰 헤드의 전환 동작을 보여 줍니다.",
-    "reviewedAt": "2026-10-19",
-    "basis": "source-explanation-or-demonstration"
-  },
+
   "g2AXYPKdCik": {
     "value": "iron",
     "reason": "아이언으로 백스윙·다운스윙의 겨드랑이 연결을 비교하는 장면을 확인했습니다.",
@@ -11583,11 +11459,7 @@ window.GolfContent.keyMessages = {
     "text": "다운스윙에서 오른어깨를 아래로만 또는 옆으로만 쓰는 동작을 비교한다. 어깨와 손의 경로를 함께 본다.",
     "kind": "observation"
   },
-  "JhE2A-kCaLI": {
-    "moments": [{"s": 4.94, "label": "스윙 폭 시범"}, {"s": 13.49, "label": "몸과 클럽 통과"}],
-    "text": "스윙 폭·오른어깨 높이·통과 경로를 비교한 여러 시범. 서로 다른 교정을 한 가지 지시로 합치지 않는다.",
-    "kind": "observation"
-  },
+
   "2UR4UFtx1R0": {
     "moments": [{"s": 7.82, "label": "검지와 그립이 닿는 위치"}],
     "text": "오른손 검지와 그립이 닿는 위치를 근접 시범으로 비교한다. 검지에 더 힘주라는 처방은 확인하지 않았다.",
@@ -11613,21 +11485,13 @@ window.GolfContent.keyMessages = {
     "text": "한 손에서 양손으로 연결해 클럽이 앞으로 통과하는 시범. 손으로 세게 던지는 동작과 구분한다.",
     "kind": "observation"
   },
-  "0HjpF1MOwAw": {
-    "moments": [{"s":2.64,"label":"팔꿈치와 옆구리"},{"s":4.8,"label":"임팩트 손목 시범"}],
-    "text": "임팩트의 오른팔꿈치·옆구리 관계와 손 스냅을 보여 준다. 의도적 스냅은 현재 레슨과 별도로 비교한다.",
-    "kind": "observation"
-  },
+
   "IMjI_VqsQsg": {
     "moments": [{"s":3,"label":"몸이 밀리는 예"},{"s":20,"label":"발바닥 압력 시범"},{"s":37,"label":"회전 연결 확인"}],
     "text": "오른발 안쪽을 과하게 버티는 경우와 편한 회전을 비교한다. 몸이 옆으로 밀리는지도 함께 본다.",
     "kind": "observation"
   },
-  "2CplOC4flsA": {
-    "moments": [{"s":4.24,"label":"전환과 손목"},{"s":6.4,"label":"팔꿈치와 회전"}],
-    "text": "다운스윙 전환의 손목 힌지·오른팔꿈치·몸통 연결을 비교한다. 팔꿈치를 강제로 고정하는 지침은 아니다.",
-    "kind": "observation"
-  },
+
   "g2AXYPKdCik": {
     "moments": [{"s":3.96,"label":"백스윙 왼쪽 겨드랑이"},{"s":5.58,"label":"다운스윙 오른쪽 겨드랑이"}],
     "text": "백스윙은 왼쪽, 다운스윙은 오른쪽 겨드랑이 연결을 비교한다. 양팔을 계속 세게 조이라는 뜻은 아니다.",
@@ -13103,52 +12967,7 @@ window.GolfContent.finalLessonPractice = {
     },
     "group": "backswing-arm"
   },
-  {
-    "video": {
-      "id": "kCF-3y8eteg",
-      "title": "스윙 일반 · 부드러운 드라이버 연결",
-      "originalTitle": "부드럽지만 강력한 임팩스윙 #golf",
-      "channel": "royal golf swing",
-      "duration": "0:08",
-      "durationSeconds": 8,
-      "presentation": "original",
-      "category": "드라이버",
-      "topics": [
-        "회전·순서"
-      ],
-      "tags": [
-        "스윙 일반"
-      ],
-      "summary": "드라이버가 탑에서 내려와 피니시로 이어지는 짧은 스윙 흐름을 관찰합니다.",
-      "points": [
-        "드라이버가 탑에서 내려와 피니시로 이어지는 짧은 스윙 흐름을 관찰합니다.",
-        "시범의 부드러움과 속도는 화면 관찰로 구분하며 비거리나 힘의 크기를 추정하지 않습니다.",
-        "모양·속도를 그대로 복제하기보다 현재 레슨의 편한 스윙과 일관성을 기준으로 비교합니다."
-      ],
-      "moments": [
-        {
-          "s": 0,
-          "label": "어드레스에서 탑으로 연결"
-        },
-        {
-          "s": 3,
-          "label": "탑 이후 피니시 흐름"
-        }
-      ],
-      "question": "이 영상의 스윙 일반 설명을 제 현재 레슨 기준과 어떻게 구분해 비교하면 좋을까요?",
-      "observationPractice": {
-        "action": "드라이버가 탑에서 내려와 피니시로 이어지는 짧은 스윙 흐름을 관찰합니다.",
-        "feel": "시범의 부드러움과 속도는 화면 관찰로 구분하며 비거리나 힘의 크기를 추정하지 않습니다."
-      },
-      "practiceCaution": "모양·속도를 그대로 복제하기보다 현재 레슨의 편한 스윙과 일관성을 기준으로 비교합니다.",
-      "connection": "11.11 마지막 레슨의 기준은 유지하고 이 자료는 사용자가 지정한 별도 참고로 비교합니다.",
-      "evidence": "원본 메타데이터·표본 프레임·화면 문구 및 확보된 자동자막/전사 대조. 음악·무의미 자동전사는 제외. 전체 연속 시청 검증은 아님.",
-      "addedAt": "2026-11-21",
-      "publishedAt": "2026-11-16",
-      "userClassification": "스윙 일반"
-    },
-    "group": "common"
-  },
+
   {
     "video": {
       "id": "w6sc7EW4tf0",
@@ -13198,10 +13017,10 @@ window.GolfContent.finalLessonPractice = {
 ];
  c.clubLabels.putter="퍼터";c.videoGroups.push({id:"screen",title:"스크린",description:"골프존 퍼팅·구질·거리 공략. 장비·매트·그린 조건을 구분합니다.",videoIds:[]});
  for(const {video,group} of rows){c.videos.push(video);c.videoGroups.find(g=>g.id===group).videoIds.push(video.id);}
- Object.assign(c.clubReviews,{"I8qaAlp-O98":{"value":"putter","reason":"원본에서 스크린 퍼팅과 퍼터 사용을 설명합니다."},"sutlERhhZS8":{"value":"putter","reason":"원본에서 스크린 퍼팅과 퍼터 사용을 설명합니다."},"apeli0ui9PA":{"value":"putter","reason":"원본에서 스크린 퍼팅과 퍼터 사용을 설명합니다."},"GsDnZDeJGb0":{"value":"driver","reason":"사용자 지정 스크린와 원본 설명·시범을 대조했습니다."},"gcbA-sN3k3U":{"value":"driver","reason":"사용자 지정 골프 드라이버 힘빼기와 원본 설명·시범을 대조했습니다."},"9pzX-vfrGCI":{"value":"driver","reason":"사용자 지정 드라이버 일반(채찍)와 원본 설명·시범을 대조했습니다."},"OoI1WpA6TY4":{"value":"iron","reason":"사용자 지정 아이언 다운스윙(눌러치기)와 원본 설명·시범을 대조했습니다."},"r_EZy2BGHtY":{"value":"iron","reason":"사용자 지정 아이언 다운스윙(눌러치기)와 원본 설명·시범을 대조했습니다."},"NoMfGK2tSuY":{"value":"iron","reason":"사용자 지정 아이언 일반와 원본 설명·시범을 대조했습니다."},"R3dwUXhxNWw":{"value":"unknown","reason":"사용자 지정 일반 분류이며 시범만으로 아이언·드라이버 공통 적용을 확정하지 않습니다."},"EwCnfWFyh6A":{"value":"unknown","reason":"사용자 지정 일반 분류이며 시범만으로 아이언·드라이버 공통 적용을 확정하지 않습니다."},"we4dVlrvmHs":{"value":"unknown","reason":"사용자 지정 일반 분류이며 시범만으로 아이언·드라이버 공통 적용을 확정하지 않습니다."},"UeuD7pMJ8E4":{"value":"unknown","reason":"사용자 지정 일반 분류이며 시범만으로 아이언·드라이버 공통 적용을 확정하지 않습니다."},"kCF-3y8eteg":{"value":"driver","reason":"사용자 지정 스윙 일반와 원본 설명·시범을 대조했습니다."},"w6sc7EW4tf0":{"value":"unknown","reason":"사용자 지정 일반 분류이며 시범만으로 아이언·드라이버 공통 적용을 확정하지 않습니다."}});Object.assign(c.keyMessages,{"I8qaAlp-O98":{"text":"남은 거리로 매트 한 칸의 컵수를 정하고 공 위치와 조준 방향을 함께 확인합니다.","kind":"explanation","moments":[{"s":37,"label":"남은 거리를 매트 한 칸의 컵수로 보기"},{"s":129,"label":"공 놓는 위치와 인식 범위"},{"s":219,"label":"반컵·클럽·격자 단위 구분"},{"s":262,"label":"10m·네 컵 예시 적용"}],"reviewedAt":"2026-11-21"},"sutlERhhZS8":{"text":"한 칸 대각선의 거리별 컵수와 공 위치를 바꿔 조준 각도를 조절하는 방법을 비교합니다.","kind":"explanation","moments":[{"s":64,"label":"공 위치·대각선과 남은 거리의 컵수"},{"s":225,"label":"반 칸 조준과 절반 컵수"},{"s":353,"label":"1컵 적게 보고 1m 길게 치는 제안"},{"s":557,"label":"3m 이내 컵수 조정 제안"},{"s":642,"label":"실전 코스 적용 예시"}],"reviewedAt":"2026-11-21"},"apeli0ui9PA":{"text":"자신의 평균 구질·거리를 확인하고 퍼팅 거리감과 매트 조준 기준을 나누어 봅니다.","kind":"explanation","moments":[{"s":125,"label":"80% 느낌과 평균 구질·거리 확인"},{"s":400,"label":"어프로치에서 공 차이 비교"},{"s":584,"label":"그린 3.1에서 퍼팅 거리감 기준"},{"s":699,"label":"매트에 거리·컵수 기준 잡기"},{"s":929,"label":"조준 기준의 거리·컵수를 함께 줄이기"}],"reviewedAt":"2026-11-21"},"GsDnZDeJGb0":{"text":"그립을 과하게 쥐지 않고 클럽헤드 무게를 느끼는 화면 안내와 시범을 비교합니다.","kind":"observation","moments":[{"s":0,"label":"그립 긴장과 헤드 무게 안내"}],"reviewedAt":"2026-11-21"},"gcbA-sN3k3U":{"text":"헤드 무게를 이기려 하지 않고 헤드가 움직일 때 과하게 개입하는지 비교합니다.","kind":"observation","moments":[{"s":0,"label":"헤드 무게를 이기지 않는 시범"},{"s":12,"label":"헤드를 붙잡는 비교와 편한 연결"}],"reviewedAt":"2026-11-21"},"9pzX-vfrGCI":{"text":"채찍이라는 화면 비유에서 클럽이 내려오고 끝으로 힘이 전달되는 흐름을 관찰합니다.","kind":"observation","moments":[{"s":1,"label":"내려오는 클럽과 채찍 비유"},{"s":5,"label":"회전 뒤 헤드가 통과하는 장면"}],"reviewedAt":"2026-11-21"},"OoI1WpA6TY4":{"text":"손목을 일부러 돌리는 비교와 손바닥으로 누르는 힘을 이어가는 원본 드릴을 구분합니다.","kind":"explanation","moments":[{"s":3,"label":"손바닥을 누르는 방향 안내"},{"s":16,"label":"일부러 릴리스 회전하지 않는 비교"}],"reviewedAt":"2026-11-21"},"r_EZy2BGHtY":{"text":"꺾기·회전·오른손으로 왼손을 누르는 세 단계와 손바닥 방향을 비교합니다.","kind":"explanation","moments":[{"s":0,"label":"꺾기·회전과 손바닥 방향"},{"s":5,"label":"오른손으로 왼손을 누르는 드릴"}],"reviewedAt":"2026-11-21"},"NoMfGK2tSuY":{"text":"왼손이 빠져나가는 느낌과 백스윙 전 준비 자세를 설명한 원본을 비교합니다.","kind":"explanation","moments":[{"s":0,"label":"왼손이 빠져나가는 스윙 설명"},{"s":31,"label":"백스윙과 힙 이동 비교"},{"s":50,"label":"준비 기울기와 작은 체중 이동"}],"reviewedAt":"2026-11-21"},"R3dwUXhxNWw":{"text":"작은 스윙에서 오른어깨의 지지와 목표 쪽으로 뻗는 헤드의 관계를 비교합니다.","kind":"explanation","moments":[{"s":3,"label":"작은 스윙에서 오른어깨와 헤드 비교"},{"s":16,"label":"큰 스윙으로 연결하는 설명"}],"reviewedAt":"2026-11-21"},"EwCnfWFyh6A":{"text":"백스윙에서 왼팔을 몸에 붙인 비교와 겨드랑이 아래 공간을 둔 회전을 살펴봅니다.","kind":"observation","moments":[{"s":0,"label":"왼팔을 몸에 붙인 자세의 비교"},{"s":90,"label":"왼쪽 겨드랑이 아래 공간 안내"},{"s":125,"label":"다운스윙 하체 전환 연결"}],"reviewedAt":"2026-11-21"},"we4dVlrvmHs":{"text":"백스윙에서 내려오며 오른팔과 샤프트의 각도가 바뀌는 짧은 시범을 관찰합니다.","kind":"observation","moments":[{"s":1,"label":"백스윙에서 전환"},{"s":3,"label":"오른팔·샤프트 각도 강조"}],"reviewedAt":"2026-11-21"},"UeuD7pMJ8E4":{"text":"왼어깨가 턱 아래로 들어오는 회전과 테이크어웨이 때 클럽헤드·손 위치를 비교합니다.","kind":"observation","moments":[{"s":0,"label":"어깨 회전으로 시작하는 테이크어웨이"},{"s":64,"label":"중간 위치의 페이스 방향 확인"},{"s":104,"label":"척추 기울기와 헤드·손 위치 비교"}],"reviewedAt":"2026-11-21"},"kCF-3y8eteg":{"text":"드라이버가 탑에서 내려와 피니시로 이어지는 짧은 스윙 흐름을 관찰합니다.","kind":"observation","moments":[{"s":0,"label":"어드레스에서 탑으로 연결"},{"s":3,"label":"탑 이후 피니시 흐름"}],"reviewedAt":"2026-11-21"},"w6sc7EW4tf0":{"text":"하나·둘·하나 카운트와 탑 이후 가속을 연결한 짧은 리듬 시범을 봅니다.","kind":"observation","moments":[{"s":0,"label":"하나·둘로 올라가는 리듬"},{"s":2,"label":"다음 하나로 이어지는 가속"}],"reviewedAt":"2026-11-21"}});})();
+ Object.assign(c.clubReviews,{"I8qaAlp-O98":{"value":"putter","reason":"원본에서 스크린 퍼팅과 퍼터 사용을 설명합니다."},"sutlERhhZS8":{"value":"putter","reason":"원본에서 스크린 퍼팅과 퍼터 사용을 설명합니다."},"apeli0ui9PA":{"value":"putter","reason":"원본에서 스크린 퍼팅과 퍼터 사용을 설명합니다."},"GsDnZDeJGb0":{"value":"driver","reason":"사용자 지정 스크린와 원본 설명·시범을 대조했습니다."},"gcbA-sN3k3U":{"value":"driver","reason":"사용자 지정 골프 드라이버 힘빼기와 원본 설명·시범을 대조했습니다."},"9pzX-vfrGCI":{"value":"driver","reason":"사용자 지정 드라이버 일반(채찍)와 원본 설명·시범을 대조했습니다."},"OoI1WpA6TY4":{"value":"iron","reason":"사용자 지정 아이언 다운스윙(눌러치기)와 원본 설명·시범을 대조했습니다."},"r_EZy2BGHtY":{"value":"iron","reason":"사용자 지정 아이언 다운스윙(눌러치기)와 원본 설명·시범을 대조했습니다."},"NoMfGK2tSuY":{"value":"iron","reason":"사용자 지정 아이언 일반와 원본 설명·시범을 대조했습니다."},"R3dwUXhxNWw":{"value":"unknown","reason":"사용자 지정 일반 분류이며 시범만으로 아이언·드라이버 공통 적용을 확정하지 않습니다."},"EwCnfWFyh6A":{"value":"unknown","reason":"사용자 지정 일반 분류이며 시범만으로 아이언·드라이버 공통 적용을 확정하지 않습니다."},"we4dVlrvmHs":{"value":"unknown","reason":"사용자 지정 일반 분류이며 시범만으로 아이언·드라이버 공통 적용을 확정하지 않습니다."},"UeuD7pMJ8E4":{"value":"unknown","reason":"사용자 지정 일반 분류이며 시범만으로 아이언·드라이버 공통 적용을 확정하지 않습니다."},"w6sc7EW4tf0":{"value":"unknown","reason":"사용자 지정 일반 분류이며 시범만으로 아이언·드라이버 공통 적용을 확정하지 않습니다."}});Object.assign(c.keyMessages,{"I8qaAlp-O98":{"text":"남은 거리로 매트 한 칸의 컵수를 정하고 공 위치와 조준 방향을 함께 확인합니다.","kind":"explanation","moments":[{"s":37,"label":"남은 거리를 매트 한 칸의 컵수로 보기"},{"s":129,"label":"공 놓는 위치와 인식 범위"},{"s":219,"label":"반컵·클럽·격자 단위 구분"},{"s":262,"label":"10m·네 컵 예시 적용"}],"reviewedAt":"2026-11-21"},"sutlERhhZS8":{"text":"한 칸 대각선의 거리별 컵수와 공 위치를 바꿔 조준 각도를 조절하는 방법을 비교합니다.","kind":"explanation","moments":[{"s":64,"label":"공 위치·대각선과 남은 거리의 컵수"},{"s":225,"label":"반 칸 조준과 절반 컵수"},{"s":353,"label":"1컵 적게 보고 1m 길게 치는 제안"},{"s":557,"label":"3m 이내 컵수 조정 제안"},{"s":642,"label":"실전 코스 적용 예시"}],"reviewedAt":"2026-11-21"},"apeli0ui9PA":{"text":"자신의 평균 구질·거리를 확인하고 퍼팅 거리감과 매트 조준 기준을 나누어 봅니다.","kind":"explanation","moments":[{"s":125,"label":"80% 느낌과 평균 구질·거리 확인"},{"s":400,"label":"어프로치에서 공 차이 비교"},{"s":584,"label":"그린 3.1에서 퍼팅 거리감 기준"},{"s":699,"label":"매트에 거리·컵수 기준 잡기"},{"s":929,"label":"조준 기준의 거리·컵수를 함께 줄이기"}],"reviewedAt":"2026-11-21"},"GsDnZDeJGb0":{"text":"그립을 과하게 쥐지 않고 클럽헤드 무게를 느끼는 화면 안내와 시범을 비교합니다.","kind":"observation","moments":[{"s":0,"label":"그립 긴장과 헤드 무게 안내"}],"reviewedAt":"2026-11-21"},"gcbA-sN3k3U":{"text":"헤드 무게를 이기려 하지 않고 헤드가 움직일 때 과하게 개입하는지 비교합니다.","kind":"observation","moments":[{"s":0,"label":"헤드 무게를 이기지 않는 시범"},{"s":12,"label":"헤드를 붙잡는 비교와 편한 연결"}],"reviewedAt":"2026-11-21"},"9pzX-vfrGCI":{"text":"채찍이라는 화면 비유에서 클럽이 내려오고 끝으로 힘이 전달되는 흐름을 관찰합니다.","kind":"observation","moments":[{"s":1,"label":"내려오는 클럽과 채찍 비유"},{"s":5,"label":"회전 뒤 헤드가 통과하는 장면"}],"reviewedAt":"2026-11-21"},"OoI1WpA6TY4":{"text":"손목을 일부러 돌리는 비교와 손바닥으로 누르는 힘을 이어가는 원본 드릴을 구분합니다.","kind":"explanation","moments":[{"s":3,"label":"손바닥을 누르는 방향 안내"},{"s":16,"label":"일부러 릴리스 회전하지 않는 비교"}],"reviewedAt":"2026-11-21"},"r_EZy2BGHtY":{"text":"꺾기·회전·오른손으로 왼손을 누르는 세 단계와 손바닥 방향을 비교합니다.","kind":"explanation","moments":[{"s":0,"label":"꺾기·회전과 손바닥 방향"},{"s":5,"label":"오른손으로 왼손을 누르는 드릴"}],"reviewedAt":"2026-11-21"},"NoMfGK2tSuY":{"text":"왼손이 빠져나가는 느낌과 백스윙 전 준비 자세를 설명한 원본을 비교합니다.","kind":"explanation","moments":[{"s":0,"label":"왼손이 빠져나가는 스윙 설명"},{"s":31,"label":"백스윙과 힙 이동 비교"},{"s":50,"label":"준비 기울기와 작은 체중 이동"}],"reviewedAt":"2026-11-21"},"R3dwUXhxNWw":{"text":"작은 스윙에서 오른어깨의 지지와 목표 쪽으로 뻗는 헤드의 관계를 비교합니다.","kind":"explanation","moments":[{"s":3,"label":"작은 스윙에서 오른어깨와 헤드 비교"},{"s":16,"label":"큰 스윙으로 연결하는 설명"}],"reviewedAt":"2026-11-21"},"EwCnfWFyh6A":{"text":"백스윙에서 왼팔을 몸에 붙인 비교와 겨드랑이 아래 공간을 둔 회전을 살펴봅니다.","kind":"observation","moments":[{"s":0,"label":"왼팔을 몸에 붙인 자세의 비교"},{"s":90,"label":"왼쪽 겨드랑이 아래 공간 안내"},{"s":125,"label":"다운스윙 하체 전환 연결"}],"reviewedAt":"2026-11-21"},"we4dVlrvmHs":{"text":"백스윙에서 내려오며 오른팔과 샤프트의 각도가 바뀌는 짧은 시범을 관찰합니다.","kind":"observation","moments":[{"s":1,"label":"백스윙에서 전환"},{"s":3,"label":"오른팔·샤프트 각도 강조"}],"reviewedAt":"2026-11-21"},"UeuD7pMJ8E4":{"text":"왼어깨가 턱 아래로 들어오는 회전과 테이크어웨이 때 클럽헤드·손 위치를 비교합니다.","kind":"observation","moments":[{"s":0,"label":"어깨 회전으로 시작하는 테이크어웨이"},{"s":64,"label":"중간 위치의 페이스 방향 확인"},{"s":104,"label":"척추 기울기와 헤드·손 위치 비교"}],"reviewedAt":"2026-11-21"},"w6sc7EW4tf0":{"text":"하나·둘·하나 카운트와 탑 이후 가속을 연결한 짧은 리듬 시범을 봅니다.","kind":"observation","moments":[{"s":0,"label":"하나·둘로 올라가는 리듬"},{"s":2,"label":"다음 하나로 이어지는 가속"}],"reviewedAt":"2026-11-21"}});})();
 
 // Review dates and multi-club scope for the 2026-11-21 references.
-for(const id of ["I8qaAlp-O98","sutlERhhZS8","apeli0ui9PA","GsDnZDeJGb0","gcbA-sN3k3U","9pzX-vfrGCI","OoI1WpA6TY4","r_EZy2BGHtY","NoMfGK2tSuY","R3dwUXhxNWw","EwCnfWFyh6A","we4dVlrvmHs","UeuD7pMJ8E4","kCF-3y8eteg","w6sc7EW4tf0"])window.GolfContent.clubReviews[id].reviewedAt="2026-11-21";
+for(const id of ["I8qaAlp-O98","sutlERhhZS8","apeli0ui9PA","GsDnZDeJGb0","gcbA-sN3k3U","9pzX-vfrGCI","OoI1WpA6TY4","r_EZy2BGHtY","NoMfGK2tSuY","R3dwUXhxNWw","EwCnfWFyh6A","we4dVlrvmHs","UeuD7pMJ8E4","w6sc7EW4tf0"])window.GolfContent.clubReviews[id].reviewedAt="2026-11-21";
 window.GolfContent.clubReviews.apeli0ui9PA={value:"unknown",reason:"스크린 아이언·웨지·퍼팅을 함께 다룬 종합 자료입니다. 아이언·드라이버 공통 적용으로 분류하지 않습니다.",reviewedAt:"2026-11-21"};
 window.GolfContent.videos.find(v=>v.id==="apeli0ui9PA").category="스크린 종합";
 
@@ -14520,7 +14339,7 @@ window.GolfContent.videos.find(v=>v.id==="apeli0ui9PA").category="스크린 종�
  for(const {video,group} of rows){c.videos.push(video);c.videoGroups.find(g=>g.id===group).videoIds.push(video.id);}
  Object.assign(c.clubReviews,{"SBBqns3SpY8":{"value":"unknown","reason":"사용자 지정 일반 분류이며 시범만으로 아이언·드라이버 공통 적용을 확정하지 않습니다."},"qvUeIiYjRJY":{"value":"unknown","reason":"사용자 지정 일반 분류이며 시범만으로 아이언·드라이버 공통 적용을 확정하지 않습니다."},"hs6G3kXN-k0":{"value":"driver","reason":"사용자 지정 다운스윙와 원본 설명·시범을 대조했습니다."},"N3Vz5_en9RE":{"value":"driver","reason":"사용자 지정 스윙 일반와 원본 설명·시범을 대조했습니다."},"O52PKt0CPTk":{"value":"unknown","reason":"사용자 지정 일반 분류이며 시범만으로 아이언·드라이버 공통 적용을 확정하지 않습니다."},"tv4oZhlxqeM":{"value":"unknown","reason":"사용자 지정 일반 분류이며 시범만으로 아이언·드라이버 공통 적용을 확정하지 않습니다."},"R28aOGiIFBo":{"value":"unknown","reason":"사용자 지정 일반 분류이며 시범만으로 아이언·드라이버 공통 적용을 확정하지 않습니다."},"aYmxQCC2aXE":{"value":"unknown","reason":"사용자 지정 일반 분류이며 시범만으로 아이언·드라이버 공통 적용을 확정하지 않습니다."},"8nCtBMNf9Fs":{"value":"iron","reason":"사용자 지정 백스윙와 원본 설명·시범을 대조했습니다."},"4SQpy20tQeU":{"value":"driver","reason":"사용자 지정 드라이버와 원본 설명·시범을 대조했습니다."},"7lSPZEEv0uY":{"value":"driver","reason":"사용자 지정 드라이버와 원본 설명·시범을 대조했습니다."},"RaNWzMAQOCY":{"value":"driver","reason":"사용자 지정 드라이버 백스윙와 원본 설명·시범을 대조했습니다."},"h_f83jIIMyo":{"value":"unknown","reason":"사용자 지정 일반 분류이며 시범만으로 아이언·드라이버 공통 적용을 확정하지 않습니다."},"60GatQWuaE8":{"value":"driver","reason":"사용자 지정 드라이버 다운스윙와 원본 설명·시범을 대조했습니다."},"jdQH9uAMsTg":{"value":"unknown","reason":"사용자 지정 일반 분류이며 시범만으로 아이언·드라이버 공통 적용을 확정하지 않습니다."},"j16qRQQCIa8":{"value":"unknown","reason":"사용자 지정 일반 분류이며 시범만으로 아이언·드라이버 공통 적용을 확정하지 않습니다."},"pm0ABNRNDvw":{"value":"unknown","reason":"사용자 지정 일반 분류이며 시범만으로 아이언·드라이버 공통 적용을 확정하지 않습니다."},"Uh2nNpZ5oyQ":{"value":"driver","reason":"사용자 지정 드라이버와 원본 설명·시범을 대조했습니다."},"lDSiAtpkvgY":{"value":"driver","reason":"사용자 지정 실전와 원본 설명·시범을 대조했습니다."},"3GNOxszYqLE":{"value":"unknown","reason":"사용자 지정 일반 분류이며 시범만으로 아이언·드라이버 공통 적용을 확정하지 않습니다."},"1avE6xLVk3k":{"value":"driver","reason":"사용자 지정 드라이버와 원본 설명·시범을 대조했습니다."},"onGb9akYkw0":{"value":"driver","reason":"사용자 지정 드라이버와 원본 설명·시범을 대조했습니다."},"B3N7wt_ZOz8":{"value":"unknown","reason":"사용자 지정 일반 분류이며 시범만으로 아이언·드라이버 공통 적용을 확정하지 않습니다."},"kAoCh9704j8":{"value":"unknown","reason":"사용자 지정 일반 분류이며 시범만으로 아이언·드라이버 공통 적용을 확정하지 않습니다."},"xnAHLk_e70c":{"value":"unknown","reason":"사용자 지정 일반 분류이며 시범만으로 아이언·드라이버 공통 적용을 확정하지 않습니다."},"K92Mzs5bMNY":{"value":"driver","reason":"사용자 지정 드라이버 일반와 원본 설명·시범을 대조했습니다."},"jVUltlOFhiU":{"value":"driver","reason":"사용자 지정 드라이버 시범와 원본 설명·시범을 대조했습니다."},"lFMCMnKkleo":{"value":"unknown","reason":"사용자 지정 일반 분류이며 시범만으로 아이언·드라이버 공통 적용을 확정하지 않습니다."},"FHkvaAvPvc8":{"value":"unknown","reason":"사용자 지정 일반 분류이며 시범만으로 아이언·드라이버 공통 적용을 확정하지 않습니다."},"uBev0tEuXBE":{"value":"driver","reason":"사용자 지정 드라이버 시범와 원본 설명·시범을 대조했습니다."}});Object.assign(c.keyMessages,{"SBBqns3SpY8":{"text":"당기는 비교와 바깥으로 밀어 클럽이 내려오는 짧은 시범을 구분합니다.","kind":"observation","moments":[{"s":0,"label":"당기는 비교와 바깥으로 미는 시범"}],"reviewedAt":"2026-11-21"},"qvUeIiYjRJY":{"text":"무릎 리듬과 손목을 부드럽게 쓰는 우드 레슨을 봅니다. 사용자 지정은 유틸리티이며 직접 적용은 미확인입니다.","kind":"observation","moments":[{"s":2,"label":"손목만 들어 올리지 않는 설명"},{"s":5,"label":"무릎 리듬과 부드러운 연결"}],"reviewedAt":"2026-11-21"},"hs6G3kXN-k0":{"text":"오른손으로 당기는 비교와 손바닥·팔꿈치가 내려오는 원본 드릴을 살펴봅니다.","kind":"observation","moments":[{"s":2,"label":"오른손으로 당기는 비교"},{"s":12,"label":"손바닥 방향과 팔꿈치 경로"},{"s":20,"label":"클럽을 잡고 내려오는 시범"}],"reviewedAt":"2026-11-21"},"N3Vz5_en9RE":{"text":"손목부터 꺾는 비교와 채찍처럼 휘두르는 원본의 감각 설명을 봅니다.","kind":"observation","moments":[{"s":0,"label":"손목부터 꺾는 비교"},{"s":24,"label":"채찍처럼 휘두르는 감각"}],"reviewedAt":"2026-11-21"},"O52PKt0CPTk":{"text":"손으로 보여주는 아래 방향의 느낌을 옆으로 보내는 짧은 시범을 관찰합니다.","kind":"observation","moments":[{"s":3,"label":"그 느낌을 옆으로 보내는 설명"}],"reviewedAt":"2026-11-21"},"tv4oZhlxqeM":{"text":"왼팔과 가슴의 연결을 느끼며 클럽을 작게 흔들다 크게 이어가는 부분 드릴을 봅니다.","kind":"observation","moments":[{"s":1,"label":"왼팔·가슴 연결과 클럽 무게"},{"s":4,"label":"작은 흔들기에서 큰 스윙으로"}],"reviewedAt":"2026-11-21"},"R28aOGiIFBo":{"text":"좁은 스탠스·공보다 앞선 손·9시 백스윙이라는 제작자의 피칭 예시를 구분합니다.","kind":"observation","moments":[{"s":2,"label":"스탠스·손 위치·백스윙 범위"}],"reviewedAt":"2026-11-21"},"aYmxQCC2aXE":{"text":"백스윙 시작에서 왼팔 이두와 가슴의 연결을 느끼며 몸통을 돌리는 부분 드릴을 봅니다.","kind":"observation","moments":[{"s":0,"label":"왼팔 연결과 몸통 회전"}],"reviewedAt":"2026-11-21"},"8nCtBMNf9Fs":{"text":"아이언 백스윙에서 멈추고 모으는 화면 안내와 이어지는 시범을 관찰합니다.","kind":"observation","moments":[{"s":3,"label":"멈추고 모으기 화면 안내"}],"reviewedAt":"2026-11-21"},"4SQpy20tQeU":{"text":"몸통 백스윙·탑의 잠깐 정지·지면 밀기를 연결한 제작자의 단계별 드릴을 봅니다.","kind":"observation","moments":[{"s":0,"label":"몸통으로 시작하는 백스윙"},{"s":5,"label":"탑 정지 후 지면 밀기 드릴"}],"reviewedAt":"2026-11-21"},"7lSPZEEv0uY":{"text":"탑에서 힘을 풀고 오른팔꿈치를 왼발 앞으로 보내는 제작자의 감각 비유를 봅니다.","kind":"observation","moments":[{"s":0,"label":"탑 이완과 오른팔꿈치 방향 비유"}],"reviewedAt":"2026-11-21"},"RaNWzMAQOCY":{"text":"왼쪽 겨드랑이 부근을 몸에 두고 회전하는 준비와 팔이 멀어지는 비교를 살펴봅니다.","kind":"observation","moments":[{"s":0,"label":"왼쪽 겨드랑이와 몸통 회전"},{"s":12,"label":"팔을 내려 넓은 백스윙 연결"}],"reviewedAt":"2026-11-21"},"h_f83jIIMyo":{"text":"팔만 들어 올리는 비교와 어깨 회전으로 왼팔·몸 사이 공간을 만드는 세 방향 드릴을 봅니다.","kind":"observation","moments":[{"s":1,"label":"팔로만 들어 올리는 비교"},{"s":16,"label":"세 방향의 왼팔 드릴"},{"s":32,"label":"억지로 뻗지 않고 회전으로 공간 만들기"}],"reviewedAt":"2026-11-21"},"60GatQWuaE8":{"text":"위에서 아래로 내려 중간에서 끊는 리허설로 샤프트가 휘는 감각을 비교하는 원본 드릴입니다.","kind":"observation","moments":[{"s":5,"label":"위에서 아래로 내려 중간에서 끊기"},{"s":27,"label":"어드레스에서 같은 드릴"},{"s":42,"label":"피니시 없이 끊는 샷 시범"}],"reviewedAt":"2026-11-21"},"jdQH9uAMsTg":{"text":"제작자 챕터의 오른손 쥐불놀이·왼손 원 그리기·양손 사이드 망치질을 나누어 비교합니다.","kind":"observation","moments":[{"s":255,"label":"오른손 쥐불놀이 드릴"},{"s":283,"label":"왼손 원 그리기"},{"s":306,"label":"양손 사이드 망치질·임팩트백"}],"reviewedAt":"2026-11-21"},"j16qRQQCIa8":{"text":"긴장할 때 빨라지는 템포를 퀵·슬로우·퀵 카운트로 비교하는 레슨 장면을 봅니다.","kind":"observation","moments":[{"s":8,"label":"긴장할 때의 템포 설명"},{"s":18,"label":"어깨 위 슬로우 구간 확인"}],"reviewedAt":"2026-11-21"},"pm0ABNRNDvw":{"text":"왼팔이 지면과 평행한 P3에서 잠시 확인한 뒤 팔을 더 들기보다 어깨를 돌리는 드릴입니다.","kind":"observation","moments":[{"s":1,"label":"왼팔이 지면과 평행한 P3"},{"s":6,"label":"잠시 확인 후 어깨 회전"}],"reviewedAt":"2026-11-21"},"Uh2nNpZ5oyQ":{"text":"탑에서 천천히 내려오며 오른팔꿈치와 왼손등의 목표 방향을 확인하는 원본 리허설입니다.","kind":"observation","moments":[{"s":0,"label":"천천히 내려오는 확인"},{"s":2,"label":"팔꿈치와 왼손등 방향"}],"reviewedAt":"2026-11-21"},"lDSiAtpkvgY":{"text":"공 뒤로 기울어진 셋업과 공 위로 덮인 셋업을 나란히 보여주는 화면 비교입니다.","kind":"observation","moments":[{"s":0,"label":"공 뒤·공 위 셋업 비교"}],"reviewedAt":"2026-11-21"},"3GNOxszYqLE":{"text":"왼발 내리막에서 백스윙 때 가슴이 들리는 비교와 경사를 따르는 회전 시범을 봅니다.","kind":"observation","moments":[{"s":0,"label":"가슴이 들리는 백스윙 비교"},{"s":9,"label":"경사와 왼쪽 다리·가슴 관계"}],"reviewedAt":"2026-11-21"},"1avE6xLVk3k":{"text":"왼쪽 귀를 공 뒤에 두는 제작자의 기울기 감각을 화면에서 비교합니다.","kind":"observation","moments":[{"s":7,"label":"왼쪽 귀를 공 뒤에 두는 설명"}],"reviewedAt":"2026-11-21"},"onGb9akYkw0":{"text":"탑에서 클럽페이스가 내려오는 방향을 반복 확인한 뒤 스윙하는 짧은 리허설입니다.","kind":"observation","moments":[{"s":0,"label":"페이스가 내려오는 방향 펌핑"},{"s":4,"label":"리허설 뒤 스윙"}],"reviewedAt":"2026-11-21"},"B3N7wt_ZOz8":{"text":"골반이 옆으로 밀리는 장면과 제자리에서 돌아오는 장면의 차이를 비교합니다.","kind":"observation","moments":[{"s":1,"label":"골반이 밀리는 비교"},{"s":3,"label":"회전 시범"}],"reviewedAt":"2026-11-21"},"kAoCh9704j8":{"text":"왼어깨가 막히는 비교와 왼어깨가 뒤로 빠지며 오른팔이 앞으로 통과하는 부분 드릴을 봅니다.","kind":"observation","moments":[{"s":13,"label":"왼어깨가 오른팔을 막는 비교"},{"s":60,"label":"샤프트 수평 부근에서 연결 드릴"}],"reviewedAt":"2026-11-21"},"xnAHLk_e70c":{"text":"팔로 보여주는 두 방향의 느낌에 손목 움직임을 더해 연결하는 짧은 리허설을 봅니다.","kind":"observation","moments":[{"s":0,"label":"두 방향의 느낌 연결"},{"s":2,"label":"손목 느낌을 함께 연결"}],"reviewedAt":"2026-11-21"},"K92Mzs5bMNY":{"text":"명치는 오른쪽·팔과 헤드는 왼쪽이라는 원반 던지기 비유로 제작자의 감각을 살펴봅니다.","kind":"observation","moments":[{"s":3,"label":"명치와 헤드 방향 비유"},{"s":11,"label":"원반 던지기 비교"},{"s":28,"label":"뒤에서 버티는 시범"}],"reviewedAt":"2026-11-21"},"jVUltlOFhiU":{"text":"어드레스·탑·임팩트·피니시가 이어지는 드라이버 시범을 비교합니다.","kind":"observation","moments":[{"s":0,"label":"첫 번째 드라이버 시범"},{"s":5,"label":"두 번째 드라이버 시범"}],"reviewedAt":"2026-11-21"},"lFMCMnKkleo":{"text":"다운스윙에서 새로 당기는 비교와 백스윙에서 만든 흐름을 사용하는 짧은 설명을 봅니다.","kind":"observation","moments":[{"s":0,"label":"다운스윙에서 당기는 비교"},{"s":2,"label":"백스윙에서 만든 흐름 연결"}],"reviewedAt":"2026-11-21"},"FHkvaAvPvc8":{"text":"팔꿈치를 억지로 붙이는 비교 대신 오른어깨를 아래로 움직인다는 제작자의 감각을 봅니다.","kind":"observation","moments":[{"s":0,"label":"팔꿈치 강제 밀착 비교"},{"s":1,"label":"오른어깨를 아래로 움직이는 감각"}],"reviewedAt":"2026-11-21"},"uBev0tEuXBE":{"text":"슬로모션의 하체 리드·시선·왼다리 벽·팔 통과라는 화면 설명을 순서대로 봅니다.","kind":"observation","moments":[{"s":3,"label":"하체 리드와 시선 설명"},{"s":12,"label":"왼다리와 팔 통과 설명"}],"reviewedAt":"2026-11-21"}});})();
 
-window.GolfContent.referenceCategories={"I8qaAlp-O98":"스크린","sutlERhhZS8":"스크린","apeli0ui9PA":"스크린","GsDnZDeJGb0":"스크린","gcbA-sN3k3U":"골프 드라이버 힘빼기","9pzX-vfrGCI":"드라이버 일반(채찍)","OoI1WpA6TY4":"아이언 다운스윙(눌러치기)","r_EZy2BGHtY":"아이언 다운스윙(눌러치기)","NoMfGK2tSuY":"아이언 일반","R3dwUXhxNWw":"스윙 일반","EwCnfWFyh6A":"스윙 일반","we4dVlrvmHs":"다운스윙 일반","UeuD7pMJ8E4":"백스윙","kCF-3y8eteg":"스윙 일반","w6sc7EW4tf0":"실전","SBBqns3SpY8":"다운스윙","qvUeIiYjRJY":"유틸리티","hs6G3kXN-k0":"다운스윙","N3Vz5_en9RE":"스윙 일반","O52PKt0CPTk":"어프로치","tv4oZhlxqeM":"스윙 일반","YD9lLDhvy8c":"드라이버","R28aOGiIFBo":"어프로치","aYmxQCC2aXE":"백스윙","8nCtBMNf9Fs":"백스윙","4SQpy20tQeU":"드라이버","7lSPZEEv0uY":"드라이버","RaNWzMAQOCY":"드라이버 백스윙","h_f83jIIMyo":"백스윙","60GatQWuaE8":"드라이버 다운스윙","jdQH9uAMsTg":"스윙 일반","j16qRQQCIa8":"실전","pm0ABNRNDvw":"백스윙","Uh2nNpZ5oyQ":"드라이버","lDSiAtpkvgY":"실전","3GNOxszYqLE":"실전","1avE6xLVk3k":"드라이버","onGb9akYkw0":"드라이버","B3N7wt_ZOz8":"스윙 일반","REFteDwojG8":"다운스윙","kAoCh9704j8":"스윙 일반","xnAHLk_e70c":"스윙 일반","4DyoF3OQKww":"아이언 일반","K92Mzs5bMNY":"드라이버 일반","jVUltlOFhiU":"드라이버 시범","lFMCMnKkleo":"스윙 일반","FHkvaAvPvc8":"다운스윙 일반","fAgc2HsdTAE":"드라이버 백스윙","uBev0tEuXBE":"드라이버 시범"};
+window.GolfContent.referenceCategories={"I8qaAlp-O98":"스크린","sutlERhhZS8":"스크린","apeli0ui9PA":"스크린","GsDnZDeJGb0":"스크린","gcbA-sN3k3U":"골프 드라이버 힘빼기","9pzX-vfrGCI":"드라이버 일반(채찍)","OoI1WpA6TY4":"아이언 다운스윙(눌러치기)","r_EZy2BGHtY":"아이언 다운스윙(눌러치기)","NoMfGK2tSuY":"아이언 일반","R3dwUXhxNWw":"스윙 일반","EwCnfWFyh6A":"스윙 일반","we4dVlrvmHs":"다운스윙 일반","UeuD7pMJ8E4":"백스윙","w6sc7EW4tf0":"실전","SBBqns3SpY8":"다운스윙","qvUeIiYjRJY":"유틸리티","hs6G3kXN-k0":"다운스윙","N3Vz5_en9RE":"스윙 일반","O52PKt0CPTk":"어프로치","tv4oZhlxqeM":"스윙 일반","YD9lLDhvy8c":"드라이버","R28aOGiIFBo":"어프로치","aYmxQCC2aXE":"백스윙","8nCtBMNf9Fs":"백스윙","4SQpy20tQeU":"드라이버","7lSPZEEv0uY":"드라이버","RaNWzMAQOCY":"드라이버 백스윙","h_f83jIIMyo":"백스윙","60GatQWuaE8":"드라이버 다운스윙","jdQH9uAMsTg":"스윙 일반","j16qRQQCIa8":"실전","pm0ABNRNDvw":"백스윙","Uh2nNpZ5oyQ":"드라이버","lDSiAtpkvgY":"실전","3GNOxszYqLE":"실전","1avE6xLVk3k":"드라이버","onGb9akYkw0":"드라이버","B3N7wt_ZOz8":"스윙 일반","REFteDwojG8":"다운스윙","kAoCh9704j8":"스윙 일반","xnAHLk_e70c":"스윙 일반","4DyoF3OQKww":"아이언 일반","K92Mzs5bMNY":"드라이버 일반","jVUltlOFhiU":"드라이버 시범","lFMCMnKkleo":"스윙 일반","FHkvaAvPvc8":"다운스윙 일반","fAgc2HsdTAE":"드라이버 백스윙","uBev0tEuXBE":"드라이버 시범"};
 
 (()=>{const c=window.GolfContent;for(const [id,label] of Object.entries(c.referenceCategories)){const v=c.videos.find(v=>v.id===id);if(v.addedAt==='2026-11-21'){c.clubReviews[id].reviewedAt='2026-11-22';if(c.videoGroups.find(g=>g.id==='screen').videoIds.includes(id))v.topics=[];}}})();
 
@@ -14536,4 +14355,4 @@ window.GolfContent.referenceCollection={id:"20261121",title:"이번 추가 영�
 /* December 6 references: seven new, three reused; no image extraction. */
 (()=>{const c=window.GolfContent,rows=[{"video":{"id":"hWR3uQxyuD8","title":"다운스윙 · 오른쪽 어깨와 분리 그립 드릴","originalTitle":"다운스윙은 오른쪽 어깨가 핵심입니다","channel":"용자골프","duration":"2:38","durationSeconds":158,"presentation":"original","category":"팔·클럽 하강과 회전","topics":[],"tags":[],"summary":"오른쪽 어깨가 공 쪽으로 나오는 모습과 아래로 움직이는 모습을 비교하고, 손을 나눠 잡은 부분 동작에서 다시 모아 작은 원호를 확인합니다.","points":["오른쪽 어깨가 공 쪽으로 나오는 모습과 아래로 움직이는 모습을 비교하고, 손을 나눠 잡은 부분 동작에서 다시 모아 작은 원호를 확인합니다.","원본의 비교 동작을 보고 현재 개인 레슨과 구분해 메모합니다.","오른쪽 어깨를 억지로 누르거나 펀치 동작을 실제 샷의 필수 처방으로 적용하지 않습니다."],"moments":[{"s":14,"label":"오른쪽 어깨가 앞으로 나오는 동작 비교"},{"s":52,"label":"손을 나눠 잡는 준비"},{"s":94,"label":"샤프트와 발의 방향을 맞추는 부분 동작"},{"s":132,"label":"손을 모아 작은 원호로 연결"}],"question":"이 원본의 감각을 현재 레슨과 구분할 때 확인할 점은 무엇인가요?","observationPractice":{"action":"오른쪽 어깨가 공 쪽으로 나오는 모습과 아래로 움직이는 모습을 비교하고, 손을 나눠 잡은 부분 동작에서 다시 모아 작은 원호를 확인합니다.","feel":"원본의 설명·비교 시범을 구간별로 보고 편안함과 일관성을 개인 메모에 기록합니다."},"practiceCaution":"오른쪽 어깨를 억지로 누르거나 펀치 동작을 실제 샷의 필수 처방으로 적용하지 않습니다.","connection":"현재 개인 레슨의 편안하고 일관된 스윙 기준을 유지하며 별도 참고로 비교합니다.","evidence":"원본 페이지·메타데이터·공개 자막과 화면 문구/시범 대조. 음악 가사는 제외. 전체 연속 시청을 의미하지 않음.","addedAt":"2026-12-06","publishedAt":"2026-10-19","userClassification":"팔·클럽 하강과 회전","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=hWR3uQxyuD8"},"group":"downswing-path"},{"video":{"id":"w2or6cJpubk","title":"드라이버 · 임팩트까지 오른팔 굽힘 시범","originalTitle":"드라이버멀리치는 핵심비법!! #golfswing","channel":"royal golf swing","duration":"0:22","durationSeconds":22,"presentation":"original","category":"드라이버","topics":[],"tags":[],"summary":"슬로모션 드라이버 시범에서 임팩트까지 오른팔이 굽혀진 상태를 유지한다는 화면 문구와 헤드가 통과하는 모습을 비교합니다.","points":["슬로모션 드라이버 시범에서 임팩트까지 오른팔이 굽혀진 상태를 유지한다는 화면 문구와 헤드가 통과하는 모습을 비교합니다.","원본의 비교 동작을 보고 현재 개인 레슨과 구분해 메모합니다.","음악 영상의 화면 문구와 시범만 참고합니다. 오른팔 각도를 힘으로 고정하는 개인 처방으로 바꾸지 않습니다."],"moments":[{"s":9,"label":"임팩트까지 오른팔 굽힘 화면 안내"}],"question":"이 원본의 감각을 현재 레슨과 구분할 때 확인할 점은 무엇인가요?","observationPractice":{"action":"슬로모션 드라이버 시범에서 임팩트까지 오른팔이 굽혀진 상태를 유지한다는 화면 문구와 헤드가 통과하는 모습을 비교합니다.","feel":"원본의 설명·비교 시범을 구간별로 보고 편안함과 일관성을 개인 메모에 기록합니다."},"practiceCaution":"음악 영상의 화면 문구와 시범만 참고합니다. 오른팔 각도를 힘으로 고정하는 개인 처방으로 바꾸지 않습니다.","connection":"현재 개인 레슨의 편안하고 일관된 스윙 기준을 유지하며 별도 참고로 비교합니다.","evidence":"원본 페이지·메타데이터·공개 자막과 화면 문구/시범 대조. 음악 가사는 제외. 전체 연속 시청을 의미하지 않음.","addedAt":"2026-12-06","publishedAt":"2026-11-07","userClassification":"릴리스·헤드 통과","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=w2or6cJpubk"},"group":"impact-release"},{"video":{"id":"gkMc7gCA_eI","title":"오른팔꿈치 · 왼손으로 잡고 몸통 회전","originalTitle":"오른팔꿈치 이것만 고치세요","channel":"여기서던져","duration":"0:09","durationSeconds":9,"presentation":"original","category":"오른팔·손목·탑","topics":[],"tags":[],"summary":"왼손으로 오른팔꿈치를 잡고 몸통을 돌리는 짧은 드릴에서 팔꿈치와 옆구리의 연결 모습을 확인합니다.","points":["왼손으로 오른팔꿈치를 잡고 몸통을 돌리는 짧은 드릴에서 팔꿈치와 옆구리의 연결 모습을 확인합니다.","원본의 비교 동작을 보고 현재 개인 레슨과 구분해 메모합니다.","팔꿈치를 몸에 강하게 조이거나 고정하는 일반 스윙 규칙으로 확대하지 않습니다."],"moments":[{"s":0,"label":"팔꿈치를 잡고 몸통을 돌리는 드릴"}],"question":"이 원본의 감각을 현재 레슨과 구분할 때 확인할 점은 무엇인가요?","observationPractice":{"action":"왼손으로 오른팔꿈치를 잡고 몸통을 돌리는 짧은 드릴에서 팔꿈치와 옆구리의 연결 모습을 확인합니다.","feel":"원본의 설명·비교 시범을 구간별로 보고 편안함과 일관성을 개인 메모에 기록합니다."},"practiceCaution":"팔꿈치를 몸에 강하게 조이거나 고정하는 일반 스윙 규칙으로 확대하지 않습니다.","connection":"현재 개인 레슨의 편안하고 일관된 스윙 기준을 유지하며 별도 참고로 비교합니다.","evidence":"원본 페이지·메타데이터·공개 자막과 화면 문구/시범 대조. 음악 가사는 제외. 전체 연속 시청을 의미하지 않음.","addedAt":"2026-12-06","publishedAt":"2026-12-04","userClassification":"오른팔·손목·탑","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=gkMc7gCA_eI"},"group":"backswing-arm"},{"video":{"id":"nnN6cry9yA8","title":"힙턴 · 슬라이스와 뒤로 눕는 동작 비교","originalTitle":"힙턴때문에 슬라이스?","channel":"김기백 프로-ki200","duration":"0:24","durationSeconds":24,"presentation":"original","category":"전환·체중이동","topics":[],"tags":[],"summary":"힙턴 때 슬라이스가 나는 질문에 대해 뒤로 누워지는 동작을 화면으로 보여주는 비교 자료입니다. 골반 회전 자체와 상체가 눕는 모습을 구분합니다.","points":["힙턴 때 슬라이스가 나는 질문에 대해 뒤로 누워지는 동작을 화면으로 보여주는 비교 자료입니다. 골반 회전 자체와 상체가 눕는 모습을 구분합니다.","원본의 비교 동작을 보고 현재 개인 레슨과 구분해 메모합니다.","음악·화면 문구 중심의 짧은 비교 자료입니다. 힙턴만으로 구질이 결정된다고 단정하지 않습니다."],"moments":[{"s":0,"label":"힙턴과 슬라이스 질문·동작 비교"}],"question":"이 원본의 감각을 현재 레슨과 구분할 때 확인할 점은 무엇인가요?","observationPractice":{"action":"힙턴 때 슬라이스가 나는 질문에 대해 뒤로 누워지는 동작을 화면으로 보여주는 비교 자료입니다. 골반 회전 자체와 상체가 눕는 모습을 구분합니다.","feel":"원본의 설명·비교 시범을 구간별로 보고 편안함과 일관성을 개인 메모에 기록합니다."},"practiceCaution":"음악·화면 문구 중심의 짧은 비교 자료입니다. 힙턴만으로 구질이 결정된다고 단정하지 않습니다.","connection":"현재 개인 레슨의 편안하고 일관된 스윙 기준을 유지하며 별도 참고로 비교합니다.","evidence":"원본 페이지·메타데이터·공개 자막과 화면 문구/시범 대조. 음악 가사는 제외. 전체 연속 시청을 의미하지 않음.","addedAt":"2026-12-06","publishedAt":"2026-06-01","userClassification":"전환·체중이동","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=nnN6cry9yA8"},"group":"downswing-shift"},{"video":{"id":"Vygvbux6EmI","title":"다운스윙 순서 · 가슴·골반과 팔 하강 도식","originalTitle":"프로가 슬라이스 안 나는 이유","channel":"티업 TeeUp","duration":"0:11","durationSeconds":11,"presentation":"original","category":"전환·체중이동","topics":[],"tags":[],"summary":"가슴이 먼저 도는 모습과 골반이 먼저 움직이며 팔이 떨어지는 순서를 도식으로 비교합니다.","points":["가슴이 먼저 도는 모습과 골반이 먼저 움직이며 팔이 떨어지는 순서를 도식으로 비교합니다.","원본의 비교 동작을 보고 현재 개인 레슨과 구분해 메모합니다.","등을 뒤에 남긴다는 원본 감각을 상체 고정이나 무리한 비틀기 지시로 적용하지 않습니다."],"moments":[{"s":0,"label":"가슴·골반 출발과 팔 하강 순서"}],"question":"이 원본의 감각을 현재 레슨과 구분할 때 확인할 점은 무엇인가요?","observationPractice":{"action":"가슴이 먼저 도는 모습과 골반이 먼저 움직이며 팔이 떨어지는 순서를 도식으로 비교합니다.","feel":"원본의 설명·비교 시범을 구간별로 보고 편안함과 일관성을 개인 메모에 기록합니다."},"practiceCaution":"등을 뒤에 남긴다는 원본 감각을 상체 고정이나 무리한 비틀기 지시로 적용하지 않습니다.","connection":"현재 개인 레슨의 편안하고 일관된 스윙 기준을 유지하며 별도 참고로 비교합니다.","evidence":"원본 페이지·메타데이터·공개 자막과 화면 문구/시범 대조. 음악 가사는 제외. 전체 연속 시청을 의미하지 않음.","addedAt":"2026-12-06","publishedAt":"2026-12-04","userClassification":"전환·체중이동","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=Vygvbux6EmI"},"group":"downswing-shift"},{"video":{"id":"Mp-vixx6x8I","title":"드라이버 · 당겨 치기와 팔 회전 비교","originalTitle":"드라이버가 휘둘러 지지 않는 다면 꼭 보세요","channel":"박주찬프로","duration":"0:59","durationSeconds":59,"presentation":"original","category":"드라이버","topics":[],"tags":[],"summary":"클럽이 내려오기 전에 몸이 돌거나 팔을 몸 쪽으로 당기는 모습을 설명하고, 팔 전체의 회전을 연습한 뒤 공을 보며 연결하는 드릴을 보여줍니다.","points":["클럽이 내려오기 전에 몸이 돌거나 팔을 몸 쪽으로 당기는 모습을 설명하고, 팔 전체의 회전을 연습한 뒤 공을 보며 연결하는 드릴을 보여줍니다.","원본의 비교 동작을 보고 현재 개인 레슨과 구분해 메모합니다.","손목을 던지는 느낌과 팔 회전을 구분하는 원본 드릴입니다. 손목을 굳히거나 팔을 강제로 비트는 처방으로 해석하지 않습니다."],"moments":[{"s":2,"label":"몸이 먼저 돌거나 팔로 당기는 원인 설명"},{"s":18,"label":"팔을 뻗어 회전하는 드릴"},{"s":40,"label":"공을 보며 스윙으로 연결"}],"question":"이 원본의 감각을 현재 레슨과 구분할 때 확인할 점은 무엇인가요?","observationPractice":{"action":"클럽이 내려오기 전에 몸이 돌거나 팔을 몸 쪽으로 당기는 모습을 설명하고, 팔 전체의 회전을 연습한 뒤 공을 보며 연결하는 드릴을 보여줍니다.","feel":"원본의 설명·비교 시범을 구간별로 보고 편안함과 일관성을 개인 메모에 기록합니다."},"practiceCaution":"손목을 던지는 느낌과 팔 회전을 구분하는 원본 드릴입니다. 손목을 굳히거나 팔을 강제로 비트는 처방으로 해석하지 않습니다.","connection":"현재 개인 레슨의 편안하고 일관된 스윙 기준을 유지하며 별도 참고로 비교합니다.","evidence":"원본 페이지·메타데이터·공개 자막과 화면 문구/시범 대조. 음악 가사는 제외. 전체 연속 시청을 의미하지 않음.","addedAt":"2026-12-06","publishedAt":"2026-05-31","userClassification":"팔·클럽 하강과 회전","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=Mp-vixx6x8I"},"group":"downswing-path"},{"video":{"id":"arVcNZPDoBc","title":"드라이버 · 몸의 흐름과 팔 당김 비교","originalTitle":"다운스윙에서 팔은 그냥 달려 있는 거예요, 임팩트가 들쭉날쭉한 이유","channel":"스윙크루, 보통 사람을 위한 골프 채널","duration":"0:51","durationSeconds":51,"presentation":"original","category":"드라이버","topics":[],"tags":[],"summary":"몸이 움직인 뒤 팔이 접히는 시범과 팔로 당기는 모습을 비교하며, 팔을 적극적으로 끌어당길 때 임팩트가 달라진다는 설명을 확인합니다.","points":["몸이 움직인 뒤 팔이 접히는 시범과 팔로 당기는 모습을 비교하며, 팔을 적극적으로 끌어당길 때 임팩트가 달라진다는 설명을 확인합니다.","원본의 비교 동작을 보고 현재 개인 레슨과 구분해 메모합니다.","팔을 쓰지 않는다는 표현은 원본의 힘 빼기 감각입니다. 팔을 움직이지 않게 고정하는 규칙으로 적용하지 않습니다."],"moments":[{"s":1,"label":"팔은 달려 있다는 원본 감각 설명"},{"s":25,"label":"몸의 움직임 뒤 팔 접힘과 당김 비교"}],"question":"이 원본의 감각을 현재 레슨과 구분할 때 확인할 점은 무엇인가요?","observationPractice":{"action":"몸이 움직인 뒤 팔이 접히는 시범과 팔로 당기는 모습을 비교하며, 팔을 적극적으로 끌어당길 때 임팩트가 달라진다는 설명을 확인합니다.","feel":"원본의 설명·비교 시범을 구간별로 보고 편안함과 일관성을 개인 메모에 기록합니다."},"practiceCaution":"팔을 쓰지 않는다는 표현은 원본의 힘 빼기 감각입니다. 팔을 움직이지 않게 고정하는 규칙으로 적용하지 않습니다.","connection":"현재 개인 레슨의 편안하고 일관된 스윙 기준을 유지하며 별도 참고로 비교합니다.","evidence":"원본 페이지·메타데이터·공개 자막과 화면 문구/시범 대조. 음악 가사는 제외. 전체 연속 시청을 의미하지 않음.","addedAt":"2026-12-06","publishedAt":"2026-12-04","userClassification":"서두름 줄이기·템포","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=arVcNZPDoBc"},"group":"downswing-tempo"}];for(const {video,group}of rows){c.videos.push(video);c.videoGroups.find(g=>g.id===group).videoIds.push(video.id);}Object.assign(c.clubReviews,{"hWR3uQxyuD8":{"value":"unknown","reason":"일반 동작 참고로 적용 클럽을 확정하지 않습니다.","reviewedAt":"2026-12-06"},"w2or6cJpubk":{"value":"driver","reason":"원본의 드라이버 설명 또는 시범을 확인했습니다.","reviewedAt":"2026-12-06"},"gkMc7gCA_eI":{"value":"unknown","reason":"일반 동작 참고로 적용 클럽을 확정하지 않습니다.","reviewedAt":"2026-12-06"},"nnN6cry9yA8":{"value":"unknown","reason":"일반 동작 참고로 적용 클럽을 확정하지 않습니다.","reviewedAt":"2026-12-06"},"Vygvbux6EmI":{"value":"unknown","reason":"일반 동작 참고로 적용 클럽을 확정하지 않습니다.","reviewedAt":"2026-12-06"},"Mp-vixx6x8I":{"value":"driver","reason":"원본의 드라이버 설명 또는 시범을 확인했습니다.","reviewedAt":"2026-12-06"},"arVcNZPDoBc":{"value":"driver","reason":"원본의 드라이버 설명 또는 시범을 확인했습니다.","reviewedAt":"2026-12-06"}});Object.assign(c.keyMessages,{"hWR3uQxyuD8":{"text":"오른쪽 어깨의 전방 이동과 하강을 비교하고 분리 그립에서 작은 원호로 연결합니다.","kind":"observation","moments":[{"s":14,"label":"오른쪽 어깨가 앞으로 나오는 동작 비교"},{"s":52,"label":"손을 나눠 잡는 준비"},{"s":94,"label":"샤프트와 발의 방향을 맞추는 부분 동작"},{"s":132,"label":"손을 모아 작은 원호로 연결"}],"reviewedAt":"2026-12-06"},"w2or6cJpubk":{"text":"드라이버 슬로모션에서 임팩트까지 오른팔 굽힘과 헤드 통과를 비교합니다.","kind":"observation","moments":[{"s":9,"label":"임팩트까지 오른팔 굽힘 화면 안내"}],"reviewedAt":"2026-12-06"},"gkMc7gCA_eI":{"text":"왼손으로 오른팔꿈치를 잡고 몸통을 돌리는 부분 드릴입니다.","kind":"observation","moments":[{"s":0,"label":"팔꿈치를 잡고 몸통을 돌리는 드릴"}],"reviewedAt":"2026-12-06"},"nnN6cry9yA8":{"text":"힙턴 자체와 상체가 뒤로 누워지는 동작을 구분하는 비교 자료입니다.","kind":"observation","moments":[{"s":0,"label":"힙턴과 슬라이스 질문·동작 비교"}],"reviewedAt":"2026-12-06"},"Vygvbux6EmI":{"text":"가슴·골반의 출발과 팔이 떨어지는 순서를 도식으로 비교합니다.","kind":"observation","moments":[{"s":0,"label":"가슴·골반 출발과 팔 하강 순서"}],"reviewedAt":"2026-12-06"},"Mp-vixx6x8I":{"text":"몸이 먼저 돌거나 팔로 당기는 모습과 팔 전체의 회전 드릴을 비교합니다.","kind":"observation","moments":[{"s":2,"label":"몸이 먼저 돌거나 팔로 당기는 원인 설명"},{"s":18,"label":"팔을 뻗어 회전하는 드릴"},{"s":40,"label":"공을 보며 스윙으로 연결"}],"reviewedAt":"2026-12-06"},"arVcNZPDoBc":{"text":"몸의 흐름 뒤 팔이 접히는 시범과 팔로 당기는 모습을 비교합니다.","kind":"observation","moments":[{"s":1,"label":"팔은 달려 있다는 원본 감각 설명"},{"s":25,"label":"몸의 움직임 뒤 팔 접힘과 당김 비교"}],"reviewedAt":"2026-12-06"}});Object.assign(c.referenceCategories,{"hWR3uQxyuD8":"팔·클럽 하강과 회전","w2or6cJpubk":"릴리스·헤드 통과","gkMc7gCA_eI":"오른팔·손목·탑","nnN6cry9yA8":"전환·체중이동","Vygvbux6EmI":"전환·체중이동","Mp-vixx6x8I":"팔·클럽 하강과 회전","arVcNZPDoBc":"서두름 줄이기·템포"});c.referenceCollections.push({id:"20261206",title:"이번 추가 영상",requestedAt:"2026-12-06",golfIds:["hWR3uQxyuD8","w2or6cJpubk","gkMc7gCA_eI","nnN6cry9yA8","Vygvbux6EmI","Mp-vixx6x8I","arVcNZPDoBc","L3TE9D9O2mw","6eGRH2h32tc","yNo4jjeNQY4"],exerciseIds:[]});c.referenceCollection=c.referenceCollections.at(-1);})();
 
-window.GolfContent.removedVideoIds=["zT6zJCJ59js"];
+window.GolfContent.removedVideoIds=["zT6zJCJ59js","JhE2A-kCaLI","0HjpF1MOwAw","2CplOC4flsA","kCF-3y8eteg"];
