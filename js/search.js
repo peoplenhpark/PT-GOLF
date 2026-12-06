@@ -5,7 +5,7 @@ window.AppSearch = (() => {
   function records(q,scope='all') {
     if(!terms(q).length)return [];
     const exercises=(Store.getAll?.()||Store.search(q)).map(e=>{
-      const reference=window.PTReferenceVideos?.[e.id],videos=[e.sourceVideo,...e.supplementaryVideos||[],reference,...reference?.additionalVideos||[]].filter(v=>v?.youtubeId);
+      const reference=(window.ReferenceCopy?.reference(window.PTReferenceVideos?.[e.id])||window.PTReferenceVideos?.[e.id]),videos=[e.sourceVideo,...e.supplementaryVideos||[],reference,...reference?.additionalVideos||[]].filter(v=>v?.youtubeId);
       const guide=e.gripGuide||{},gripText=[guide.title,guide.summary,guide.common,guide.orientationNote,guide.evidence,
         ...(guide.options||[]).flatMap(item=>Object.values(item)),...(guide.orientations||[]).flatMap(item=>Object.values(item))].filter(value=>typeof value==='string').join(' ');
       const fields=[['이름',e.name],['현재 연습',[e.practiceGuide?.core,e.practiceGuide?.caution,...e.practiceGuide?.steps||[],...e.practiceGuide?.checks||[],...e.practiceGuide?.pending||[]].filter(Boolean).join(' ')],['설명',[e.spec,...e.prep||[],...e.cues||[],...e.reminders||[],...e.steps||[],...Object.values(e.focus||{}),...Object.values(e.practicalSummary||{})].join(' ')],['원본 영상',videos.flatMap(v=>[v.title,v.channel,...v.points||[],...(v.moments||[]).map(m=>m.label)]).join(' ')],['수업 기록',(Store.getExerciseSessions?.(e.id)||[]).flatMap(s=>[s.date,s.item.title,...s.item.points]).join(' ')],['손 위치',gripText],['메모',e.memo],['분류',e.category]];

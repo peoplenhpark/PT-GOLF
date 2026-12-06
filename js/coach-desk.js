@@ -17,7 +17,7 @@ window.CoachDesk = (() => {
     let g;try{g=window.GolfHub?.learningSources();}catch{}if(!g)return [];
     return [...g.lessons.map(l=>({key:'lesson:'+l.id,id:l.id,title:l.title,group:'레슨',cue:l.practiceCue||l.correction,check:l.practicePoints?.[0]||'',setup:l.scope||'',caution:'적용 클럽과 개인 감각을 구분해 확인',origin:l.date+' 레슨 기록 · 내 기준 요약',clubs:l.practiceClubs||[],href:'#golf/lessons/'+encodeURIComponent(l.id),videoIds:l.videoIds||[]})),
       ...g.notes.map(n=>({key:'note:'+n.id,id:n.id,title:n.name,group:'개인 감각',cue:n.practicalSummary?.action||n.spec||'',check:'',setup:'',caution:'개인 감각은 레슨 및 실제 결과와 비교해 확인',origin:'개인 감각 · 코칭으로 확정하지 않음',clubs:[({golf_iron7:'7번 아이언',golf_iron5:'5번 아이언',golf_ironp:'P 아이언',golf_driver:'드라이버'})[n.id]].filter(Boolean),href:'#exercise/'+encodeURIComponent(n.id)})),
-      ...g.videos.map(v=>({key:'video:'+v.id,id:v.id,title:v.title,group:'보조 영상',cue:'',check:'',setup:'',caution:'영상 설명의 적용 조건을 레슨과 비교',origin:'보조 영상 · 개인 처방으로 확정하지 않음',href:'#golf/videos/'+encodeURIComponent(v.id),videoIds:[v.id]}))];
+      ...g.videos.map(v=>({key:'video:'+v.id,id:v.id,title:v.title,group:'보조 영상',cue:'',check:'',setup:'',caution:'',origin:'영상 · '+v.channel,href:'#golf/videos/'+encodeURIComponent(v.id),videoIds:[v.id]}))];
   }
   function saveCriterion(input){
     if(!sources(input.part).some(s=>s.key===input.sourceKey))throw Error('원본 자료를 다시 선택해 주세요.');

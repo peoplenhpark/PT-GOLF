@@ -17,7 +17,7 @@ window.GolfHub = (() => {
   const isVideoDeleted = id => (state.deletedVideoIds || []).includes(id) || !!Store.isDeleted?.('video',id);
   const videoNote = id => state.videoNotes[id] || {};
   const isArchived = id => videoNote(id).archived ?? (content.archivedVideoIds||[]).includes(id);
-  const allVideos = () => content.videos.filter(v=>!isVideoDeleted(v.id));
+  const allVideos = () => content.videos.filter(v=>!isVideoDeleted(v.id)).map(v=>window.ReferenceCopy?.golf(v)||v);
   const videos = () => allVideos().filter(v=>!isArchived(v.id));
   const isSeen=id=>videoNote(id).seen===true;
   const seenMatches=v=>current?.golfSeen==='unseen'?!isSeen(v.id):current?.golfSeen==='seen'?isSeen(v.id):true;
@@ -65,7 +65,7 @@ window.GolfHub = (() => {
   const sourceTitle = (kind,id) => { const x = source(kind,id); return x?.title || x?.name || '원본 항목'; };
   const relatedVideos = id => {
     const note = Store.getById(id);
-    return note ? content.relatedFor(note,{topics:topics(id),videoIds:relatedLessons(id).flatMap(l=>l.videoIds||[])}).filter(item=>!isVideoDeleted(item.video.id)&&!isArchived(item.video.id)) : [];
+    return note ? content.relatedFor(note,{topics:topics(id),videoIds:relatedLessons(id).flatMap(l=>l.videoIds||[])}).filter(item=>!isVideoDeleted(item.video.id)&&!isArchived(item.video.id)).map(item=>({...item,video:window.ReferenceCopy?.golf(item.video)||item.video})) : [];
   };
   const relatedLessons = id => lessons().filter(l => (l.noteIds || []).includes(id));
   const stamp = () => new Date().toISOString();
@@ -151,7 +151,7 @@ window.GolfHub = (() => {
   const block = (title,body) => `<section class="g-section"><h2>${e(title)}</h2>${body}</section>`;
   const paras = text => `<p class="g-pre">${e(text)}</p>`;
   const practical = v => {
-    const base=content.practicalFor(v), custom=videoNote(v.id);
+    const original=content.practicalFor(window.ReferenceCopy?.golf(v)||v),base=window.ReferenceCopy?.practical(original)||original,custom=videoNote(v.id);
     return {...base,...Object.fromEntries(['action','feel','check'].filter(key=>typeof custom[key]==='string'&&custom[key].trim()).map(key=>[key,custom[key]]))};
   };
   function practicalSummary(v) {
@@ -164,12 +164,12 @@ window.GolfHub = (() => {
     return `<section class="g-practical-summary" aria-label="${e(v.title)} 적용 요약">
       <div class="g-practical-head"><h2>${pinned?'내 적용·레슨 질문':'한눈에 적용'}</h2><span>${e(content.evidenceFor(v).label)}</span></div>
       <dl>${rows.map(([label,text])=>`<div><dt>${e(label)}</dt><dd>${e(text)}</dd></div>`).join('')}</dl>
-      ${pinned?'':`<p class="g-practical-caution">${e(practicePriority(v.id)||v.backswingGuide?.caution||p.caution)}</p>`}
+      ${pinned||!(practicePriority(v.id)||v.backswingGuide?.caution||p.caution)?'':`<p class="g-practical-caution">${e(practicePriority(v.id)||v.backswingGuide?.caution||p.caution)}</p>`}
     </section>`;
   }
   function sourceDetail(v) {
     const evidence=content.evidenceFor(v);
-    if(v.scopeReview)return '<details class="g-source-detail"><summary>분류 근거와 확인 구간 보기</summary><p>'+e(v.scopeReview.reason)+'</p><p class="g-meta">'+e(v.scopeReview.range)+' · '+e(v.scopeReview.basis)+'</p><p class="g-meta">주제 적합성을 확인한 기록입니다. 프로가 개인 교정으로 승인한 의미는 아닙니다.</p></details>';
+    if(v.scopeReview)return '<details class="g-source-detail"><summary>분류 근거와 확인 구간 보기</summary><p>'+e(v.scopeReview.reason)+'</p><p class="g-meta">'+e(v.scopeReview.range)+' · '+e(v.scopeReview.basis)+'</p></details>';
     const body=evidence.kind==='metadata'
       ? paras(v.summary)
       : paras(v.summary)+`<ul>${v.points.map(point=>`<li>${e(point)}</li>`).join('')}</ul>`;
@@ -375,10 +375,10 @@ window.GolfHub = (() => {
       {id:'4Eof_tmI0Ag',title:'일관된 조건 · 클럽 구분',action:'사용할 클럽을 정하고, 영상에서 아이언 또는 드라이버 장면만 참고합니다.',check:'드라이버의 뒤에 남는 감각을 아이언에 그대로 옮기지 않았나요?'}
     ].map(r=>({...r,video:activeVideo(r.id)})).filter(r=>r.video);
     if(!references.length)return '';
-    return `<section class="g-recent-practice" aria-labelledby="g-recent-practice-title"><h2 id="g-recent-practice-title">새 영상 · 편안함과 일관성</h2><p class="g-meta">현재 레슨을 우선하고, 필요한 한 가지만 참고하세요.</p><div class="g-recent-practice-grid">${references.map(r=>{
+    return `<section class="g-recent-practice" aria-labelledby="g-recent-practice-title"><h2 id="g-recent-practice-title">새 영상 · 편안함과 일관성</h2><div class="g-recent-practice-grid">${references.map(r=>{
       const custom=videoNote(r.id),action=custom.action?.trim()?custom.action:r.action,check=custom.feel?.trim()?custom.feel:r.check;
       return `<article><h3>${e(r.title)}</h3><dl class="g-practice-focus"><div><dt>해볼 것</dt><dd>${e(action)}</dd></div><div><dt>확인할 것</dt><dd>${e(check)}</dd></div></dl><a class="g-link" href="${href('videos',r.id)}" aria-label="${e(videoTitle(r.video))} · 영상과 내 기록 보기">영상과 내 기록 보기 ›</a></article>`;
-    }).join('')}</div><small>영상 기반 보조 참고 · 효과는 직접 비교하고, 다음 레슨에서 확인합니다.</small></section>`;
+    }).join('')}</div></section>`;
   }
   function backswingGuide(v) {
     if(!v.backswingGuide||v.soloPractice)return '';
@@ -624,7 +624,7 @@ window.GolfHub = (() => {
     const fs=activeFocus(id), history=state.focus.filter(f=>f.noteId===id&&!f.active);
     return `<div class="g-related" id="g-related">${block('내 연습에 반영한 핵심',fs.length?fs.map(focusRow).join(''):'<p class="g-muted">나의 연습 감각을 기록한 노트입니다. 레슨에서 확인한 내용은 출처와 함께 모아 보세요.</p>')}
       <div class="g-actions">${button('adopt','집중 항목 정하기',`data-kind="notes" data-id="${e(id)}"`)}${button('ask','레슨에서 질문',`data-kind="notes" data-id="${e(id)}"`)}</div>
-      ${chips(topics(id))}${block('연결된 레슨',relatedLessons(id).map(lessonRow).join('')||'<p class="g-muted">아직 연결된 레슨이 없습니다.</p>')}${block('먼저 비교할 참고 영상',relatedVideos(id).map(({video,reason})=>`<p class="g-related-reason">${e(reason)}</p>${card(video)}`).join('')||'<p class="g-muted">아직 연결된 영상이 없습니다.</p>')}<p class="g-meta">제목·공통 주제·직접 연결한 레슨으로 고른 참고 자료입니다. 내 스윙에 맞는 교정인지 확인한 것은 아닙니다.</p><a class="g-link" href="#golf/videos">전체 ${videos().length}편 보기</a>
+      ${chips(topics(id))}${block('연결된 레슨',relatedLessons(id).map(lessonRow).join('')||'<p class="g-muted">아직 연결된 레슨이 없습니다.</p>')}${block('먼저 비교할 참고 영상',relatedVideos(id).map(({video,reason})=>`<p class="g-related-reason">${e(reason)}</p>${card(video)}`).join('')||'<p class="g-muted">아직 연결된 영상이 없습니다.</p>')}<a class="g-link" href="#golf/videos">전체 ${videos().length}편 보기</a>
       ${history.length?`<details class="g-history"><summary>이전에 집중했던 내용 (${history.length})</summary>${history.map(f=>`<p>${e(f.text)}</p><div class="g-meta">${e(f.created.slice(0,10))} · ${link(f.kind,f.sourceId)}</div>`).join('')}</details>`:''}</div>`;
   }
   function archiveControl(v) {
@@ -659,7 +659,7 @@ window.GolfHub = (() => {
       <div class="g-player" id="g-player">${button('play','앱에서 재생',`data-id="${e(id)}"`)}</div>
       <div class="g-moments">${v.moments.map(m=>`<a data-video-source="${e(v.id)}" href="${e(sourceHref(v,m.s))}" target="_blank" rel="noopener noreferrer">${e(m.label)} ↗</a>`).join('')}</div>
       ${sourceDetail(v)}
-      ${block('내 스윙과 연결',paras(v.connection)+noteLinks(relatedIds))}
+      ${v.connection||relatedIds.length?block('내 스윙과 연결',(v.connection?paras(v.connection):'')+noteLinks(relatedIds)):''}
       ${v.relatedVideoIds?block('다음 동작으로 연결','<div class="g-related-video-links">'+v.relatedVideoIds.map(activeVideo).filter(Boolean).map(item=>'<a class="g-link" href="'+href('videos',item.id)+'"><strong>'+e(videoTitle(item))+'</strong><small>'+e(item.backswingGuide?.role||content.videoGroupFor(item)?.title||'관련 영상')+' · '+e(content.clubLabels[content.clubFor(item).value])+'</small></a>').join('')+'</div>'):''}
       ${block('연결된 레슨',lessons().filter(l=>(l.videoIds||[]).includes(id)).map(lessonRow).join('')||'<p class="g-muted">이 영상을 참고한 레슨을 기록하면 여기에 연결됩니다.</p>')}
       ${state.questions.some(q=>q.sourceId===id)?block('이 영상에서 남긴 질문',questionRows(state.questions.filter(q=>q.sourceId===id))):''}

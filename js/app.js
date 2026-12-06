@@ -690,12 +690,12 @@ const Theme = (() => {
   function openExerciseLink(){const next=AppNavigation.fromHash(location.hash);go(next.name,{...next,__historyMode:'replace'});return true;}
 
   function trainingVideos(e) {
-    const reference=e?.part==='pt'?window.PTReferenceVideos?.[e.id]:null;
+    const reference=e?.part==='pt'?(window.ReferenceCopy?.reference(window.PTReferenceVideos?.[e.id])||window.PTReferenceVideos?.[e.id]):null;
     return [e?.sourceVideo,...e?.supplementaryVideos||[],reference?.youtubeId?reference:null,...reference?.additionalVideos||[]]
       .filter((v,i,all)=>v && /^[A-Za-z0-9_-]{11}$/.test(v.youtubeId) && all.findIndex(x=>x?.youtubeId===v.youtubeId)===i);
   }
   function trainingVideoHtml(e) {
-    const reference=e.part==='pt'?window.PTReferenceVideos?.[e.id]:null;
+    const reference=e.part==='pt'?(window.ReferenceCopy?.reference(window.PTReferenceVideos?.[e.id])||window.PTReferenceVideos?.[e.id]):null;
     const pending=reference?.pending?'<section class="training-video pt-reference-pending"><h2>▶ 참고 영상 · 확인 필요</h2><p>'+esc(reference.reason)+'</p></section>':'';
     return trainingVideos(e).map((video,i)=>{
       const ref=video.reference, url=ref?'https://www.youtube.com/watch?v='+video.youtubeId:'https://www.youtube.com/shorts/'+video.youtubeId;
