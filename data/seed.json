@@ -2583,16 +2583,6 @@
       ],
       "memo": "",
       "updated": "2026-10-02",
-      "sourceVideo": {
-        "youtubeId": "xJXXLBGYO3c",
-        "title": "불가리안 스쿼트 할 때 엉덩이에 안 온다면?",
-        "channel": "요즘원픽",
-        "durationSeconds": 24,
-        "publishedAt": "2026-09-22",
-        "registeredAt": "2026-10-02T19:11:00.455+09:00",
-        "verifiedAt": "2026-10-02",
-        "evidence": "원본 제목·채널·공개일·설명과 일부 시범 화면을 확인했습니다. 전체 음성 전사는 제공되지 않아 음성 전체를 확인한 요약은 아닙니다. 영상의 안내이며 개인 PT 처방과 구분합니다."
-      },
       "relatedExercises": [
         {
           "id": "pt_squat",
@@ -2772,16 +2762,6 @@
       ],
       "memo": "",
       "updated": "2026-10-03",
-      "sourceVideo": {
-        "youtubeId": "0yfyF2uTO6E",
-        "title": "상체 운동 열심히 해도 효과 없던 이유, PT쌤이 바로 잡아줌",
-        "channel": "요즘원픽",
-        "durationSeconds": 30,
-        "publishedAt": "2026-09-29",
-        "registeredAt": "2026-10-03T13:16:55+09:00",
-        "verifiedAt": "2026-10-03",
-        "evidence": "원본 제목·채널·공개일·설명 및 구간별 시범 화면을 확인했습니다. 전체 음성 전사와 개인 중량·횟수·세트는 확인하지 않았습니다. 영상의 시범과 개인 PT 처방은 구분합니다. 설명란의 상체 운동 6가지 안내와 화면에 표시된 교정 문구를 확인했습니다."
-      },
       "relatedExercises": [
         {
           "id": "pt_lateralraise",
@@ -4175,5 +4155,10 @@
   "removedExerciseIds": [
     "pt_rehab_quadset",
     "ht_legpress_positions"
+  ],
+  "removedSourceVideoIds": [
+    "zT6zJCJ59js",
+    "xJXXLBGYO3c",
+    "0yfyF2uTO6E"
   ]
 }

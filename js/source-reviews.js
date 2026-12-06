@@ -576,11 +576,6 @@ window.SourceReviews=(()=>{
         }
       ]
     },
-    "zT6zJCJ59js": {
-      "status": "private",
-      "checkedAt": "2026-12-06",
-      "reason": "원본 비공개로 재생 불가. 기존 그립 요약·등록 기록은 보존하며 이번 원본 검증은 완료하지 못했습니다."
-    }
   },
   "ht": {
     "8dN-DGm3hhg": {
@@ -750,16 +745,6 @@ window.SourceReviews=(()=>{
       ],
       "evidence": "2026-12-06 원본 스트리밍의 설명·화면 자막과 표시 시각 확인. 배경음악 자동 자막은 운동 근거에서 제외. 영상·음성 저장 없음."
     },
-    "xJXXLBGYO3c": {
-      "status": "private",
-      "checkedAt": "2026-12-06",
-      "reason": "원본 비공개로 재생 불가. 기존 운동·출처 기록은 보존하며 세부 시점 등록은 보류했습니다."
-    },
-    "0yfyF2uTO6E": {
-      "status": "private",
-      "checkedAt": "2026-12-06",
-      "reason": "원본 비공개로 재생 불가. 기존 운동·출처 기록은 보존하며 세부 시점 등록은 보류했습니다."
-    }
   }
 };
  function golf(v){const r=data.golf[v?.id];if(!r)return v;if(r.status!=='verified')return {...v,sourceReview:r};return {...v,summary:r.summary,points:r.points,question:r.question,evidence:r.evidence,observationPractice:r.observationPractice,practiceCaution:'',connection:r.observationPractice.feel,sourceReview:r};}

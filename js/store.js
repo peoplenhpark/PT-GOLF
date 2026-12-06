@@ -56,7 +56,15 @@ const Store = (() => {
     const next = await response.json();
     if (!validateSeed(next)) throw new Error('기본 운동 자료의 형식이 올바르지 않습니다. 다시 불러오기를 시도해 주세요.');
     seed = next;
+    purgeRemovedSources();
     completeRemovedDeletionRequests('exercise', seed.exercises.map(item => item.id));
+  }
+  const removedSource = v => (seed.removedSourceVideoIds||[]).includes(v?.youtubeId);
+  function cleanSources(ex){const out={...ex};if(removedSource(out.sourceVideo))delete out.sourceVideo;if(out.supplementaryVideos)out.supplementaryVideos=out.supplementaryVideos.filter(v=>!removedSource(v));return out;}
+  function purgeRemovedSources(){
+    if(!(seed.removedSourceVideoIds||[]).length)return;
+    const current=overlayHandle.read();if(!Object.values(current.overrides).some(ex=>removedSource(ex.sourceVideo)||(ex.supplementaryVideos||[]).some(removedSource)))return;
+    overlayHandle.update(next=>{for(const [id,ex]of Object.entries(next.overrides))next.overrides[id]=cleanSources(ex);});
   }
   function overlay() { return overlayHandle.read(); }
   function prepare(next) {
@@ -105,7 +113,7 @@ const Store = (() => {
     for (const [id, ex] of Object.entries(local.overrides)) {
       if (!seen.has(id) && !deleted.has(id)) result.push({ ...ex, id });
     }
-    return result;
+    return result.map(cleanSources);
   }
   function getByPart(part) { return getAll().filter(ex => ex.part === part); }
   function getById(id) { return getAll().find(ex => ex.id === id) || null; }

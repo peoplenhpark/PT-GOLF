@@ -5,7 +5,7 @@ for(const file of ['js/persistence.js','js/golf-data.js','js/golf-frames.js','js
 const {GolfContent,GolfFrames,GolfPractice,Persistence}=c.window;
 assert(Object.keys(GolfFrames).every(id=>GolfContent.videos.some(v=>v.id===id)));for(const v of GolfContent.videos.filter(v=>v.addedAt<'2026-12-04'))assert.equal(GolfFrames[v.id]?.length,2);
 const sources=JSON.parse(read('docs/golf-frames-2026-10-05.json'));
-for(const v of sources){
+for(const v of sources.filter(v=>!GolfContent.removedVideoIds.includes(v.id))){
  assert.equal(v.frames.length,2);assert(v.frames[0].time<v.frames[1].time);
  const bytes=v.frames.map(f=>{assert(f.time>=0&&f.time<v.duration);assert(f.width>0&&f.height>0);return fs.readFileSync(path.join(root,f.src));});
  assert(!bytes[0].equals(bytes[1]),v.id+' duplicate frame');
@@ -20,7 +20,7 @@ const next={...old,practice:{selected:'1004',club:'7번 아이언'},practiceReco
 for(const bad of [{contact:6},{direction:1.5},{club:'arbitrary'},{method:'invalid'},{cueId:'unknown'}])assert(!valid({...next,practiceRecords:[{...record,...bad}]}));
 assert(!valid({...next,practiceRecords:[record,record]}));
 assert.deepEqual(next.videoNotes,old.videoNotes);
-console.log('PASS: 279 source videos / 420 distinct frames, exact personal notes, backward-compatible practice validation.');
+console.log('PASS: 278 source videos / 420 distinct frames, exact personal notes, backward-compatible practice validation.');
 
 const latest=GolfContent.lessons.slice().sort((a,b)=>b.date.localeCompare(a.date))[0];
 const first=GolfContent.lessons.find(l=>l.id==='lesson_20261005_first');assert(first);assert.deepEqual(Array.from(first.practiceClubs),['7번 아이언']);assert.equal(first.practicePoints.length,2);assert.equal(first.evidence.length,5);assert.equal(GolfPractice.practiceSource({practice:{selected:'1004'}}).id,latest.id);assert.equal(GolfPractice.practiceSource({practice:{sourceKind:'lesson',lessonId:first.id}}).id,latest.id);assert.equal(GolfPractice.practiceSource({practice:{selected:'1004',sourceKind:'sensation'}}).id,latest.id);assert(valid({...old,practice:{sourceKind:'lesson',lessonId:first.id},practiceRecords:[{...record,cueId:first.id,sourceKind:'lesson',lessonId:first.id,comfort:'편안함'}]}));assert(!valid({...old,practiceRecords:[{...record,cueId:first.id,sourceKind:'lesson',lessonId:'wrong'}]}));console.log('PASS: lesson priority, explicit sensation comparison, lesson scope, source linkage and legacy records.');

@@ -3,7 +3,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('n
 const root=path.resolve(__dirname,'..'),read=f=>fs.readFileSync(path.join(root,f),'utf8');
 const seed=JSON.parse(read('data/seed.json')),clone=x=>JSON.parse(JSON.stringify(x)),id='ht_bulgarian_split_squat';
 const ht=seed.exercises.find(e=>e.id===id);
-assert.equal(ht.part,'ht');assert.equal(ht.sourceVideo.youtubeId,'xJXXLBGYO3c');
+assert.equal(ht.part,'ht');assert.equal(ht.sourceVideo,undefined);
 assert.equal(seed.exercises.filter(e=>e.part==='pt').length,54);
 const videoIds=seed.exercises.flatMap(e=>[e.sourceVideo,...e.supplementaryVideos||[]].filter(Boolean).map(v=>v.youtubeId));
 assert.equal(new Set(videoIds).size,videoIds.length,'original videos must not be duplicated');
@@ -21,7 +21,7 @@ vm.runInContext(read('js/search.js'),context);vm.runInContext(read('js/navigatio
  assert.equal(s.upsert({id:'usr_ht',name:'집 운동',part:'ht'}).part,'ht');
  assert.equal(context.AppNavigation.fromHash('#ht?cat='+encodeURIComponent('하체')).part,'ht');
  assert.equal(context.AppNavigation.hashFor({name:'part',part:'ht',cat:'하체'}),'#ht?cat='+encodeURIComponent('하체'));
- assert(context.AppSearch.records('요즘원픽','ht').some(e=>e.id===id));assert.equal(context.AppSearch.records('요즘원픽','pt').length,0);
+ assert(context.AppSearch.records('헬스걸스','ht').some(e=>e.id===id));assert.equal(context.AppSearch.records('헬스걸스','pt').length,0);
  assert(s.getRelatedExercises(id).some(r=>r.exercise.id==='pt_squat'));assert(s.getRelatedExercises('pt_squat').some(r=>r.exercise.id===id));
  s.setMemo(id,'HT 개인 메모');s.toggleFavorite(id);s.patch(id,{name:'내 HT 이름'});
  assert(context.AppSearch.records('헬스걸스','ht').some(e=>e.id===id));
@@ -29,13 +29,13 @@ vm.runInContext(read('js/search.js'),context);vm.runInContext(read('js/navigatio
  const supplement=clone(s.getById(id).supplementaryVideos);
  assert.equal(supplement[0].youtubeId,'8dN-DGm3hhg');
  assert.throws(()=>s.patch(id,{supplementaryVideos:[{...supplement[0],youtubeId:'invalid'}]}));
- assert.throws(()=>s.patch(id,{supplementaryVideos:[ht.sourceVideo]}));
+ assert.throws(()=>s.patch(id,{supplementaryVideos:[...supplement,supplement[0]]}));
  assert.throws(()=>s.patch(id,{supplementaryVideos:[{...supplement[0],points:'bad'}]}));
- const registered=s.getById(id).sourceVideo.registeredAt;
+ const registered=s.getById(id).supplementaryVideos[0].registeredAt;
  current.exercises.find(e=>e.id===id).spec='새 원본 안내';await s.init();
- assert.deepEqual(clone(s.getById(id).supplementaryVideos),supplement);assert.equal(s.getById(id).spec,'새 원본 안내');assert.equal(s.getById(id).name,'내 HT 이름');assert.equal(s.getById(id).sourceVideo.registeredAt,registered);
+ assert.deepEqual(clone(s.getById(id).supplementaryVideos),supplement);assert.equal(s.getById(id).spec,'새 원본 안내');assert.equal(s.getById(id).name,'내 HT 이름');assert.equal(s.getById(id).supplementaryVideos[0].registeredAt,registered);
  assert.equal(s.getById('pt_squat').memo,'기존 PT 메모');
- const request=s.requestDeletion(id);assert(!s.getRelatedExercises('pt_squat').some(r=>r.exercise.id===id));assert(!context.AppSearch.records('요즘원픽','ht').some(e=>e.id===id));
+ const request=s.requestDeletion(id);assert(!s.getRelatedExercises('pt_squat').some(r=>r.exercise.id===id));assert(!context.AppSearch.records('헬스걸스','ht').some(e=>e.id===id));
  const {parseRequest,readSources,evaluateRequests}=require('../scripts/deletion-requests.cjs');
  const parsed=parseRequest({number:987,state:'open',body:context.DeletionFlow.issueBody(request)});
  assert.equal(parsed.id,id);assert.equal(parsed.kind,'exercise');assert(readSources(root).sourceIds.exercise.has(id));
@@ -44,7 +44,7 @@ vm.runInContext(read('js/search.js'),context);vm.runInContext(read('js/navigatio
  s.restoreDeleted(id);assert.equal(s.getById(id).memo,'HT 개인 메모');assert.equal(s.getById(id).favorite,true);assert(s.getRelatedExercises('pt_squat').some(r=>r.exercise.id===id));
  s.requestDeletion('pt_squat');assert(!s.getRelatedExercises(id).some(r=>r.exercise.id==='pt_squat'));s.restoreDeleted('pt_squat');
  const backup=context.Persistence.exportBackup();assert(context.Persistence.validateBackup(backup));
- assert.throws(()=>s.patch(id,{sourceVideo:{...ht.sourceVideo,youtubeId:'javascript:alert(1)'}}));
- assert.equal(s.getById(id).sourceVideo.youtubeId,'xJXXLBGYO3c');
+ assert.throws(()=>s.patch(id,{sourceVideo:{...supplement[0],youtubeId:'javascript:alert(1)'}}));
+ assert.equal(s.getById(id).sourceVideo,undefined);
  console.log('PASS: HT upgrade, PT default, routes/search, bidirectional links, hidden-link filtering, personal edits/memo/favorites, backup and central deletion gate.');
 })().catch(e=>{console.error(e);process.exitCode=1;});

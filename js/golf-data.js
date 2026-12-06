@@ -2081,39 +2081,6 @@ window.GolfContent = {
       "addedAt": "2026-09-25T14:41:50+09:00"
     },
     {
-      "id": "zT6zJCJ59js",
-      "title": "최경주 그립 레슨",
-      "originalTitle": "최경주의 16년전 레전드 그립 레슨!!! #골프 #골프스윙",
-      "channel": "서울한입만",
-      "duration": "0:55",
-      "durationSeconds": 55,
-      "presentation": "original",
-      "topics": [
-        "준비·축",
-        "회전·순서"
-      ],
-      "evidence": "원본 제목·채널·길이 확인. 아래 항목은 영상 요약이 아닌 비교 관찰 안내입니다.",
-      "summary": "최경주의 그립 레슨을 다룬 원본 영상입니다.",
-      "points": [
-        "원본을 처음부터 보며 제목에서 말하는 동작을 확인합니다.",
-        "준비 자세부터 피니시까지 팔과 몸통의 움직임을 함께 관찰합니다.",
-        "내 스윙과 비교한 차이는 메모에 남기고 다음 레슨에서 확인합니다."
-      ],
-      "moments": [
-        {
-          "s": 0,
-          "label": "0:00 · 원본 전체 보기"
-        }
-      ],
-      "connection": "같은 주제의 영상과 클럽별 스윙 노트를 함께 보며 내 연습에서 확인할 점을 기록하세요.",
-      "question": "이 영상의 동작을 제 스윙과 비교하면 어떤 점을 먼저 확인하면 좋을까요?",
-      "relatedVideoIds": [
-        "bfMsJtV61hM"
-      ],
-      "publishedAt": "2026-04-13T20:46:11-07:00",
-      "addedAt": "2026-09-25T14:41:50+09:00"
-    },
-    {
       "id": "ldkU0D_Ylms",
       "title": "헤드를 툭 놓는 릴리스 타이밍",
       "originalTitle": "임팩이 약한 분을 위한 필수 영상 #골프 #golf #ゴルフ",
@@ -9411,7 +9378,6 @@ window.GolfContent.videoGroups = [
     "videoIds": [
       "2tam4sbJQtM",
       "MIx8BbSocFI",
-      "zT6zJCJ59js",
       "2UR4UFtx1R0",
       "bTA5HW-hU_Y",
       "wwZFeiPAoMU",
@@ -10099,11 +10065,6 @@ const golfMetadataPractice = {
     feel:'내 스윙에서는 그립·어깨 긴장을 각각 기록해 클럽 흐름과 함께 달라지는지만 비교하세요.',
     check:'제게 불필요한 긴장은 어디에서 시작되고 유지해야 할 힘은 무엇인지 확인해 주세요.'
   },
-  'zT6zJCJ59js': {
-    action:'원본이 그립의 손가락 위치·압력·페이스 정렬 중 실제로 어떤 기준을 설명하는지 확인하세요.',
-    feel:'같은 카메라 각도의 내 그립 사진에서 해당 기준 하나만 비교하고 손 크기 차이를 함께 기록하세요.',
-    check:'이 그립 기준이 제 손 크기와 손목 편안함에도 맞는지 확인해 주세요.'
-  },
 };
 
 const golfReviewedPractice = {
@@ -10480,12 +10441,6 @@ window.GolfContent.clubReviews = {
     "reason": "원본 화면에 7번을 명시하고 아이언 압축 임팩트·왼손 리드 시범을 보여 줍니다.",
     "reviewedAt": "2026-10-19",
     "basis": "source-explanation-or-demonstration"
-  },
-  "zT6zJCJ59js": {
-    "value": "unknown",
-    "reason": "그립 접촉과 손가락 설명은 확인했지만 적용 클럽 범위를 따로 명시하지 않습니다. 일반적인 그립 주제만으로 공통 적용을 확정하지 않습니다.",
-    "reviewedAt": "2026-10-19",
-    "basis": "unresolved"
   },
   "ldkU0D_Ylms": {
     "value": "iron",
@@ -11545,12 +11500,6 @@ window.GolfContent.keyMessages = {
     "moments": [{"s":34.4,"label":"클럽 끝이 왼쪽으로 오는 반스윙"}],
     "text": "반스윙에서 왼팔이 리드해 손·그립이 배꼽 왼쪽에서 맞는 모습을 본다. 작은 범위의 임팩트 참고다.",
     "kind": "explanation"
-  },
-  "zT6zJCJ59js": {
-    "moments": [{"s": 18, "label": "악수 모양으로 오른손을 결합하는 시범"}],
-    "text": "왼손 엄지와 오른손의 접촉을 맞춰 그립이 흔들리지 않게 한다. 자연스러운 악수 모양과 양손 결합을 비교한다.",
-    "kind": "explanation",
-    "reviewedAt": "2026-11-01"
   },
   "ldkU0D_Ylms": {
     "moments": [{"s":6.48,"label":"탑에서 하강으로 이어가는 시범"},{"s":28.8,"label":"헤드가 풀린 뒤 마무리"}],
@@ -14586,3 +14535,5 @@ window.GolfContent.referenceCollection={id:"20261121",title:"이번 추가 영�
 
 /* December 6 references: seven new, three reused; no image extraction. */
 (()=>{const c=window.GolfContent,rows=[{"video":{"id":"hWR3uQxyuD8","title":"다운스윙 · 오른쪽 어깨와 분리 그립 드릴","originalTitle":"다운스윙은 오른쪽 어깨가 핵심입니다","channel":"용자골프","duration":"2:38","durationSeconds":158,"presentation":"original","category":"팔·클럽 하강과 회전","topics":[],"tags":[],"summary":"오른쪽 어깨가 공 쪽으로 나오는 모습과 아래로 움직이는 모습을 비교하고, 손을 나눠 잡은 부분 동작에서 다시 모아 작은 원호를 확인합니다.","points":["오른쪽 어깨가 공 쪽으로 나오는 모습과 아래로 움직이는 모습을 비교하고, 손을 나눠 잡은 부분 동작에서 다시 모아 작은 원호를 확인합니다.","원본의 비교 동작을 보고 현재 개인 레슨과 구분해 메모합니다.","오른쪽 어깨를 억지로 누르거나 펀치 동작을 실제 샷의 필수 처방으로 적용하지 않습니다."],"moments":[{"s":14,"label":"오른쪽 어깨가 앞으로 나오는 동작 비교"},{"s":52,"label":"손을 나눠 잡는 준비"},{"s":94,"label":"샤프트와 발의 방향을 맞추는 부분 동작"},{"s":132,"label":"손을 모아 작은 원호로 연결"}],"question":"이 원본의 감각을 현재 레슨과 구분할 때 확인할 점은 무엇인가요?","observationPractice":{"action":"오른쪽 어깨가 공 쪽으로 나오는 모습과 아래로 움직이는 모습을 비교하고, 손을 나눠 잡은 부분 동작에서 다시 모아 작은 원호를 확인합니다.","feel":"원본의 설명·비교 시범을 구간별로 보고 편안함과 일관성을 개인 메모에 기록합니다."},"practiceCaution":"오른쪽 어깨를 억지로 누르거나 펀치 동작을 실제 샷의 필수 처방으로 적용하지 않습니다.","connection":"현재 개인 레슨의 편안하고 일관된 스윙 기준을 유지하며 별도 참고로 비교합니다.","evidence":"원본 페이지·메타데이터·공개 자막과 화면 문구/시범 대조. 음악 가사는 제외. 전체 연속 시청을 의미하지 않음.","addedAt":"2026-12-06","publishedAt":"2026-10-19","userClassification":"팔·클럽 하강과 회전","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=hWR3uQxyuD8"},"group":"downswing-path"},{"video":{"id":"w2or6cJpubk","title":"드라이버 · 임팩트까지 오른팔 굽힘 시범","originalTitle":"드라이버멀리치는 핵심비법!! #golfswing","channel":"royal golf swing","duration":"0:22","durationSeconds":22,"presentation":"original","category":"드라이버","topics":[],"tags":[],"summary":"슬로모션 드라이버 시범에서 임팩트까지 오른팔이 굽혀진 상태를 유지한다는 화면 문구와 헤드가 통과하는 모습을 비교합니다.","points":["슬로모션 드라이버 시범에서 임팩트까지 오른팔이 굽혀진 상태를 유지한다는 화면 문구와 헤드가 통과하는 모습을 비교합니다.","원본의 비교 동작을 보고 현재 개인 레슨과 구분해 메모합니다.","음악 영상의 화면 문구와 시범만 참고합니다. 오른팔 각도를 힘으로 고정하는 개인 처방으로 바꾸지 않습니다."],"moments":[{"s":9,"label":"임팩트까지 오른팔 굽힘 화면 안내"}],"question":"이 원본의 감각을 현재 레슨과 구분할 때 확인할 점은 무엇인가요?","observationPractice":{"action":"슬로모션 드라이버 시범에서 임팩트까지 오른팔이 굽혀진 상태를 유지한다는 화면 문구와 헤드가 통과하는 모습을 비교합니다.","feel":"원본의 설명·비교 시범을 구간별로 보고 편안함과 일관성을 개인 메모에 기록합니다."},"practiceCaution":"음악 영상의 화면 문구와 시범만 참고합니다. 오른팔 각도를 힘으로 고정하는 개인 처방으로 바꾸지 않습니다.","connection":"현재 개인 레슨의 편안하고 일관된 스윙 기준을 유지하며 별도 참고로 비교합니다.","evidence":"원본 페이지·메타데이터·공개 자막과 화면 문구/시범 대조. 음악 가사는 제외. 전체 연속 시청을 의미하지 않음.","addedAt":"2026-12-06","publishedAt":"2026-11-07","userClassification":"릴리스·헤드 통과","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=w2or6cJpubk"},"group":"impact-release"},{"video":{"id":"gkMc7gCA_eI","title":"오른팔꿈치 · 왼손으로 잡고 몸통 회전","originalTitle":"오른팔꿈치 이것만 고치세요","channel":"여기서던져","duration":"0:09","durationSeconds":9,"presentation":"original","category":"오른팔·손목·탑","topics":[],"tags":[],"summary":"왼손으로 오른팔꿈치를 잡고 몸통을 돌리는 짧은 드릴에서 팔꿈치와 옆구리의 연결 모습을 확인합니다.","points":["왼손으로 오른팔꿈치를 잡고 몸통을 돌리는 짧은 드릴에서 팔꿈치와 옆구리의 연결 모습을 확인합니다.","원본의 비교 동작을 보고 현재 개인 레슨과 구분해 메모합니다.","팔꿈치를 몸에 강하게 조이거나 고정하는 일반 스윙 규칙으로 확대하지 않습니다."],"moments":[{"s":0,"label":"팔꿈치를 잡고 몸통을 돌리는 드릴"}],"question":"이 원본의 감각을 현재 레슨과 구분할 때 확인할 점은 무엇인가요?","observationPractice":{"action":"왼손으로 오른팔꿈치를 잡고 몸통을 돌리는 짧은 드릴에서 팔꿈치와 옆구리의 연결 모습을 확인합니다.","feel":"원본의 설명·비교 시범을 구간별로 보고 편안함과 일관성을 개인 메모에 기록합니다."},"practiceCaution":"팔꿈치를 몸에 강하게 조이거나 고정하는 일반 스윙 규칙으로 확대하지 않습니다.","connection":"현재 개인 레슨의 편안하고 일관된 스윙 기준을 유지하며 별도 참고로 비교합니다.","evidence":"원본 페이지·메타데이터·공개 자막과 화면 문구/시범 대조. 음악 가사는 제외. 전체 연속 시청을 의미하지 않음.","addedAt":"2026-12-06","publishedAt":"2026-12-04","userClassification":"오른팔·손목·탑","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=gkMc7gCA_eI"},"group":"backswing-arm"},{"video":{"id":"nnN6cry9yA8","title":"힙턴 · 슬라이스와 뒤로 눕는 동작 비교","originalTitle":"힙턴때문에 슬라이스?","channel":"김기백 프로-ki200","duration":"0:24","durationSeconds":24,"presentation":"original","category":"전환·체중이동","topics":[],"tags":[],"summary":"힙턴 때 슬라이스가 나는 질문에 대해 뒤로 누워지는 동작을 화면으로 보여주는 비교 자료입니다. 골반 회전 자체와 상체가 눕는 모습을 구분합니다.","points":["힙턴 때 슬라이스가 나는 질문에 대해 뒤로 누워지는 동작을 화면으로 보여주는 비교 자료입니다. 골반 회전 자체와 상체가 눕는 모습을 구분합니다.","원본의 비교 동작을 보고 현재 개인 레슨과 구분해 메모합니다.","음악·화면 문구 중심의 짧은 비교 자료입니다. 힙턴만으로 구질이 결정된다고 단정하지 않습니다."],"moments":[{"s":0,"label":"힙턴과 슬라이스 질문·동작 비교"}],"question":"이 원본의 감각을 현재 레슨과 구분할 때 확인할 점은 무엇인가요?","observationPractice":{"action":"힙턴 때 슬라이스가 나는 질문에 대해 뒤로 누워지는 동작을 화면으로 보여주는 비교 자료입니다. 골반 회전 자체와 상체가 눕는 모습을 구분합니다.","feel":"원본의 설명·비교 시범을 구간별로 보고 편안함과 일관성을 개인 메모에 기록합니다."},"practiceCaution":"음악·화면 문구 중심의 짧은 비교 자료입니다. 힙턴만으로 구질이 결정된다고 단정하지 않습니다.","connection":"현재 개인 레슨의 편안하고 일관된 스윙 기준을 유지하며 별도 참고로 비교합니다.","evidence":"원본 페이지·메타데이터·공개 자막과 화면 문구/시범 대조. 음악 가사는 제외. 전체 연속 시청을 의미하지 않음.","addedAt":"2026-12-06","publishedAt":"2026-06-01","userClassification":"전환·체중이동","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=nnN6cry9yA8"},"group":"downswing-shift"},{"video":{"id":"Vygvbux6EmI","title":"다운스윙 순서 · 가슴·골반과 팔 하강 도식","originalTitle":"프로가 슬라이스 안 나는 이유","channel":"티업 TeeUp","duration":"0:11","durationSeconds":11,"presentation":"original","category":"전환·체중이동","topics":[],"tags":[],"summary":"가슴이 먼저 도는 모습과 골반이 먼저 움직이며 팔이 떨어지는 순서를 도식으로 비교합니다.","points":["가슴이 먼저 도는 모습과 골반이 먼저 움직이며 팔이 떨어지는 순서를 도식으로 비교합니다.","원본의 비교 동작을 보고 현재 개인 레슨과 구분해 메모합니다.","등을 뒤에 남긴다는 원본 감각을 상체 고정이나 무리한 비틀기 지시로 적용하지 않습니다."],"moments":[{"s":0,"label":"가슴·골반 출발과 팔 하강 순서"}],"question":"이 원본의 감각을 현재 레슨과 구분할 때 확인할 점은 무엇인가요?","observationPractice":{"action":"가슴이 먼저 도는 모습과 골반이 먼저 움직이며 팔이 떨어지는 순서를 도식으로 비교합니다.","feel":"원본의 설명·비교 시범을 구간별로 보고 편안함과 일관성을 개인 메모에 기록합니다."},"practiceCaution":"등을 뒤에 남긴다는 원본 감각을 상체 고정이나 무리한 비틀기 지시로 적용하지 않습니다.","connection":"현재 개인 레슨의 편안하고 일관된 스윙 기준을 유지하며 별도 참고로 비교합니다.","evidence":"원본 페이지·메타데이터·공개 자막과 화면 문구/시범 대조. 음악 가사는 제외. 전체 연속 시청을 의미하지 않음.","addedAt":"2026-12-06","publishedAt":"2026-12-04","userClassification":"전환·체중이동","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=Vygvbux6EmI"},"group":"downswing-shift"},{"video":{"id":"Mp-vixx6x8I","title":"드라이버 · 당겨 치기와 팔 회전 비교","originalTitle":"드라이버가 휘둘러 지지 않는 다면 꼭 보세요","channel":"박주찬프로","duration":"0:59","durationSeconds":59,"presentation":"original","category":"드라이버","topics":[],"tags":[],"summary":"클럽이 내려오기 전에 몸이 돌거나 팔을 몸 쪽으로 당기는 모습을 설명하고, 팔 전체의 회전을 연습한 뒤 공을 보며 연결하는 드릴을 보여줍니다.","points":["클럽이 내려오기 전에 몸이 돌거나 팔을 몸 쪽으로 당기는 모습을 설명하고, 팔 전체의 회전을 연습한 뒤 공을 보며 연결하는 드릴을 보여줍니다.","원본의 비교 동작을 보고 현재 개인 레슨과 구분해 메모합니다.","손목을 던지는 느낌과 팔 회전을 구분하는 원본 드릴입니다. 손목을 굳히거나 팔을 강제로 비트는 처방으로 해석하지 않습니다."],"moments":[{"s":2,"label":"몸이 먼저 돌거나 팔로 당기는 원인 설명"},{"s":18,"label":"팔을 뻗어 회전하는 드릴"},{"s":40,"label":"공을 보며 스윙으로 연결"}],"question":"이 원본의 감각을 현재 레슨과 구분할 때 확인할 점은 무엇인가요?","observationPractice":{"action":"클럽이 내려오기 전에 몸이 돌거나 팔을 몸 쪽으로 당기는 모습을 설명하고, 팔 전체의 회전을 연습한 뒤 공을 보며 연결하는 드릴을 보여줍니다.","feel":"원본의 설명·비교 시범을 구간별로 보고 편안함과 일관성을 개인 메모에 기록합니다."},"practiceCaution":"손목을 던지는 느낌과 팔 회전을 구분하는 원본 드릴입니다. 손목을 굳히거나 팔을 강제로 비트는 처방으로 해석하지 않습니다.","connection":"현재 개인 레슨의 편안하고 일관된 스윙 기준을 유지하며 별도 참고로 비교합니다.","evidence":"원본 페이지·메타데이터·공개 자막과 화면 문구/시범 대조. 음악 가사는 제외. 전체 연속 시청을 의미하지 않음.","addedAt":"2026-12-06","publishedAt":"2026-05-31","userClassification":"팔·클럽 하강과 회전","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=Mp-vixx6x8I"},"group":"downswing-path"},{"video":{"id":"arVcNZPDoBc","title":"드라이버 · 몸의 흐름과 팔 당김 비교","originalTitle":"다운스윙에서 팔은 그냥 달려 있는 거예요, 임팩트가 들쭉날쭉한 이유","channel":"스윙크루, 보통 사람을 위한 골프 채널","duration":"0:51","durationSeconds":51,"presentation":"original","category":"드라이버","topics":[],"tags":[],"summary":"몸이 움직인 뒤 팔이 접히는 시범과 팔로 당기는 모습을 비교하며, 팔을 적극적으로 끌어당길 때 임팩트가 달라진다는 설명을 확인합니다.","points":["몸이 움직인 뒤 팔이 접히는 시범과 팔로 당기는 모습을 비교하며, 팔을 적극적으로 끌어당길 때 임팩트가 달라진다는 설명을 확인합니다.","원본의 비교 동작을 보고 현재 개인 레슨과 구분해 메모합니다.","팔을 쓰지 않는다는 표현은 원본의 힘 빼기 감각입니다. 팔을 움직이지 않게 고정하는 규칙으로 적용하지 않습니다."],"moments":[{"s":1,"label":"팔은 달려 있다는 원본 감각 설명"},{"s":25,"label":"몸의 움직임 뒤 팔 접힘과 당김 비교"}],"question":"이 원본의 감각을 현재 레슨과 구분할 때 확인할 점은 무엇인가요?","observationPractice":{"action":"몸이 움직인 뒤 팔이 접히는 시범과 팔로 당기는 모습을 비교하며, 팔을 적극적으로 끌어당길 때 임팩트가 달라진다는 설명을 확인합니다.","feel":"원본의 설명·비교 시범을 구간별로 보고 편안함과 일관성을 개인 메모에 기록합니다."},"practiceCaution":"팔을 쓰지 않는다는 표현은 원본의 힘 빼기 감각입니다. 팔을 움직이지 않게 고정하는 규칙으로 적용하지 않습니다.","connection":"현재 개인 레슨의 편안하고 일관된 스윙 기준을 유지하며 별도 참고로 비교합니다.","evidence":"원본 페이지·메타데이터·공개 자막과 화면 문구/시범 대조. 음악 가사는 제외. 전체 연속 시청을 의미하지 않음.","addedAt":"2026-12-06","publishedAt":"2026-12-04","userClassification":"서두름 줄이기·템포","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=arVcNZPDoBc"},"group":"downswing-tempo"}];for(const {video,group}of rows){c.videos.push(video);c.videoGroups.find(g=>g.id===group).videoIds.push(video.id);}Object.assign(c.clubReviews,{"hWR3uQxyuD8":{"value":"unknown","reason":"일반 동작 참고로 적용 클럽을 확정하지 않습니다.","reviewedAt":"2026-12-06"},"w2or6cJpubk":{"value":"driver","reason":"원본의 드라이버 설명 또는 시범을 확인했습니다.","reviewedAt":"2026-12-06"},"gkMc7gCA_eI":{"value":"unknown","reason":"일반 동작 참고로 적용 클럽을 확정하지 않습니다.","reviewedAt":"2026-12-06"},"nnN6cry9yA8":{"value":"unknown","reason":"일반 동작 참고로 적용 클럽을 확정하지 않습니다.","reviewedAt":"2026-12-06"},"Vygvbux6EmI":{"value":"unknown","reason":"일반 동작 참고로 적용 클럽을 확정하지 않습니다.","reviewedAt":"2026-12-06"},"Mp-vixx6x8I":{"value":"driver","reason":"원본의 드라이버 설명 또는 시범을 확인했습니다.","reviewedAt":"2026-12-06"},"arVcNZPDoBc":{"value":"driver","reason":"원본의 드라이버 설명 또는 시범을 확인했습니다.","reviewedAt":"2026-12-06"}});Object.assign(c.keyMessages,{"hWR3uQxyuD8":{"text":"오른쪽 어깨의 전방 이동과 하강을 비교하고 분리 그립에서 작은 원호로 연결합니다.","kind":"observation","moments":[{"s":14,"label":"오른쪽 어깨가 앞으로 나오는 동작 비교"},{"s":52,"label":"손을 나눠 잡는 준비"},{"s":94,"label":"샤프트와 발의 방향을 맞추는 부분 동작"},{"s":132,"label":"손을 모아 작은 원호로 연결"}],"reviewedAt":"2026-12-06"},"w2or6cJpubk":{"text":"드라이버 슬로모션에서 임팩트까지 오른팔 굽힘과 헤드 통과를 비교합니다.","kind":"observation","moments":[{"s":9,"label":"임팩트까지 오른팔 굽힘 화면 안내"}],"reviewedAt":"2026-12-06"},"gkMc7gCA_eI":{"text":"왼손으로 오른팔꿈치를 잡고 몸통을 돌리는 부분 드릴입니다.","kind":"observation","moments":[{"s":0,"label":"팔꿈치를 잡고 몸통을 돌리는 드릴"}],"reviewedAt":"2026-12-06"},"nnN6cry9yA8":{"text":"힙턴 자체와 상체가 뒤로 누워지는 동작을 구분하는 비교 자료입니다.","kind":"observation","moments":[{"s":0,"label":"힙턴과 슬라이스 질문·동작 비교"}],"reviewedAt":"2026-12-06"},"Vygvbux6EmI":{"text":"가슴·골반의 출발과 팔이 떨어지는 순서를 도식으로 비교합니다.","kind":"observation","moments":[{"s":0,"label":"가슴·골반 출발과 팔 하강 순서"}],"reviewedAt":"2026-12-06"},"Mp-vixx6x8I":{"text":"몸이 먼저 돌거나 팔로 당기는 모습과 팔 전체의 회전 드릴을 비교합니다.","kind":"observation","moments":[{"s":2,"label":"몸이 먼저 돌거나 팔로 당기는 원인 설명"},{"s":18,"label":"팔을 뻗어 회전하는 드릴"},{"s":40,"label":"공을 보며 스윙으로 연결"}],"reviewedAt":"2026-12-06"},"arVcNZPDoBc":{"text":"몸의 흐름 뒤 팔이 접히는 시범과 팔로 당기는 모습을 비교합니다.","kind":"observation","moments":[{"s":1,"label":"팔은 달려 있다는 원본 감각 설명"},{"s":25,"label":"몸의 움직임 뒤 팔 접힘과 당김 비교"}],"reviewedAt":"2026-12-06"}});Object.assign(c.referenceCategories,{"hWR3uQxyuD8":"팔·클럽 하강과 회전","w2or6cJpubk":"릴리스·헤드 통과","gkMc7gCA_eI":"오른팔·손목·탑","nnN6cry9yA8":"전환·체중이동","Vygvbux6EmI":"전환·체중이동","Mp-vixx6x8I":"팔·클럽 하강과 회전","arVcNZPDoBc":"서두름 줄이기·템포"});c.referenceCollections.push({id:"20261206",title:"이번 추가 영상",requestedAt:"2026-12-06",golfIds:["hWR3uQxyuD8","w2or6cJpubk","gkMc7gCA_eI","nnN6cry9yA8","Vygvbux6EmI","Mp-vixx6x8I","arVcNZPDoBc","L3TE9D9O2mw","6eGRH2h32tc","yNo4jjeNQY4"],exerciseIds:[]});c.referenceCollection=c.referenceCollections.at(-1);})();
+
+window.GolfContent.removedVideoIds=["zT6zJCJ59js"];

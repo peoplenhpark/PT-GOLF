@@ -544,22 +544,6 @@ window.GolfFrames = {
       "height": 640
     }
   ],
-  "zT6zJCJ59js": [
-    {
-      "src": "media/golf-frames/zT6zJCJ59js-1.webp",
-      "time": 9.9,
-      "label": "장면 1",
-      "width": 360,
-      "height": 640
-    },
-    {
-      "src": "media/golf-frames/zT6zJCJ59js-2.webp",
-      "time": 37.4,
-      "label": "장면 2",
-      "width": 360,
-      "height": 640
-    }
-  ],
   "ldkU0D_Ylms": [
     {
       "src": "media/golf-frames/ldkU0D_Ylms-1.webp",

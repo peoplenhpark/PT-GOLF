@@ -2,7 +2,7 @@
 globalThis.PTGolfRelease = {
   "version": "239",
   "displayVersion": "4.5",
-  "revision": "16babf7ca3bbd8e8",
+  "revision": "eb08d450ee6098f1",
   "shell": [
     "css/coach.css",
     "css/golf.css",
@@ -1337,8 +1337,6 @@ globalThis.PTGolfRelease = {
     "media/golf-frames/z9lAaO2IefM-1.webp",
     "media/golf-frames/z9lAaO2IefM-2.webp",
     "media/golf-frames/zB5hFmVpisI-1.webp",
-    "media/golf-frames/zB5hFmVpisI-2.webp",
-    "media/golf-frames/zT6zJCJ59js-1.webp",
-    "media/golf-frames/zT6zJCJ59js-2.webp"
+    "media/golf-frames/zB5hFmVpisI-2.webp"
   ]
 };

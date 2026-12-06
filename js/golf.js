@@ -15,7 +15,7 @@ window.GolfHub = (() => {
   } catch { state = empty(); loadError = true; }
   const e = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const uid = () => 'g_' + crypto.randomUUID();
-  const isVideoDeleted = id => (state.deletedVideoIds || []).includes(id) || !!Store.isDeleted?.('video',id);
+  const isVideoDeleted = id => (content.removedVideoIds||[]).includes(id) || (state.deletedVideoIds || []).includes(id) || !!Store.isDeleted?.('video',id);
   const videoNote = id => state.videoNotes[id] || {};
   const isArchived = id => videoNote(id).archived ?? (content.archivedVideoIds||[]).includes(id);
   const allVideos = () => content.videos.filter(v=>!isVideoDeleted(v.id)).map(v=>window.ReferenceCopy?.golf(v)||v);
@@ -645,6 +645,7 @@ window.GolfHub = (() => {
   }
   function videoDetail(id) {
     const v=video(id);
+    if((content.removedVideoIds||[]).includes(id))return layout('<h2>삭제된 영상입니다</h2><a class="g-link" href="#golf/videos">영상 목록</a>','videos');
     if (!v && (state.deletedVideoIds || []).includes(id)) return layout('<h2>이 기기에서 삭제한 영상입니다</h2><a class="g-link" href="#golf/videos">영상 목록</a>','videos');
     if(!v) return layout(isVideoDeleted(id)?`<h2>이 기기에서 삭제 요청한 영상입니다</h2><p>메모는 보존되어 있습니다. 요청을 취소하면 이 기기에서 다시 볼 수 있습니다.</p><div class="g-actions">${button('restore-video','이 기기에 복원',`data-id="${e(id)}"`)}<a class="g-link" href="#golf/videos">영상 목록</a></div>${pendingDeletions()}`:'<p>찾을 수 없는 영상입니다.</p>','videos');
     id=v.id; // Resolve a source/alternate URL to the existing personal-record key.
@@ -749,9 +750,15 @@ window.GolfHub = (() => {
     try{state=persistence.update(s=>{delete s.practiceRecords;});}
     catch{api.toast('5구 기록 정리를 완료하지 못했습니다. 다른 기록은 유지했으며 다음 접속 때 다시 시도합니다.');}
   }
+  function retireRemovedVideos(){
+    if(loadError||!persistence)return;const removed=new Set(content.removedVideoIds||[]);
+    if(!removed.size||!([...removed].some(id=>Object.hasOwn(state.videoNotes,id))||state.focus.some(x=>x.kind==='videos'&&removed.has(x.sourceId))))return;
+    try{state=persistence.update(next=>{for(const id of removed)delete next.videoNotes[id];next.focus=next.focus.filter(x=>!(x.kind==='videos'&&removed.has(x.sourceId)));});}catch{api.toast('삭제한 영상의 기기 기록 정리를 다음 접속 때 다시 시도합니다.');}
+  }
   function configure(config) {
     api=config;
     retireFiveShotRecords();
+    retireRemovedVideos();
     window.GolfPractice.configure({app:api.app,change,go,toast:api.toast,finishSaved,lessons,isVideoDeleted});
     Store.completeRemovedDeletionRequests?.('video',content.videos.map(item=>item.id));
     if (persistence && !unsubscribe) unsubscribe = window.Persistence.subscribe(event=>{
@@ -762,6 +769,7 @@ window.GolfHub = (() => {
       }
       state=persistence.reload(); loadError=!persistence.status().ok;
       retireFiveShotRecords();
+    retireRemovedVideos();
       if(current) api.refresh();
     });
     api.app.addEventListener('click', ev=>{

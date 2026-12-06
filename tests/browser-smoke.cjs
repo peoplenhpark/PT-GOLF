@@ -64,7 +64,7 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   await page.locator('#search-input').fill('회귀 검사');
   await page.locator('.search-result').first().waitFor();await page.reload();await page.locator('#search-input').waitFor();assert.equal(await page.locator('#search-input').inputValue(),'회귀 검사');
   await page.locator('.search-result').first().click();await page.locator('.d-title').waitFor();await page.locator('#history-back').click();await page.locator('#search-input').waitFor();assert.equal(await page.locator('#search-input').inputValue(),'회귀 검사');
-  await page.locator('[data-nav=golf]').click();await page.locator('.coach-tabs').waitFor();assert.match(page.url(),/#golf\/now/);await page.goto(base+'#golf/videos?golfSeen=all');await page.locator('.g-summary-list').waitFor();await page.goto(base+'#golf/lessons');await page.locator('.g-summary-list').waitFor();await page.locator('.g-tabs a[href="#golf/videos"]').click();await page.locator('.g-summary-list').waitFor();assert.equal(await page.locator('.g-summary-row').count(),279);assert.equal(await page.locator('.g-summary-page img').count(),0);await page.goto(base+'#golf/group/recent');await page.locator('.g-summary-row:visible').first().waitFor();
+  await page.locator('[data-nav=golf]').click();await page.locator('.coach-tabs').waitFor();assert.match(page.url(),/#golf\/now/);await page.goto(base+'#golf/videos?golfSeen=all');await page.locator('.g-summary-list').waitFor();await page.goto(base+'#golf/lessons');await page.locator('.g-summary-list').waitFor();await page.locator('.g-tabs a[href="#golf/videos"]').click();await page.locator('.g-summary-list').waitFor();assert.equal(await page.locator('.g-summary-row').count(),278);assert.equal(await page.locator('.g-summary-page img').count(),0);await page.goto(base+'#golf/group/recent');await page.locator('.g-summary-row:visible').first().waitFor();
   assert((await page.locator('.g-summary-row').count())>0,'golf list shows summaries');
   assert.equal(await page.locator('.g-summary-row dl>div').count(),3*await page.locator('.g-summary-row').count());
   assert.match(await page.locator('.g-date-basis').textContent(),/앱 등록·재등록일 기준/);
@@ -73,7 +73,7 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   assert.deepEqual(registeredRecent.slice(0,2),['ldkU0D_Ylms','M-ryH3IhUXI'],'same-time registrations keep source order');
   assert(registeredRecent.includes('t_9sQjrS2o4'),'older YouTube video is recent by app registration');
   assert.equal(await page.locator('.g-summary-title').first().getAttribute('aria-label'),null,'takeaway remains in the link accessible text after duplicate badges are removed');
-  await page.goto(base+'#golf/videos');await page.locator('.g-summary-tools>summary').click();await page.locator('.g-summary-tools a[href="#golf/group/all"]').click();await page.waitForFunction(()=>document.querySelectorAll('.g-summary-row').length===279);await page.waitForTimeout(200);await page.evaluate(()=>window.scrollTo({top:600,behavior:'instant'}));await page.waitForFunction(()=>Math.abs(window.scrollY-600)<10&&Math.abs((history.state?.scrollY||0)-600)<10);await page.reload();await page.locator('.g-summary-row:visible').first().waitFor();await page.waitForFunction(()=>Math.abs(window.scrollY-600)<10);
+  await page.goto(base+'#golf/videos');await page.locator('.g-summary-tools>summary').click();await page.locator('.g-summary-tools a[href="#golf/group/all"]').click();await page.waitForFunction(()=>document.querySelectorAll('.g-summary-row').length===278);await page.waitForTimeout(200);await page.evaluate(()=>window.scrollTo({top:600,behavior:'instant'}));await page.waitForFunction(()=>Math.abs(window.scrollY-600)<10&&Math.abs((history.state?.scrollY||0)-600)<10);await page.reload();await page.locator('.g-summary-row:visible').first().waitFor();await page.waitForFunction(()=>Math.abs(window.scrollY-600)<10);
   const group=page.locator('.g-video-groups a[href*="/group/"]').first();await group.click();await page.locator('.g-tabs a[href="#golf/videos"]').click();assert.equal(new URL(page.url()).hash.split('?')[0],'#golf/videos');
   assert.equal(await page.locator('.g-video-card .g-delete-video').count(),0,'video lists do not show delete actions');
   await page.locator('.g-summary-tools>summary').click();await page.locator('.g-club-filters a[data-g-club=""]').click();await page.locator('a[href="#golf/videos/5glZX2pq15o"]').first().click();await page.locator('[data-g-form=video]').waitFor();
@@ -86,14 +86,14 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   await page.goto(base+'#golf/today');await page.locator('.g-final-lesson-practice').waitFor();assert.equal(await page.locator('[data-g-form=practice]').count(),0);assert.match(page.url(),/#golf\/now/);
   const afterPractice=await page.evaluate(()=>JSON.parse(localStorage.getItem('ptgolf_learning_v1'))||{lessons:[],questions:[],focus:[],videoNotes:{}});for(const k of ['lessons','questions','focus','videoNotes'])assert.deepEqual(afterPractice[k],beforePractice[k]);
   await page.goto(base+'#golf/group/all');await page.locator('.g-summary-row').first().waitFor();
-  assert.equal(await page.locator('.g-summary-row').count(),279);assert.equal(await page.locator('.g-hub img').count(),0);
+  assert.equal(await page.locator('.g-summary-row').count(),278);assert.equal(await page.locator('.g-hub img').count(),0);
   const frameUrls=await page.evaluate(()=>[...new Set(Object.values(GolfFrames).flat().map(f=>new URL(f.src,location.href).href))]);assert.equal(frameUrls.length,await page.evaluate(()=>Object.values(GolfFrames).flat().length));
   for(const url of frameUrls){const r=await page.request.get(url);assert(r.ok(),url+' must ship in built site');}
   // A tagged video keeps one memo/status across group, tag and lesson views.
   const beforeBackswing=await page.evaluate(()=>JSON.parse(localStorage.getItem('ptgolf_learning_v1'))||{lessons:[],questions:[],focus:[],videoNotes:{}});
   await page.goto(base+'#golf/group/backswing-top');await page.locator('#g-group-backswing-setup').waitFor();
   assert.equal(await page.locator('.g-summary-row').count(),await page.evaluate(()=>GolfContent.videoGroups.filter(g=>GolfContent.videoSections.find(s=>s.id==='backswing').groups.includes(g.id)).reduce((n,g)=>n+g.videoIds.length,0)+GolfContent.videos.filter(v=>(v.sharedSections||[]).includes('backswing')).length));
-  assert.deepEqual(await page.locator('.g-summary-detail').evaluateAll(es=>es.slice(0,3).map(e=>e.getAttribute('href').split('/').at(-1))),['2tam4sbJQtM','MIx8BbSocFI','zT6zJCJ59js']);
+  assert.deepEqual(await page.locator('.g-summary-detail').evaluateAll(es=>es.slice(0,3).map(e=>e.getAttribute('href').split('/').at(-1))),['2tam4sbJQtM','MIx8BbSocFI','2UR4UFtx1R0']);
   await page.locator('.g-video-section>.g-tags a').filter({hasText:'백스윙 시 몸통 회전'}).first().click();
   await page.getByRole('heading',{name:'백스윙 시 몸통 회전',exact:true}).waitFor();assert.equal(await page.locator('.g-summary-row').count(),8);
   await page.goto(base+'#golf/videos/aaOw2sdp-io');await page.locator('#g-video-status').waitFor();assert.equal(await page.locator('#g-video-status').inputValue(),'참고 중');
@@ -169,7 +169,7 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   await page.goto(base+'#home');await page.locator('#ht-routine').waitFor();await page.locator('a[href="#ht?cat=all&start=library"]').first().click();
   assert.match(page.url(),/start=library/);await page.reload();await page.locator('[data-open="'+htId+'"]').click();
   await page.locator('.training-video').first().waitFor();assert.equal(await page.locator('.training-video iframe').count(),0,'video loads only on request');
-  assert.equal(await page.locator('.training-video a').first().getAttribute('href'),'https://www.youtube.com/shorts/xJXXLBGYO3c');
+  assert.equal(await page.locator('.training-video .pt-video-moment').first().getAttribute('href'),'https://www.youtube.com/watch?v=8dN-DGm3hhg&t=17s');
   await page.locator('[data-act=fav]').click();await page.locator('[data-act=memo-edit]').first().click();
   await page.locator('#memo-input').fill('HT 브라우저 개인 메모');await page.locator('#memo-save').click();
   await page.locator('[data-act=edit]').click();assert.equal(await page.locator('#f-part').inputValue(),'ht');
@@ -179,7 +179,7 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   await page.locator('.training-related [data-open=pt_squat]').click();await page.locator('.training-related [data-open="'+htId+'"]').click();
   assert.match(page.url(),new RegExp('#exercise/'+htId));await page.locator('.exercise-quicknav>summary').click();await page.locator('[data-nav=favorites]').click();await page.locator('[data-open="'+htId+'"]').click();
   await page.goto(base+'#search?q='+encodeURIComponent('불가리안')+'&scope=ht');await page.locator('.search-result[href="#exercise/ht_bulgarian_split_squat"]').waitFor();assert.equal(await page.locator('.search-result[href="#exercise/ht_bulgarian_split_squat"]').count(),1);
-  await page.locator('.search-result[href="#exercise/ht_bulgarian_split_squat"]').click();await page.locator('[data-act=delete]').click();await page.locator('[data-act=confirm-no]').click();assert.equal(await page.locator('.training-video').count(),3);
+  await page.locator('.search-result[href="#exercise/ht_bulgarian_split_squat"]').click();await page.locator('[data-act=delete]').click();await page.locator('[data-act=confirm-no]').click();assert.equal(await page.locator('.training-video').count(),2);
   await page.locator('[data-act=delete]').click();await page.locator('[data-act=confirm-yes]').click();await page.locator('[data-part=ht]').waitFor();assert.equal(await page.locator('[data-open="'+htId+'"]').count(),0);
   await page.goto(base+'#exercise/pt_squat');await page.locator('.d-title').waitFor();assert.equal(await page.locator('.training-related [data-open="'+htId+'"]').count(),0);
   await page.goto(base+'#home');await page.locator('[data-delete-restore="del_exercise_'+htId+'"]').click();
@@ -206,7 +206,7 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   await page.locator('[data-offline]').click();await page.locator('[data-offline-status]').filter({hasText:'오프라인 준비됨'}).waitFor({timeout:60000});
   // Fulfill only the third-party embed in this isolated test; the original was separately checked.
   await page.route('https://www.youtube-nocookie.com/**',r=>r.fulfill({contentType:'text/html',body:'<!doctype html><title>Video embed test</title>'}));
-  await page.locator('[data-act=training-play]').first().click();assert.match(await page.locator('.training-player iframe').getAttribute('src'),/embed\/xJXXLBGYO3c\?autoplay=1/);
+  await page.locator('[data-act=training-play]').first().click();assert.match(await page.locator('.training-player iframe').getAttribute('src'),/embed\/8dN-DGm3hhg\?autoplay=1/);
   await page.locator('#toast').waitFor({state:'hidden'});
   for(const width of [320,390,768]){
     await page.setViewportSize({width,height:844});
@@ -226,7 +226,7 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   // replace the old iframe and include every variant in the parent offline bundle.
   const collection='ht_upper_form',variants=[['ht_upper_lateral','htlateral'],['ht_upper_onearmrow','onearmrow'],['ht_upper_preacher','preachercurl'],['ht_upper_latpull','htlatpull'],['ht_upper_lyingextension','lyingextension'],['ht_upper_facepull','facepull']];
   for(const exerciseId of ['ht_wide_dumbbell',collection]){
-    await page.goto(base+'#exercise/'+exerciseId);await page.locator('.training-video').first().waitFor();
+    await page.goto(base+'#exercise/'+exerciseId);await page.locator('.d-title').waitFor();assert.equal(await page.locator('.training-video').count(),exerciseId===collection?0:1);
     await page.locator('[data-offline]').click();await page.locator('[data-offline-status]').filter({hasText:'오프라인 준비됨'}).waitFor({timeout:60000});
   }
   await page.locator('[data-act=memo-edit]').first().click();await page.locator('#memo-input').fill('동작 선택 중 작성한 메모');
@@ -268,11 +268,11 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   await context.setOffline(false);
   // New supplemental video plays in its own card, and all six lower-body variants work offline.
   await page.goto(base+'#exercise/ht_bulgarian_split_squat');await page.locator('.training-video').first().waitFor();
-  assert.equal(await page.locator('.training-video').count(),3);
+  assert.equal(await page.locator('.training-video').count(),2);
   await page.route('https://www.youtube-nocookie.com/**',r=>r.fulfill({contentType:'text/html',body:'<!doctype html><title>isolated player</title>'}));
   await page.locator('[data-video="8dN-DGm3hhg"]').click();
-  assert.match(await page.locator('.training-video').nth(1).locator('iframe').getAttribute('src'),/embed\/8dN-DGm3hhg\?autoplay=1/);
-  assert.equal(await page.locator('.training-video').first().locator('iframe').count(),0);
+  assert.match(await page.locator('.training-video').first().locator('iframe').getAttribute('src'),/embed\/8dN-DGm3hhg\?autoplay=1/);
+  assert.equal(await page.locator('.training-video').nth(1).locator('iframe').count(),0);
   assert.equal(await page.locator('.memo-box').textContent(),'HT 브라우저 개인 메모');
   await page.goto(base+'#exercise/ht_lower_six');await page.locator('#training-movement').waitFor();
   await page.locator('[data-offline]').click();await page.locator('[data-offline-status]').filter({hasText:'오프라인 준비됨'}).waitFor({timeout:60000});
@@ -375,6 +375,7 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   await require('./helpers/reference-batch-folded-browser.cjs')(browser,base);
   await require('./helpers/reference-existing-audit-browser.cjs')(browser,base);
   await require('./helpers/source-reviews-browser.cjs')(browser,base);
+  await require('./helpers/private-removal-browser.cjs')(browser,base);
   await require('./helpers/reference-batch-1203-browser.cjs')(browser,base);
   await require('./helpers/reference-collection-browser.cjs')(browser,base);
   await require('./helpers/golf-taxonomy-browser.cjs')(browser,base);
