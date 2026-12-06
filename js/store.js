@@ -95,6 +95,10 @@ const Store = (() => {
         if(ex.sourceVideo&&(ex.sourceVideo.replacedAt||!saved?.sourceVideo||JSON.stringify(saved.sourceVideo)===JSON.stringify(ex.sourceVideo)))merged.sourceVideo=window.ReferenceCopy.reference(ex.sourceVideo);
         if(ex.supplementaryVideos&&(!saved?.supplementaryVideos||JSON.stringify(saved.supplementaryVideos)===JSON.stringify(ex.supplementaryVideos)))merged.supplementaryVideos=ex.supplementaryVideos.map(window.ReferenceCopy.reference);
       }
+      if(window.SourceReviews){
+        if(merged.sourceVideo)merged.sourceVideo=window.SourceReviews.training(merged.sourceVideo);
+        if(merged.supplementaryVideos)merged.supplementaryVideos=merged.supplementaryVideos.map(window.SourceReviews.training);
+      }
       if (saved && ex.image?.startsWith('docs/images/guides/') && (!saved.image || /^docs\/images\/[^/]+\.svg$/.test(saved.image))) merged.image = ex.image;
       result.push(merged);
     }

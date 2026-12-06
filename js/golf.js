@@ -2,6 +2,7 @@
 window.GolfHub = (() => {
   const KEY = 'ptgolf_learning_v1';
   const content = window.GolfContent;
+  const keyMessage=id=>window.SourceReviews?.keyMessage(id)||content.keyMessages?.[id];
   let api, current, state, loadError = false, unsubscribe;
   const empty = () => ({lessons: [], questions: [], focus: [], videoNotes: {}});
   const validState = value => !!value && ['lessons','questions','focus'].every(k => Array.isArray(value[k])) && !!value.videoNotes && typeof value.videoNotes === 'object' && !Array.isArray(value.videoNotes);
@@ -169,11 +170,12 @@ window.GolfHub = (() => {
   }
   function sourceDetail(v) {
     const evidence=content.evidenceFor(v);
+    if(v.sourceReview?.status==='private')return '<p class="g-source-status" role="status">'+e(v.sourceReview.reason)+'</p>'+ '<details class="g-source-detail"><summary>기존 요약 보기</summary>'+paras(v.summary)+'</details>';
     if(v.scopeReview)return '<details class="g-source-detail"><summary>분류 근거와 확인 구간 보기</summary><p>'+e(v.scopeReview.reason)+'</p><p class="g-meta">'+e(v.scopeReview.range)+' · '+e(v.scopeReview.basis)+'</p></details>';
     const body=evidence.kind==='metadata'
       ? paras(v.summary)
       : paras(v.summary)+`<ul>${v.points.map(point=>`<li>${e(point)}</li>`).join('')}</ul>`;
-    return `<details class="g-source-detail"><summary>${e(evidence.heading)} 보기</summary><div>${body}${(v.alternateSources||[]).filter(x=>/^[A-Za-z0-9_-]{11}$/.test(x.id)).map(x=>`<p><a href="https://www.youtube.com/watch?v=${x.id}" target="_blank" rel="noopener noreferrer">${e(x.label)} ↗</a></p>`).join('')}${v.classificationReview?`<p class="g-meta">${e(v.evidence)}</p>`:''}</div></details>`;
+    return `<details class="g-source-detail"><summary>${e(evidence.heading)} 보기</summary><div>${body}${(v.alternateSources||[]).filter(x=>/^[A-Za-z0-9_-]{11}$/.test(x.id)).map(x=>`<p><a href="https://www.youtube.com/watch?v=${x.id}" target="_blank" rel="noopener noreferrer">${e(x.label)} ↗</a></p>`).join('')}${v.classificationReview||v.sourceReview?`<p class="g-meta">${e(v.evidence)}</p>`:''}</div></details>`;
   }
   function noteSummary(note) {
     const summary=note.practicalSummary||{};
@@ -439,7 +441,7 @@ window.GolfHub = (() => {
   }
   function visibleFields(x) {
     const p=x.channel&&Array.isArray(x.points)?practical(x):null;
-    return Object.entries({제목:x.title||x.name,원본제목:x.originalTitle,사용자분류:content.referenceCategories?.[x.id],채널:x.channel,등록일:x.addedAt?[dateLabel(x.addedAt),x.addedAt].join(' '):'',공개일:x.publishedAt?[dateLabel(x.publishedAt),x.publishedAt].join(' '):'',클럽:x.category,주제:[...(x.topics||[]),...(x.tags||[])].join(' '),설명:[content.keyMessages?.[x.id]?.text,x.summary,x.soloPractice?.cue,...(x.soloPractice?.steps||[]).map(s=>s.title+' '+s.text),...(x.soloPractice?.checks||[]),x.soloPractice?.tip,x.soloPractice?.goal,...(x.points||[]),x.connection,p?.action,p?.feel,p?.check,p?.caution,x.practicalSummary?.action,x.practicalSummary?.feel,x.spec,x.focus?.muscle,x.focus?.move,x.focus?.feel,...(x.cues||[]),...(x.reminders||[]),...(x.prep||[]),...(x.steps||[])].filter(Boolean).join(' '),메모:x.memo,레슨:[x.coach,x.problem,x.correction,x.homework,x.difference,x.result].filter(Boolean).join(' '),상태:x.status}).filter(([,value])=>typeof value==='string'&&value.trim());
+    return Object.entries({제목:x.title||x.name,원본제목:x.originalTitle,사용자분류:content.referenceCategories?.[x.id],채널:x.channel,등록일:x.addedAt?[dateLabel(x.addedAt),x.addedAt].join(' '):'',공개일:x.publishedAt?[dateLabel(x.publishedAt),x.publishedAt].join(' '):'',클럽:x.category,주제:[...(x.topics||[]),...(x.tags||[])].join(' '),설명:[keyMessage(x.id)?.text,x.summary,x.soloPractice?.cue,...(x.soloPractice?.steps||[]).map(s=>s.title+' '+s.text),...(x.soloPractice?.checks||[]),x.soloPractice?.tip,x.soloPractice?.goal,...(x.points||[]),x.connection,p?.action,p?.feel,p?.check,p?.caution,x.practicalSummary?.action,x.practicalSummary?.feel,x.spec,x.focus?.muscle,x.focus?.move,x.focus?.feel,...(x.cues||[]),...(x.reminders||[]),...(x.prep||[]),...(x.steps||[])].filter(Boolean).join(' '),메모:x.memo,레슨:[x.coach,x.problem,x.correction,x.homework,x.difference,x.result].filter(Boolean).join(' '),상태:x.status}).filter(([,value])=>typeof value==='string'&&value.trim());
   }
   const termsFor = query => (query||'').trim().toLocaleLowerCase('ko').split(/\s+/).filter(Boolean);
   function matches(x,view) {
@@ -465,7 +467,7 @@ window.GolfHub = (() => {
     return '<ol class="g-summary-list">'+rows.map(row=>'<li class="g-summary-row'+(batch?' batch-video':'')+'" data-summary-id="'+e(row.id)+'"'+(batch?' data-'+(row.videoId?'video':'exercise')+'-id="'+e(row.id)+'"':'')+'><a class="g-summary-title" href="'+e(row.href)+'" '+(row.external?'target="_blank" rel="noopener noreferrer"':'')+(row.videoId?' data-video-source="'+e(row.videoId)+'"':'')+'>'+(row.favorite?'<span class="g-favorite-indicator" aria-label="즐겨찾기">★</span> ':'')+e(row.title)+(row.external?' ↗':' ›')+'</a><dl>'+row.lines.map(([label,text])=>'<div><dt>'+e(label)+'</dt><dd title="'+e(text)+'">'+e(text)+'</dd></div>').join('')+'</dl>'+row.links+'</li>').join('')+'</ol>';
   }
   function videoSummaryRows(list) {
-    return list.map(v=>{const p=practical(v),n=videoNote(v.id),core=content.keyMessages?.[v.id];return {id:v.id,videoId:v.id,title:videoTitle(v),href:sourceHref(v),external:true,favorite:!!n.favorite,lines:[['핵심',n.action||core?.text||v.summary],['주제',n.feel||(core?.moments||[]).map(m=>m.label).join(' · ')||v.points?.join(' · ')||p.feel],['확인',p.check]],links:'<a class="g-summary-detail" href="'+href('videos',v.id)+'">전체 설명·내 메모 ›</a>'+seenControl(v)};});
+    return list.map(v=>{const p=practical(v),n=videoNote(v.id),core=keyMessage(v.id);return {id:v.id,videoId:v.id,title:videoTitle(v),href:sourceHref(v),external:true,favorite:!!n.favorite,lines:[['핵심',n.action||core?.text||v.summary],['주제',n.feel||(core?.moments||[]).map(m=>m.label).join(' · ')||v.points?.join(' · ')||p.feel],['확인',p.check]],links:'<a class="g-summary-detail" href="'+href('videos',v.id)+'">전체 설명·내 메모 ›</a>'+seenControl(v)};});
   }
   function summaryVideoPage(view,screen=false) {
     const ids=screen?content.videoGroups.find(g=>g.id==='screen')?.videoIds:undefined;
@@ -559,6 +561,7 @@ window.GolfHub = (() => {
   function keyMessageLinks(v, core) {
     const chapters = v.chapters || [];
     const verified = chapters.length ? chapters.map(({start,title})=>({s:start,label:title})) : core?.moments || [];
+    if(v.sourceReview?.status==='private')return '<p class="g-source-status">원본 비공개 · 시점 재확인 보류</p>';
     const related = verified.length ? verified : v.moments.filter(m=>m.s>0);
     const links = related.map(({s,label})=>{
       const seconds = Math.floor(s);
@@ -576,10 +579,10 @@ window.GolfHub = (() => {
     const sectionOf=v=>sections.find(s=>s.groups.includes(content.videoGroupFor(v)?.id));
     const query=termsFor(view.golfQuery);
     const scope=listedVideos().filter(v=>(!selected||sectionOf(v)?.id===selected)&&query.every(word=>
-      [videoTitle(v),v.title,v.channel,content.keyMessages?.[v.id]?.text].join(' ').toLocaleLowerCase('ko').includes(word)));
+      [videoTitle(v),v.title,v.channel,keyMessage(v.id)?.text].join(' ').toLocaleLowerCase('ko').includes(word)));
     const list=scope.filter(clubMatches);
     const row=v=>{
-      const core=content.keyMessages?.[v.id];
+      const core=keyMessage(v.id);
       return `<li class="g-key-row" data-video-id="${e(v.id)}"><div class="g-key-row-head"><a href="${href('videos',v.id)}">${e(videoTitle(v))} ›</a>${only?button('restore-archived-video','복원',`data-id="${e(v.id)}" aria-label="${e(videoTitle(v))} · 다시 연습 목록으로 복원"`):''}</div><p class="g-key-text">${e(core?.text||'내용 확인 필요 · 아직 핵심을 확정하지 않았습니다.')}</p>${keyMessageLinks(v,core)}<div class="g-key-source">${archiveBadge(v)}<span>${e(content.clubLabels[content.clubFor(v).value])} · ${core?.kind==='explanation'?'설명 요약':'시범·자막 요약'}</span><a data-video-source="${e(v.id)}" href="${e(sourceHref(v))}" target="_blank" rel="noopener noreferrer" aria-label="${e(videoTitle(v))} · 출처 ${e(v.channel)} · ${sourceName(v)} 새 탭">출처: ${e(v.channel)} ↗</a></div></li>`;
     };
     const groups=sections.map(section=>{
@@ -603,7 +606,7 @@ window.GolfHub = (() => {
     const filter=filters.find(([id])=>id===view.cat),selected=filter?.[0]||'',label=filter?.[1]||'';
     const terms=termsFor(view.golfQuery),search=text=>terms.every(t=>text.toLocaleLowerCase('ko').includes(t));
     const scope=batch.golfIds.map(video).filter(Boolean);
-    const golf=scope.filter(v=>seenMatches(v)&&selected!=='ht'&&(!selected|| (content.referenceCategories[v.id]||'').includes(label))&&search([videoTitle(v),v.originalTitle,v.channel,content.referenceCategories[v.id],content.keyMessages[v.id]?.text].join(' ')));
+    const golf=scope.filter(v=>seenMatches(v)&&selected!=='ht'&&(!selected|| (content.referenceCategories[v.id]||'').includes(label))&&search([videoTitle(v),v.originalTitle,v.channel,content.referenceCategories[v.id],keyMessage(v.id)?.text].join(' ')));
     const exercises=batch.exerciseIds.map(id=>Store.getById(id)).filter(Boolean).filter(x=>(!selected||selected==='ht')&&search('HT '+x.name+' 발 간격 하체 스쿼트'));
     const ht=exercises.map(x=>({id:x.id,title:'HT · '+x.name,href:x.sourceVideo?.youtubeId?'https://www.youtube.com/watch?v='+encodeURIComponent(x.sourceVideo.youtubeId):'#exercise/'+encodeURIComponent(x.id),external:!!x.sourceVideo?.youtubeId,lines:[['핵심',x.practiceGuide?.core||x.spec],['동작',x.spec],['확인',x.practiceGuide?.caution||x.reminders?.[0]||'기존 수업 코칭과 비교해 확인합니다.']],links:'<a class="g-summary-detail" href="#exercise/'+e(x.id)+'">전체 설명·내 메모 ›</a>'}));
     const controls='<div class="batch-controls">'+seenFilter().replace(/<p class="g-seen-help">.*?<\/p>/,'')+'<label class="batch-category-label" for="batch-category">분류<select id="batch-category" name="category" form="batch-search-form" data-no-draft>'+filters.map(([id,t])=>'<option value="'+id+'" '+(id===selected?'selected':'')+'>'+t+'</option>').join('')+'</select></label></div>';

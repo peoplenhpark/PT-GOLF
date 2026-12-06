@@ -5,8 +5,8 @@ window.ReferenceCopy=(()=>{
  function text(value){if(typeof value!=="string")return value;if(Object.hasOwn(exact,value))return exact[value];for(const [from,to]of replacements)value=value.replaceAll(from,to);return value.trim();}
  function tree(x){if(typeof x==='string')return text(x);if(Array.isArray(x))return x.map(tree).filter(v=>v!=='');if(x&&typeof x==='object')return Object.fromEntries(Object.entries(x).map(([k,v])=>[k,tree(v)]));return x;}
  const cache=new WeakMap();
- function golf(v){if(!v)return v;if(cache.has(v))return cache.get(v);const out={...v};for(const key of ['summary','points','question','connection','evidence','practiceCaution','observationPractice','backswingGuide','scopeReview'])if(v[key]!==undefined)out[key]=tree(v[key]);
-  if(/레슨.{0,55}구분|구분.{0,40}레슨|현재 레슨을 유지하면서|현재 제 레슨에 필요한 부분과 적용하지 않을 부분/.test(v.question||''))out.question='‘'+(v.moments?.[0]?.label||v.title)+'’에서 내 움직임과 다른 점은 무엇인가요?';
+ function golf(v){if(!v)return v;if(cache.has(v))return cache.get(v);const source=window.SourceReviews?.golf(v)||v;const out={...source};for(const key of ['summary','points','question','connection','evidence','practiceCaution','observationPractice','backswingGuide','scopeReview'])if(source[key]!==undefined)out[key]=tree(source[key]);
+  if(/레슨.{0,55}구분|구분.{0,40}레슨|현재 레슨을 유지하면서|현재 제 레슨에 필요한 부분과 적용하지 않을 부분/.test(source.question||''))out.question='‘'+(v.moments?.[0]?.label||v.title)+'’에서 내 움직임과 다른 점은 무엇인가요?';
   cache.set(v,out);return out;
  }
  function practical(value){return {...value,...Object.fromEntries(['action','feel','check','caution'].map(k=>[k,text(value[k])]))};}

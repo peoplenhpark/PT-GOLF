@@ -132,9 +132,9 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   await page.goto(base+'#golf/video-favorites');await page.getByRole('heading',{name:/즐겨찾기/}).waitFor();assert.equal(await page.locator('a[href="#golf/videos/5glZX2pq15o"]').count(),1);
   await page.goto(base+'#golf/videos/5glZX2pq15o');await page.locator('[data-g-form=video]').waitFor();
   assert.equal(await page.locator('.g-practical-summary dl>div').count(),3,'video detail shows three practical summary rows');
-  assert.match(await page.locator('.g-practical-summary').textContent(),/원본에서 볼 것/);
-  assert.match(await page.locator('.g-practical-caution').textContent(),/제목·채널·길이/);
-  const sourceQuestion=await page.evaluate(()=>GolfContent.practicalFor(GolfContent.videos.find(v=>v.id==='5glZX2pq15o')).check);
+  assert.match(await page.locator('.g-practical-summary').textContent(),/어깨에 힘주는 동작과 헤드 무게/);
+  assert.equal(await page.locator('.g-practical-caution').count(),0,'source-reviewed video no longer shows metadata-only warning');
+  const sourceQuestion=await page.evaluate(()=>GolfContent.practicalFor(ReferenceCopy.golf(GolfContent.videos.find(v=>v.id==='5glZX2pq15o'))).check);
   await page.locator('[data-g=ask]').click();assert.equal(await page.getByLabel('확인하고 싶은 내용').inputValue(),sourceQuestion);
   await page.goto(base+'#golf/videos/5glZX2pq15o');await page.locator('[data-g-form=video]').waitFor();
   await page.locator('[data-g-form=video] textarea').fill('골프 영상 초안');
@@ -374,6 +374,7 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   await require('./helpers/reference-batch-summary-browser.cjs')(browser,base);
   await require('./helpers/reference-batch-folded-browser.cjs')(browser,base);
   await require('./helpers/reference-existing-audit-browser.cjs')(browser,base);
+  await require('./helpers/source-reviews-browser.cjs')(browser,base);
   await require('./helpers/reference-batch-1203-browser.cjs')(browser,base);
   await require('./helpers/reference-collection-browser.cjs')(browser,base);
   await require('./helpers/golf-taxonomy-browser.cjs')(browser,base);
