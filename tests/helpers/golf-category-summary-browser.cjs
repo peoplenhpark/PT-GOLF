@@ -1,8 +1,8 @@
-const assert=require('node:assert/strict');
+const assert=require('node:assert/strict'),personalSnapshot=require('./personal-snapshot.cjs');
 module.exports=async(browser,base)=>{
  const context=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'}),p=await context.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));
  try{
-  await p.goto(base+'#golf/videos');await p.locator('.g-summary-row').first().waitFor();
+  await p.goto(base+'#golf/videos?golfSeen=all');await p.locator('.g-summary-row').first().waitFor();
   const routes=await p.evaluate(()=>[...new Set(['all','recent',...GolfContent.videoSections.map(s=>s.id),...GolfContent.videoGroups.map(g=>g.id),...Object.keys(GolfContent.videoCollections),...Object.keys(GolfContent.groupAliases)])]);
   for(const id of routes){
    await p.goto(base+'#golf/group/'+id);await p.locator('.g-hub').waitFor();
@@ -13,10 +13,10 @@ module.exports=async(browser,base)=>{
   }
   await p.goto(base+'#golf/group/wood');assert.equal(await p.locator('.g-category-tools').getAttribute('open'),null);await p.locator('.g-category-tools>summary').click();assert.match(await p.locator('.g-breadcrumb').innerText(),/우드/);
   await p.setViewportSize({width:390,height:844});await p.goto(base+'#golf/group/backswing');await p.locator('.g-summary-row').first().waitFor();
-  const stored=await p.evaluate(()=>JSON.stringify({...localStorage}));await p.locator('.g-category-tools>summary').click();assert(await p.locator('.g-category-tools .g-club-filters').isVisible());assert(await p.locator('.g-category-tools .g-search').isVisible());
+  const stored=await personalSnapshot(p);await p.locator('.g-category-tools>summary').click();assert(await p.locator('.g-category-tools .g-club-filters').isVisible());assert(await p.locator('.g-category-tools .g-search').isVisible());
   await p.locator('.g-category-tools [data-g-club=driver]').click();assert.equal(await p.locator('.g-category-tools').getAttribute('open'),null);assert.match(await p.locator('.g-category-tools>summary').innerText(),/드라이버/);
   await p.evaluate(()=>scrollTo(0,1000));await p.locator('.g-category-tabs a[href*="group/downswing"]').focus();await p.keyboard.press('Enter');await p.locator('#g-group-downswing-shift').waitFor();assert.equal(await p.locator('.g-category-tools').getAttribute('open'),null);assert((await p.locator('.g-summary-row').first().boundingBox()).y<772,'category selection returns to visible list');
-  await p.reload();await p.locator('.g-summary-row').first().waitFor();assert.equal(await p.locator('.g-category-tools').getAttribute('open'),null);assert.equal(await p.evaluate(()=>JSON.stringify({...localStorage})),stored);
+  await p.reload();await p.locator('.g-summary-row').first().waitFor();assert.equal(await p.locator('.g-category-tools').getAttribute('open'),null);assert.deepEqual(await personalSnapshot(p),stored);
   assert.deepEqual(errors,[]);console.log('PASS: every category, collection and legacy route: image-free unique 3-line rows, direct source titles, separate notes, 320/390/768 light/dark without overflow.');
  }finally{await context.close();}
 };

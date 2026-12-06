@@ -106,11 +106,11 @@ window.GolfHub = (() => {
   function refreshSeenList(){if(current?.golfSeen==='unseen'&&(!current.golfId||current.golfTab==='topic'))api.refresh();}
   function seenFilter(){
     const v=current||{},base=v.golfGroup?'#golf/group/'+encodeURIComponent(v.golfGroup):'#golf/'+(v.golfTab||'videos')+(v.golfId?'/'+encodeURIComponent(v.golfId):'');
-    const links=[['','전체'],['unseen','안 본 영상만'],['seen','본 영상']].map(([mode,label])=>{const params=['golfClub','golfArchive','golfQuery','golfTopic','cat','sourceKind','sourceId'].filter(k=>v[k]).map(k=>k+'='+encodeURIComponent(v[k]));if(mode)params.push('golfSeen='+mode);return '<a data-g-seen="'+(mode||'all')+'" href="'+e(base+(params.length?'?'+params.join('&'):''))+'" '+((v.golfSeen||'')===mode?'aria-current="page"':'')+'>'+label+'</a>';}).join('');
+    const links=[['all','전체'],['unseen','안 본 영상만'],['seen','본 영상']].map(([mode,label])=>{const params=['golfClub','golfArchive','golfQuery','golfTopic','cat','sourceKind','sourceId'].filter(k=>v[k]).map(k=>k+'='+encodeURIComponent(v[k]));if(mode)params.push('golfSeen='+mode);return '<a data-g-seen="'+(mode||'all')+'" href="'+e(base+(params.length?'?'+params.join('&'):''))+'" '+((v.golfSeen||'unseen')===mode?'aria-current="page"':'')+'>'+label+'</a>';}).join('');
     return '<nav class="g-seen-filter" aria-label="영상 보기">'+links+'</nav><p class="g-seen-help">영상 열기 기준 · 표시를 눌러 변경</p>';
   }
   function preserveSeenLinks(html){
-    if(!current?.golfSeen)return html;
+    if(!current?.golfSeen||current.golfSeen==='all')return html;
     return html.replace(/<a\b[^>]*>/g,tag=>tag.includes('data-g-seen=')?tag:tag.replace(/href="(#golf\/(?:group\/[^?"<>]+|videos(?:\/[^?"<>]+)?|field|screen|video-favorites|key-messages|topic\/[^?"<>]+)(?:\?[^"<>]*)?)"/,(_,value)=>{const [path,query]=value.replace(/&amp;/g,'&').split('?'),parts=(query||'').split('&').filter(p=>p&&!p.startsWith('golfSeen='));parts.push('golfSeen='+current.golfSeen);return 'href="'+e(path+'?'+parts.join('&'))+'"';}));
   }
   function finishSaved(form,message) {
@@ -196,7 +196,9 @@ window.GolfHub = (() => {
     return remaining.length?[...groups,{id:'other',title:'기타 영상',description:'새로 추가된 영상을 확인하세요.',videoIds:remaining.map(v=>v.id)}]:groups;
   }
   const librarySections = content.videoSections;
-  const libraryPages=['all','recent',...librarySections.map(s=>s.id),...Object.keys(content.videoCollections)];
+  const libraryPages=['all','recent','recommended',...librarySections.map(s=>s.id),...Object.keys(content.videoCollections)];
+  const recommendedVideoIds=content.videos.filter(v=>['하와이골프 [박형준프로]','툭스장인 정용훈'].includes(v.channel)).map(v=>v.id);
+  const collectionFor=id=>id==='recommended'?recommendedVideoIds:content.videoCollections[id];
   const canonicalGroup = id => content.groupAliases[id] || id;
   const sectionFor = id => librarySections.find(section=>section.id===id||section.groups.includes(id));
   const groupIdsFor = id => librarySections.find(section=>section.id===id)?.groups || [id];
@@ -207,7 +209,7 @@ window.GolfHub = (() => {
   }
   function videoGroupNav(selected,clubControls='') {
     const parent=sectionFor(selected),home=!selected;
-    const title=parent?.title||({'left-arm-relax':leftArmFocusTitle,all:'전체 영상',recent:'최근 등록',favorites:'즐겨찾기',common:'여러 구간 연결',review:'미분류 · 사용자 판단',shots:'실전 샷',wood:'우드','short-game':'어프로치','pro-swings':'스윙 시범'}[selected])||'영상 모아보기';
+    const title=parent?.title||({'left-arm-relax':leftArmFocusTitle,all:'전체 영상',recommended:'추천',recent:'최근 등록',favorites:'즐겨찾기',common:'여러 구간 연결',review:'미분류 · 사용자 판단',shots:'실전 샷',wood:'우드','short-game':'어프로치','pro-swings':'스윙 시범'}[selected])||'영상 모아보기';
     const subgroups=parent&&parent.groups.length>1?parent.groups.map(id=>videoGroups().find(g=>g.id===id)).filter(Boolean):[];
     const pin=selected!=='favorites'&&[null,'all','recent','common'].includes(selected)&&!current.golfTopic&&!(current.golfQuery||'').trim()?dailyPracticePin(true):'';
     return (subgroups.length?'<nav class="g-subsections" aria-label="'+e(parent.title)+' 하위 섹션"><a href="'+groupHref(parent.id)+'" '+(parent.id===selected?'aria-current="page"':'')+'>'+e(parent.title)+' 전체</a>'+subgroups.map((g,i)=>'<a href="'+groupHref(g.id)+'" '+(g.id===selected?'aria-current="page"':'')+'><span class="g-step-number">'+(i+1)+'</span>'+e(g.title)+' <small>'+groupCount([g.id])+'편</small></a>').join('')+'</nav>':'')+'<details class="g-category-tools"><summary>설명·필터·찾기'+(selectedClub()?' · '+e(content.clubLabels[selectedClub()]||selectedClub()):'')+'</summary>'+pin+'<div class="g-library-heading"><h2>영상 모아보기</h2><p>현재 레슨을 기준으로 필요한 자료를 골라 보세요.</p></div>'+
@@ -277,7 +279,8 @@ window.GolfHub = (() => {
     return `<section class="g-section g-left-arm-pin g-final-lesson-practice g-stage-overview" aria-labelledby="g-final-practice-title"><h2 id="g-final-practice-title">11.11 마지막 레슨 · 연습 순서와 추천 영상</h2><p class="g-meta">백스윙 → 일찍 왼손 이완 → 편안한 하강 → 임팩트 → 넓은 통과. 한 번에 한 가지씩 확인하세요.</p><ol class="g-final-practice-steps" style="list-style:none;padding:0">${rows}</ol><a class="g-link" href="${href('lessons',source.id)}">마지막 레슨의 다섯 가지 기준 보기 ›</a></section>`;
   }
   function groupedVideos(list,selected) {
-    const collection=content.videoCollections[selected];
+    const collection=collectionFor(selected);
+    if(selected==='recommended'){const items=collection.map(id=>list.find(v=>v.id===id)).filter(Boolean);return '<section class="g-video-section g-recommended"><h2>추천 <small>'+items.length+'편</small></h2>'+threeLineList(videoSummaryRows(items))+(items.length?'':'<p role="status">현재 조건에 맞는 추천 영상이 없습니다.</p>')+'<details class="g-category-guide"><summary>추천 기준</summary><p>사용자 우선 채널 · 하와이골프 [박형준프로], 툭스장인 정용훈의 등록 영상입니다.</p></details></section>'; }
     if(selected==='left-arm-relax'){
       const items=collection.map(id=>list.find(v=>v.id===id)).filter(Boolean);
       return `<section class="g-video-section"><h2>${leftArmFocusTitle} <small>${items.length}편</small></h2>${threeLineList(videoSummaryRows(items))}${items.length?`<details class="g-category-guide"><summary>연습 순서·확인</summary><ol>${leftArmFocusCards(items,true)}</ol></details>`:'<p class="g-muted">조건에 맞는 영상이 없습니다.</p>'}</section>`;
@@ -418,7 +421,7 @@ window.GolfHub = (() => {
     } else {
       const core=v.golfTab==='key-messages',chosen=canonicalGroup(core?v.cat:v.golfGroup||(v.golfTab==='field'?'field':null)),parent=sectionFor(chosen);
       const route=id=>core?'#golf/key-messages'+(id?'?cat='+id:''):id?groupHref(id):'#golf/videos';
-      body='<div class="g-category-extra">'+link(route(''),'전체',core?!v.cat:!chosen||chosen==='all')+link(route('field'),'실전',v.golfTab==='field'||chosen==='field')+link(route('common'),'여러 구간',chosen==='common')+(groupCount(['review'])?link(groupHref('review'),'미분류',chosen==='review'):'')+'</div>';
+      body='<div class="g-category-extra">'+link(route(''),'전체',core?!v.cat:!chosen||chosen==='all')+link(groupHref('recommended'),'추천',chosen==='recommended')+link(route('field'),'실전',v.golfTab==='field'||chosen==='field')+link(route('common'),'여러 구간',chosen==='common')+(groupCount(['review'])?link(groupHref('review'),'미분류',chosen==='review'):'')+'</div>';
       body+='<div class="g-video-groups '+(!chosen?'g-library-cards':'g-library-compact')+'">'+librarySections.map(sec=>'<a href="'+e(route(sec.id))+'" '+((core?v.cat===sec.id:parent?.id===sec.id)?'aria-current="'+(!core&&chosen!==sec.id?'location':'page')+'"':'')+'><strong>'+e(sec.title)+'</strong></a>').join('')+'</div>';
     }
     return '<nav class="g-category-tabs" aria-label="'+({lessons:'레슨',notes:'감각 노트',screen:'스크린',videos:'영상'}[selected]||'영상')+' 카테고리">'+preserveClubLinks(body)+'</nav>';
@@ -518,7 +521,7 @@ window.GolfHub = (() => {
     const recentSection=isAllVideos?`<details class="g-video-section g-recent-section" aria-labelledby="g-recent-title"><summary id="g-recent-summary">최근 추가 자료 · ${recent.length}편</summary><header><h2 id="g-recent-title">최근 등록 <span>7일 · ${recent.length}편</span></h2><a href="#golf/group/recent">더보기 ›</a></header><p class="g-date-basis">앱 등록일 기준 · ${e(dateLabel(new Date(weekAgo).toISOString()))} ~ ${e(dateLabel(new Date(now).toISOString()))}</p>${previewRecent.length?`<div class="g-video-grid">${previewRecent.map(compactCard).join('')}</div>`:recent.length?'<p class="g-muted">최근 영상은 아래 자주 보는 영상에서도 확인할 수 있습니다.</p>':'<p class="g-muted">최근 등록 영상이 없습니다.</p>'}</details>`:'';
     let body=tab==='lessons'&&!view.golfTopic?window.GolfPractice.lessonHome(state,lessons()):'';
     if(tab==='videos'||favoriteOnly){
-      const scope=listedVideos().filter(v=>(selectedGroup!=='recent'||recent.some(r=>r.id===v.id))&&(!favoriteOnly||videoNote(v.id).favorite)&&matches({...v,...state.videoNotes[v.id]},view)).filter(v=>!selectedGroup||['all','recent'].includes(selectedGroup)||(content.videoCollections[selectedGroup]||[]).includes(v.id)||groupIdsFor(selectedGroup).includes(content.videoGroupFor(v)?.id)||(content.videoGroupFor(v)?.id==='common'&&[...(v.sharedSections||[]),...(v.sharedGroups||[])].includes(selectedGroup)));
+      const scope=listedVideos().filter(v=>(selectedGroup!=='recent'||recent.some(r=>r.id===v.id))&&(!favoriteOnly||videoNote(v.id).favorite)&&matches({...v,...state.videoNotes[v.id]},view)).filter(v=>!selectedGroup||['all','recent'].includes(selectedGroup)||(collectionFor(selectedGroup)||[]).includes(v.id)||groupIdsFor(selectedGroup).includes(content.videoGroupFor(v)?.id)||(content.videoGroupFor(v)?.id==='common'&&[...(v.sharedSections||[]),...(v.sharedGroups||[])].includes(selectedGroup)));
       if(isAllVideos)body+=leftArmFocusLink();
       body+=videoGroupNav(favoriteOnly?'favorites':selectedGroup,clubFilters(view,scope));
       if(isAllVideos)body+=ironRelaxPracticePin()+rightArmPracticePin()+window.GolfPractice.lessonBridge(state,'videos');

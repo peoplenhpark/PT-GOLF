@@ -18,7 +18,7 @@ module.exports=async(browser,base)=>{
    await p.setViewportSize({width,height:844});await p.evaluate(t=>document.documentElement.setAttribute('data-theme',t),theme);
    assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
   }
-  await p.goto(base+'#golf/group/all');await p.locator('.g-category-tools>summary').click();await p.locator('.g-daily-pin').waitFor();
+  await p.goto(base+'#golf/group/all?golfSeen=all');await p.locator('.g-category-tools>summary').click();await p.locator('.g-daily-pin').waitFor();
   const practice=await p.evaluate(()=>({steps:GolfContent.practicePin.steps,checks:GolfContent.practicePin.checks}));
   await p.locator('.g-daily-pin .g-daily-title').click();await p.locator('#g-video-memo').waitFor();assert(p.url().includes('hxXJnJRKKcE'));
   assert.deepEqual(await p.locator('.g-daily-detail ol li').allTextContents(),practice.steps);assert.deepEqual(await p.locator('.g-daily-detail ul li').allTextContents(),practice.checks);

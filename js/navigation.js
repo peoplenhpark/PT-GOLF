@@ -35,7 +35,7 @@ window.AppNavigation = (() => {
       const v={name:'golf-hub',part:'golf',golfTab:b||'lessons',golfId:c||null,golfGroup:null,golfQuery:'',golfTopic:null,golfClub:null,golfSeen:null,cat:null,sourceKind:null,sourceId:null};
       if(b==='group') Object.assign(v,{golfTab:'videos',golfId:null,golfGroup:c});
       for(const k of ['golfQuery','golfTopic','golfClub','golfArchive','golfSeen','cat','sourceKind','sourceId']) if(p.has(k))v[k]=p.get(k);
-      if(!['unseen','seen'].includes(v.golfSeen))v.golfSeen=null;
+      if(!['all','unseen','seen'].includes(v.golfSeen))v.golfSeen=null;
       if(!['iron','driver','both','putter','unknown'].includes(v.golfClub))v.golfClub=null;
       if(['only','include'].includes(v.golfArchive))v.golfArchive='only';else delete v.golfArchive;
       return v;
@@ -60,6 +60,23 @@ window.AppNavigation = (() => {
       positions[index]=externalReturn?.token===token&&externalReturn.index===index&&externalReturn.hash===location.hash?{...externalReturn.position}:{scrollY:window.scrollY||0,scrollTop:document.querySelector('.scr')?.scrollTop||0};saveSession();
       history.replaceState({...s,...positions[index]},'',location.href);
     }
+    const libraryKey='ptgolf_library_view_v1';
+    const isLibrary=v=>v?.name==='golf-hub'&&['videos','field','screen','video-favorites','key-messages','topic'].includes(v.golfTab)&&(!v.golfId||v.golfTab==='topic');
+    function savedLibrary(){
+      try{const raw=JSON.parse(localStorage.getItem(libraryKey)||'null');if(typeof raw?.hash!=='string'||raw.hash.length>2000||!raw.hash.startsWith('#golf/'))return null;const v=fromHash(raw.hash);if(!isLibrary(v))return null;
+        if(v.golfGroup&&!/^[a-z0-9-]{1,80}$/.test(v.golfGroup))return null;
+        if(v.golfGroup&&window.GolfContent){const c=window.GolfContent,known=['all','recent','recommended',...(c.videoSections||[]).map(x=>x.id),...(c.videoGroups||[]).map(x=>x.id),...Object.keys(c.videoCollections||{}),...Object.keys(c.groupAliases||{})];if(!known.includes(v.golfGroup))return null;}
+        if(v.golfTab==='topic'&&window.GolfContent&&!([...(window.GolfContent.topics||[]),...(window.GolfContent.videoTags||[])].includes(v.golfId)))return null;
+        return {...v,golfSeen:v.golfSeen||'unseen'};
+      }catch{return null;}
+    }
+    function resolveLibrary(v){return isLibrary(v)&&!v.golfSeen?{...v,golfSeen:savedLibrary()?.golfSeen||'unseen'}:v;}
+    function saveLibrary(v){
+      if(!isLibrary(v))return;
+      const stored={...v,golfId:v.golfTab==='topic'?v.golfId:null};
+      try{const raw=JSON.stringify({hash:hashFor(stored)});if(localStorage.getItem(libraryKey)!==raw)localStorage.setItem(libraryKey,raw);}catch{}
+    }
+    function initialView(){const v=read();return (!location.hash||location.hash==='#golf/videos')?(savedLibrary()||v):v;}
     const isVideoList=v=>v?.name==='golf-hub'&&(v.golfTab==='topic'||!v.golfId&&['videos','video-favorites','field','screen','key-messages','added','lessons','notes'].includes(v.golfTab));
     function videoListReturn(){
       const origin=history.state?.ptgolfVideoOrigin;
@@ -89,7 +106,7 @@ window.AppNavigation = (() => {
     }
     function returnToVideoList(){const origin=videoListReturn();if(!origin)return false;history.go(origin.index-index);return true;}
     function write(v,mode='push') {
-      saveScroll();
+      saveLibrary(v);saveScroll();
       const old=history.state,detail=v.name==='golf-hub'&&v.golfId&&['videos','video-edit'].includes(v.golfTab);
       const origin=detail?(isVideoList(old?.ptgolfView)&&old.ptgolfHash===location.hash?{token,index,view:old.ptgolfView,hash:old.ptgolfHash}:videoListReturn()):null;
       externalReturn=null;
@@ -102,7 +119,7 @@ window.AppNavigation = (() => {
       if(state?.ptgolfSession)token=state.ptgolfSession;
       index=Number.isInteger(state?.ptgolfIndex)?state.ptgolfIndex:index;
       max=Math.max(max,index);saveSession();
-      return state?.ptgolfView && (!state.ptgolfHash || state.ptgolfHash===location.hash)?{...state.ptgolfView}:fromHash(location.hash);
+      const v=resolveLibrary(state?.ptgolfView&&(!state.ptgolfHash||state.ptgolfHash===location.hash)?{...state.ptgolfView}:fromHash(location.hash));if(arguments.length)saveLibrary(v);return v;
     }
     function restoreScroll(){
       const s=positions[index]||history.state,id=++restoreId;restoring=true;
@@ -132,8 +149,8 @@ window.AppNavigation = (() => {
     },{capture:true,passive:true});
     if('scrollRestoration' in history)history.scrollRestoration='manual';
     function sync(v){history.replaceState({...history.state,ptgolfView:{...v},ptgolfHash:hashFor(v)},'',location.pathname+location.search+hashFor(v));}
-    function start(v){window.GolfHub?.importOpenedVideos?.(Object.values(lastVideos));started=true;takeExternal(true);restoring=true;history.replaceState({...history.state,ptgolfView:{...v},ptgolfIndex:index,ptgolfSession:token,ptgolfHash:hashFor(v),...(positions[index]||{})},'',location.pathname+location.search+hashFor(v));saveSession();}
-    return {write,read,sync,start,saveScroll,restoreScroll,videoListReturn,returnToVideoList,videoOpened:id=>{if(typeof id==='string')rememberVideo({dataset:{videoSource:id}});},get index(){return index},get max(){return max}};
+    function start(v){saveLibrary(v);window.GolfHub?.importOpenedVideos?.(Object.values(lastVideos));started=true;takeExternal(true);restoring=true;history.replaceState({...history.state,ptgolfView:{...v},ptgolfIndex:index,ptgolfSession:token,ptgolfHash:hashFor(v),...(positions[index]||{})},'',location.pathname+location.search+hashFor(v));saveSession();}
+    return {write,read,initialView,resolveLibrary,sync,start,saveScroll,restoreScroll,videoListReturn,returnToVideoList,videoOpened:id=>{if(typeof id==='string')rememberVideo({dataset:{videoSource:id}});},get index(){return index},get max(){return max}};
   }
   return {hashFor,fromHash,create};
 })();

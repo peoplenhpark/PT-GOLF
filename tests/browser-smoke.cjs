@@ -64,7 +64,7 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   await page.locator('#search-input').fill('회귀 검사');
   await page.locator('.search-result').first().waitFor();await page.reload();await page.locator('#search-input').waitFor();assert.equal(await page.locator('#search-input').inputValue(),'회귀 검사');
   await page.locator('.search-result').first().click();await page.locator('.d-title').waitFor();await page.locator('#history-back').click();await page.locator('#search-input').waitFor();assert.equal(await page.locator('#search-input').inputValue(),'회귀 검사');
-  await page.locator('[data-nav=golf]').click();await page.locator('.coach-tabs').waitFor();assert.match(page.url(),/#golf\/now/);await page.goto(base+'#golf/lessons');await page.locator('.g-summary-list').waitFor();await page.locator('.g-tabs a[href="#golf/videos"]').click();await page.locator('.g-summary-list').waitFor();assert.equal(await page.locator('.g-summary-row').count(),272);assert.equal(await page.locator('.g-summary-page img').count(),0);await page.goto(base+'#golf/group/recent');await page.locator('.g-summary-row:visible').first().waitFor();
+  await page.locator('[data-nav=golf]').click();await page.locator('.coach-tabs').waitFor();assert.match(page.url(),/#golf\/now/);await page.goto(base+'#golf/videos?golfSeen=all');await page.locator('.g-summary-list').waitFor();await page.goto(base+'#golf/lessons');await page.locator('.g-summary-list').waitFor();await page.locator('.g-tabs a[href="#golf/videos"]').click();await page.locator('.g-summary-list').waitFor();assert.equal(await page.locator('.g-summary-row').count(),272);assert.equal(await page.locator('.g-summary-page img').count(),0);await page.goto(base+'#golf/group/recent');await page.locator('.g-summary-row:visible').first().waitFor();
   assert((await page.locator('.g-summary-row').count())>0,'golf list shows summaries');
   assert.equal(await page.locator('.g-summary-row dl>div').count(),3*await page.locator('.g-summary-row').count());
   assert.match(await page.locator('.g-date-basis').textContent(),/앱 등록·재등록일 기준/);
@@ -74,7 +74,7 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   assert(registeredRecent.includes('t_9sQjrS2o4'),'older YouTube video is recent by app registration');
   assert.equal(await page.locator('.g-summary-title').first().getAttribute('aria-label'),null,'takeaway remains in the link accessible text after duplicate badges are removed');
   await page.goto(base+'#golf/videos');await page.locator('.g-summary-tools>summary').click();await page.locator('.g-summary-tools a[href="#golf/group/all"]').click();await page.waitForFunction(()=>document.querySelectorAll('.g-summary-row').length===272);await page.waitForTimeout(200);await page.evaluate(()=>window.scrollTo({top:600,behavior:'instant'}));await page.waitForFunction(()=>Math.abs(window.scrollY-600)<10&&Math.abs((history.state?.scrollY||0)-600)<10);await page.reload();await page.locator('.g-summary-row:visible').first().waitFor();await page.waitForFunction(()=>Math.abs(window.scrollY-600)<10);
-  const group=page.locator('.g-video-groups a[href*="/group/"]').first();await group.click();await page.locator('.g-tabs a[href="#golf/videos"]').click();assert.equal(new URL(page.url()).hash,'#golf/videos');
+  const group=page.locator('.g-video-groups a[href*="/group/"]').first();await group.click();await page.locator('.g-tabs a[href="#golf/videos"]').click();assert.equal(new URL(page.url()).hash.split('?')[0],'#golf/videos');
   assert.equal(await page.locator('.g-video-card .g-delete-video').count(),0,'video lists do not show delete actions');
   await page.locator('.g-summary-tools>summary').click();await page.locator('.g-club-filters a[data-g-club=""]').click();await page.locator('a[href="#golf/videos/5glZX2pq15o"]').first().click();await page.locator('[data-g-form=video]').waitFor();
   await page.goto(base+'#golf/lessons');await page.locator('.g-summary-list').waitFor();
@@ -361,6 +361,7 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   assert.equal(await page.locator('.g-category-tools').getAttribute('open'),null);await page.locator('.g-category-tools>summary').click();assert(await page.locator('.g-breadcrumb').innerText().then(t=>t.includes('우드')));
   for(const id of ["DYtWZFKkKas","te5CN12g0Mc","eRSTJTcMFjE","qVHPT2eU5gY","qQbCq_QXB0A","G6VjK_afBng"]){await page.goto(base+'#golf/videos/'+id);await page.waitForFunction(()=>document.querySelectorAll('.g-frame img').length===2&&[...document.querySelectorAll('.g-frame img')].every(i=>i.complete&&i.naturalWidth>0));}
   await page.goto(base+'#golf/group/recent');await page.locator('.g-video-section').waitFor();assert.equal(await page.locator('.g-summary-row').count(),await page.evaluate(()=>window.GolfContent.recentVideos().length));assert.deepEqual(errors,[]);
+  await require('./helpers/golf-library-memory-browser.cjs')(browser,base);
   await require('./helpers/golf-seen-browser.cjs')(browser,base);
   await require('./helpers/golf-last-video-browser.cjs')(browser,base);
   await require('./helpers/golf-video-return-browser.cjs')(browser,base);

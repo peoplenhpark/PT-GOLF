@@ -831,7 +831,7 @@ const Theme = (() => {
     if(name==='golf')view={name:'coach',part:'golf',coachTab:'now'};
     if(name==='home'||name==='favorites'||name==='calendar'){view.part=null;view.id=null;}
     if(name==='detail')view.part=Store.getById(view.id)?.part||view.part;
-    navigation.write(view,mode);render();
+    view=navigation.resolveLibrary(view);navigation.write(view,mode);render();
   }
   function updateHistoryButtons(){
     const back=document.getElementById('history-back'),forward=document.getElementById('history-forward');
@@ -1130,7 +1130,7 @@ const Theme = (() => {
   try{Persistence.retireCoaching();}catch(error){console.warn('보관 기록 정리 실패',error);}
   try{window.GolfHub?.configure(golfConfig());}catch(error){console.warn('골프 초기화 실패',error);}
   Store.init().then(()=>{
-    Theme.init();view=navigation.read();
+    Theme.init();view=navigation.initialView();
     if(view.name==='detail')view.part=Store.getById(view.id)?.part;
     navigation.start(view);render();
     window.addEventListener('popstate',restoreHistory);

@@ -24,7 +24,7 @@ module.exports=async(browser,base,screenshot)=>{
   assert.equal(await p.evaluate(()=>GolfQuestions.focus(CoachDesk.read())),null);
   const sections=await p.evaluate(()=>GolfContent.videoSections.map(s=>({id:s.id,groups:s.groups})));
   for(const section of sections){
-   await p.goto(base+'#golf/group/'+section.id);await p.locator('.g-subsections').waitFor();
+   await p.goto(base+'#golf/group/'+section.id+'?golfSeen=all');await p.locator('.g-subsections').waitFor();
    assert.equal(await p.locator('.g-subsections a').count(),4);
    assert.equal(await p.locator('.g-video-section').count(),3);
    assert.equal(await p.locator('.g-common-practice').count(),0);
