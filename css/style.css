@@ -767,3 +767,9 @@ button.cal-cell{font:inherit;color:inherit;cursor:pointer;background:var(--card)
 .training-video-summary dd{margin:0;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .training-video-details>summary{display:flex;align-items:center;min-height:44px;cursor:pointer;color:var(--sub);font-size:13px}
 .training-video-details>.btn{display:inline-flex;text-decoration:none}
+
+/* Shared touch/keyboard disclosure for golf and exercise source summaries. */
+.summary-disclosure{cursor:pointer;min-height:44px;border-radius:6px;touch-action:manipulation}
+.summary-disclosure:focus-visible{outline:2px solid var(--golf,var(--accent));outline-offset:3px}
+.summary-disclosure-hint{display:block;padding:5px 0;font-size:12px;line-height:1.5;color:var(--sub)}
+.summary-disclosure[aria-expanded=true] dd{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere;word-break:normal}

@@ -374,7 +374,7 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   await require('./helpers/reference-batch-summary-browser.cjs')(browser,base);
   await require('./helpers/reference-batch-folded-browser.cjs')(browser,base);
   await require('./helpers/reference-existing-audit-browser.cjs')(browser,base);
-  await require('./helpers/source-reviews-browser.cjs')(browser,base);await require('./helpers/common-principles-browser.cjs')(browser,base);
+  await require('./helpers/source-reviews-browser.cjs')(browser,base);await require('./helpers/common-principles-browser.cjs')(browser,base);await require('./helpers/summary-expand-browser.cjs')(browser,base);
   await require('./helpers/private-removal-browser.cjs')(browser,base);
   await require('./helpers/availability-browser.cjs')(browser,base);
   await require('./helpers/reference-batch-1203-browser.cjs')(browser,base);

@@ -703,7 +703,7 @@ const Theme = (() => {
       const points=video.points||[],guide=e.practiceGuide||{};
       const rows=[['핵심',points[0]||guide.core||e.spec||video.title],['동작',points[1]||(video.moments||[]).map(m=>m.label).join(' · ')||e.spec||video.title],['확인',points[2]||guide.checks?.[0]||guide.caution||e.reminders?.[0]||'원본과 내 움직임의 차이를 확인합니다.']];
       return '<section class="training-video'+(ref?' pt-reference-video':'')+'" data-source-video="'+video.youtubeId+'" data-reference-video="'+(ref?video.youtubeId:'')+'" aria-label="'+(ref?'PT 참고 영상':i?'보강 운동 영상':'원본 운동 영상')+'"><h3><a class="training-video-title" href="'+url+'" target="_blank" rel="noopener noreferrer">'+esc(video.title)+' ↗</a></h3>'+
-        '<dl class="training-video-summary">'+rows.map(([label,text])=>'<div><dt>'+label+'</dt><dd title="'+esc(text)+'">'+esc(text)+'</dd></div>').join('')+'</dl>'+
+        '<div class="summary-disclosure" role="button" tabindex="0" aria-expanded="false" aria-label="3줄 요약 전체 펼치기"><dl class="training-video-summary">'+rows.map(([label,text])=>'<div><dt>'+label+'</dt><dd title="'+esc(text)+'">'+esc(text)+'</dd></div>').join('')+'</dl><span class="summary-disclosure-hint" aria-hidden="true">요약 펼치기 ⌄</span></div>'+
         '<details class="training-video-details"><summary>핵심 시점·재생·출처</summary>'+
         '<p class="training-meta">'+esc(video.channel)+' · '+esc(video.durationSeconds)+'초 · 공개 '+esc(video.publishedAt)+'</p>'+
         (ref?'<p class="training-meta">조회 '+Number(video.viewCount||0).toLocaleString('ko-KR')+'회 · 댓글 '+(Number.isFinite(video.commentCount)?Number(video.commentCount).toLocaleString('ko-KR')+'개':'수 미확인')+' · '+esc(video.verifiedAt)+' 확인</p>':'')+
@@ -847,6 +847,20 @@ const Theme = (() => {
     view=navigation.read(event.state);if(view.name==='detail')view.part=Store.getById(view.id)?.part;render();
   }
 
+  function toggleSummary(control) {
+    const expanded=control.getAttribute('aria-expanded')!=='true';
+    control.setAttribute('aria-expanded',String(expanded));
+    control.setAttribute('aria-label',expanded?'요약 접기':'3줄 요약 전체 펼치기');
+    control.querySelector('.summary-disclosure-hint').textContent=expanded?'요약 접기 ⌃':'요약 펼치기 ⌄';
+  }
+  document.addEventListener('click',ev=>{
+    const control=ev.target.closest('.summary-disclosure');
+    if(control)toggleSummary(control);
+  });
+  document.addEventListener('keydown',ev=>{
+    const control=ev.target.closest('.summary-disclosure');
+    if(control&&(ev.key==='Enter'||ev.key===' ')){ev.preventDefault();toggleSummary(control);}
+  });
   // ============ 이벤트 (위임) ============
   document.addEventListener('keydown', ev => {
     const menu = app.querySelector('.exercise-quicknav[open]');
