@@ -38,9 +38,9 @@ module.exports=async(browser,base)=>{
   }
   assert.equal(await page.evaluate(()=>JSON.stringify(localStorage)),stored,'day selection never writes personal records');
   await page.locator('.ht-routine-days [data-ht-day="mon"]').click();
-  await page.goto(base+'#ht');await page.locator('#ht-routine').waitFor();await page.waitForFunction(()=>document.querySelector('.ht-routine-days [aria-pressed="true"]')?.dataset.htDay==='mon');assert.equal(await selected(),'mon');
-  await page.locator('.ht-routine-basic a').first().click();await page.locator('.d-title').waitFor();
-  await page.goBack();await page.locator('#ht-routine').waitFor();await page.waitForFunction(()=>document.querySelector('.ht-routine-days [aria-pressed="true"]')?.dataset.htDay==='mon');assert.equal(await selected(),'mon');
+  await page.goto(base+'#ht');await page.waitForURL(base+'#home');await page.locator('#ht-routine').waitFor();await page.waitForFunction(()=>document.querySelector('.ht-routine-days [aria-pressed="true"]')?.dataset.htDay==='mon');assert.equal(await selected(),'mon');
+  const exerciseHash=await page.locator('.ht-routine-basic a').first().getAttribute('href');await page.locator('.ht-routine-basic a').first().click();await page.waitForURL(base+exerciseHash);await page.locator('.d-title').waitFor();
+  await page.goBack();await page.waitForURL(base+'#home');await page.locator('#ht-routine').waitFor();await page.waitForFunction(()=>document.querySelector('.ht-routine-days [aria-pressed="true"]')?.dataset.htDay==='mon');assert.equal(await selected(),'mon');
   await page.getByRole('button',{name:'오늘로 돌아가기'}).click();assert.equal(await selected(),'sun');
   await page.locator('.ht-routine-days [data-ht-day="thu"]').click();
   await page.goto(base+'#home');await page.locator('[data-home-ht-today]').waitFor();assert.equal(await page.locator('[data-home-ht-today]').innerText(),'선택 목요일 · 상체');
