@@ -5501,5 +5501,14 @@
       "id": 11,
       "result": "Availability scan excluded. Local/static/browser/mobile and public deployment verification required;4.5/v239 retained."
     }
-  ]
+  ],
+  "hashEncoding": "canonicalFiles: original Windows bytes; canonicalTextSha256: UTF-8 with CRLF normalized to LF for cross-platform checks",
+  "canonicalTextSha256": {
+    "js/golf-data.js": "462c8899764659e29ace627fe15e61eeaae56d091580ba2e9130a1ee874219a7",
+    "js/golf-frames.js": "56462b9ea53d7074942cdc2820499db8c65bdec8d43e0110f82d1ab798938355",
+    "js/pt-videos.js": "def66221bab6b1f6855f234be74c41416ab1259d5ccf557d0093e00a94a3ba6f",
+    "js/exercise-media.js": "fd27ce29a7dddb6575309630a9d43d888b6b6ccd4a4973fba16cb6a880ad34aa",
+    "data/seed.json": "909c6c184d7dbb2846a62f655969173e45564cdb5efe204fc0d24f7c491ffcfa",
+    "js/source-reviews.js": "8490210b4e5c24c206d16649238a53c5d0e13ab9a74e3416c6eb88d357692b0a"
+  }
 }
