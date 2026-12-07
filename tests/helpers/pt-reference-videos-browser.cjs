@@ -17,7 +17,7 @@ module.exports=async(browser,base)=>{
   }
   for(const width of [320,390,768])for(const theme of ['light','dark']){
    await p.setViewportSize({width,height:844});await p.goto(base+'#exercise/pt_lowpulley_row');await p.locator('.pt-reference-video').waitFor();await p.evaluate(t=>document.documentElement.setAttribute('data-theme',t),theme);
-   await p.locator('.pt-video-frames').scrollIntoViewIfNeeded();await p.waitForFunction(()=>[...document.querySelectorAll('.pt-video-frames img')].every(i=>i.complete&&i.naturalWidth>0));
+   await p.locator('.training-video-details>summary').click();await p.locator('.pt-video-frames').scrollIntoViewIfNeeded();await p.waitForFunction(()=>[...document.querySelectorAll('.pt-video-frames img')].every(i=>i.complete&&i.naturalWidth>0));
    assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'PT reference fits viewport');
   }
   await p.locator('.pt-reference-video [data-act=training-play]').click();assert.match(await p.locator('.pt-reference-video iframe').getAttribute('src'),/embed\/guLhRDd8VTA\?autoplay=1&playsinline=1/);

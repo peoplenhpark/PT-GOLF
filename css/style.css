@@ -758,3 +758,12 @@ button.cal-cell{font:inherit;color:inherit;cursor:pointer;background:var(--card)
 
 /* Batch controls stay visible; explanations, dated collections and search start closed. */
 .batch-controls{display:grid;gap:8px;margin:8px 0}.batch-controls .g-seen-filter{margin:0}.batch-controls .g-seen-filter a{flex:1}.batch-category-label{display:grid;gap:4px;font-size:12px;font-weight:700}.batch-controls select{width:100%;min-width:0;min-height:44px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--txt);font:inherit;font-size:14px}.batch-tools{margin:8px 0}.batch-tools>summary{min-height:44px;padding:12px 0;cursor:pointer;font-size:13px}.batch-tools .batch-search{margin:12px 0}
+
+/* Existing video sources: direct titles and compact three-line summaries. */
+.training-video-title{display:flex;align-items:center;min-height:44px;text-decoration:none;color:var(--text);overflow-wrap:anywhere}
+.training-video-summary{margin:4px 0 8px;display:grid;gap:5px;font-size:13px;line-height:1.5}
+.training-video-summary>div{display:grid;grid-template-columns:32px minmax(0,1fr);gap:8px;min-width:0}
+.training-video-summary dt{font-weight:700;color:var(--sub)}
+.training-video-summary dd{margin:0;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.training-video-details>summary{display:flex;align-items:center;min-height:44px;cursor:pointer;color:var(--sub);font-size:13px}
+.training-video-details>.btn{display:inline-flex;text-decoration:none}

@@ -206,7 +206,7 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   await page.locator('[data-offline]').click();await page.locator('[data-offline-status]').filter({hasText:'오프라인 준비됨'}).waitFor({timeout:60000});
   // Fulfill only the third-party embed in this isolated test; the original was separately checked.
   await page.route('https://www.youtube-nocookie.com/**',r=>r.fulfill({contentType:'text/html',body:'<!doctype html><title>Video embed test</title>'}));
-  await page.locator('[data-act=training-play]').first().click();assert.match(await page.locator('.training-player iframe').getAttribute('src'),/embed\/8dN-DGm3hhg\?autoplay=1/);
+  await page.locator('.training-video-details>summary').first().click();await page.locator('[data-act=training-play]').first().click();assert.match(await page.locator('.training-player iframe').getAttribute('src'),/embed\/8dN-DGm3hhg\?autoplay=1/);
   await page.locator('#toast').waitFor({state:'hidden'});
   for(const width of [320,390,768]){
     await page.setViewportSize({width,height:844});
@@ -270,7 +270,7 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   await page.goto(base+'#exercise/ht_bulgarian_split_squat');await page.locator('.training-video').first().waitFor();
   assert.equal(await page.locator('.training-video').count(),2);
   await page.route('https://www.youtube-nocookie.com/**',r=>r.fulfill({contentType:'text/html',body:'<!doctype html><title>isolated player</title>'}));
-  await page.locator('[data-video="8dN-DGm3hhg"]').click();
+  await page.locator('[data-source-video="8dN-DGm3hhg"] .training-video-details>summary').click();await page.locator('[data-video="8dN-DGm3hhg"]').click();
   assert.match(await page.locator('.training-video').first().locator('iframe').getAttribute('src'),/embed\/8dN-DGm3hhg\?autoplay=1/);
   assert.equal(await page.locator('.training-video').nth(1).locator('iframe').count(),0);
   assert.equal(await page.locator('.memo-box').textContent(),'HT 브라우저 개인 메모');
@@ -374,7 +374,7 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   await require('./helpers/reference-batch-summary-browser.cjs')(browser,base);
   await require('./helpers/reference-batch-folded-browser.cjs')(browser,base);
   await require('./helpers/reference-existing-audit-browser.cjs')(browser,base);
-  await require('./helpers/source-reviews-browser.cjs')(browser,base);
+  await require('./helpers/source-reviews-browser.cjs')(browser,base);await require('./helpers/common-principles-browser.cjs')(browser,base);
   await require('./helpers/private-removal-browser.cjs')(browser,base);
   await require('./helpers/availability-browser.cjs')(browser,base);
   await require('./helpers/reference-batch-1203-browser.cjs')(browser,base);

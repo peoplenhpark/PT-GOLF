@@ -651,6 +651,7 @@ window.GolfHub = (() => {
     id=v.id; // Resolve a source/alternate URL to the existing personal-record key.
     const n=state.videoNotes[id]||{};
     const group=content.videoGroupFor(v);
+    const detailMoments=v.sourceReview?.status==='verified'?keyMessage(v.id).moments:v.moments;
     const listReturn=api.videoListReturn?.();
     const backHref=listReturn?.hash|| (current?.golfArchive==='only'?'#golf/key-messages?golfArchive=only':group?groupHref(group.id):'#golf/videos');
     const backLabel=listReturn?'보던 영상 목록':current?.golfArchive==='only'?'보관영상':group?group.title:'유튜브 목록';
@@ -661,7 +662,7 @@ window.GolfHub = (() => {
       <details class="g-history"><summary>기존 감각 노트에 연결</summary>${button('adopt','내 연습에 반영',`data-kind="videos" data-id="${id}"`)}</details>
       <div class="g-actions">${deleteButton(v)}</div>${viewOptions(v)}
       <div class="g-player" id="g-player">${button('play','앱에서 재생',`data-id="${e(id)}"`)}</div>
-      <div class="g-moments">${v.moments.map(m=>`<a data-video-source="${e(v.id)}" href="${e(sourceHref(v,m.s))}" target="_blank" rel="noopener noreferrer">${e(m.label)} ↗</a>`).join('')}</div>
+      <div class="g-moments">${detailMoments.map(m=>`<a data-video-source="${e(v.id)}" href="${e(sourceHref(v,m.s))}" target="_blank" rel="noopener noreferrer">${Math.floor(m.s/60)}:${String(Math.floor(m.s)%60).padStart(2,'0')} ${e(m.label.replace(/^\d+:\d+\s*·?\s*/,''))} ↗</a>`).join('')}</div>
       ${sourceDetail(v)}
       ${v.connection||relatedIds.length?block('내 스윙과 연결',(v.connection?paras(v.connection):'')+noteLinks(relatedIds)):''}
       ${v.relatedVideoIds?block('다음 동작으로 연결','<div class="g-related-video-links">'+v.relatedVideoIds.map(activeVideo).filter(Boolean).map(item=>'<a class="g-link" href="'+href('videos',item.id)+'"><strong>'+e(videoTitle(item))+'</strong><small>'+e(item.backswingGuide?.role||content.videoGroupFor(item)?.title||'관련 영상')+' · '+e(content.clubLabels[content.clubFor(item).value])+'</small></a>').join('')+'</div>'):''}

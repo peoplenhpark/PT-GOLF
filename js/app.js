@@ -696,20 +696,24 @@ const Theme = (() => {
   }
   function trainingVideoHtml(e) {
     const reference=e.part==='pt'?(window.ReferenceCopy?.reference(window.PTReferenceVideos?.[e.id])||window.PTReferenceVideos?.[e.id]):null;
-    const pending=reference?.pending?'<section class="training-video pt-reference-pending"><h2>▶ 참고 영상 · 확인 필요</h2><p>'+esc(reference.reason)+'</p></section>':'';
+    const pending=reference?.pending?'<section class="training-video pt-reference-pending"><h2>운동 영상 · 확인 필요</h2><p>'+esc(reference.reason)+'</p></section>':'';
     return trainingVideos(e).map((video,i)=>{
-      const ref=video.reference, url=ref?'https://www.youtube.com/watch?v='+video.youtubeId:'https://www.youtube.com/shorts/'+video.youtubeId;
-      const time=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
-      return '<section class="training-video'+(ref?' pt-reference-video':'')+'" data-reference-video="'+(ref?video.youtubeId:'')+'" aria-label="'+(ref?'PT 참고 영상':i?'보강 운동 영상':'원본 운동 영상')+'"><h2>▶ '+(ref?(video.additional?'추가 참고 영상 · 3분 이내':'참고 영상 · 3분 이내'):i?'보강 영상':'원본 영상')+'</h2><h3>'+esc(video.title)+'</h3>'+
+      const ref=video.reference,url=ref?'https://www.youtube.com/watch?v='+video.youtubeId:'https://www.youtube.com/shorts/'+video.youtubeId;
+      const time=s=>Math.floor(s/60)+':'+String(Math.floor(s)%60).padStart(2,'0');
+      const points=video.points||[],guide=e.practiceGuide||{};
+      const rows=[['핵심',points[0]||guide.core||e.spec||video.title],['동작',points[1]||(video.moments||[]).map(m=>m.label).join(' · ')||e.spec||video.title],['확인',points[2]||guide.checks?.[0]||guide.caution||e.reminders?.[0]||'원본과 내 움직임의 차이를 확인합니다.']];
+      return '<section class="training-video'+(ref?' pt-reference-video':'')+'" data-source-video="'+video.youtubeId+'" data-reference-video="'+(ref?video.youtubeId:'')+'" aria-label="'+(ref?'PT 참고 영상':i?'보강 운동 영상':'원본 운동 영상')+'"><h3><a class="training-video-title" href="'+url+'" target="_blank" rel="noopener noreferrer">'+esc(video.title)+' ↗</a></h3>'+
+        '<dl class="training-video-summary">'+rows.map(([label,text])=>'<div><dt>'+label+'</dt><dd title="'+esc(text)+'">'+esc(text)+'</dd></div>').join('')+'</dl>'+
+        '<details class="training-video-details"><summary>핵심 시점·재생·출처</summary>'+
         '<p class="training-meta">'+esc(video.channel)+' · '+esc(video.durationSeconds)+'초 · 공개 '+esc(video.publishedAt)+'</p>'+
         (ref?'<p class="training-meta">조회 '+Number(video.viewCount||0).toLocaleString('ko-KR')+'회 · 댓글 '+(Number.isFinite(video.commentCount)?Number(video.commentCount).toLocaleString('ko-KR')+'개':'수 미확인')+' · '+esc(video.verifiedAt)+' 확인</p>':'')+
         (video.sourceReview?.status==='private'?'<p class="training-source-status" role="status">'+esc(video.sourceReview.reason)+'</p>':'')+
         (video.moments?.length?'<div class="pt-video-moments">'+video.moments.map(m=>'<a class="btn primary pt-video-moment" href="'+esc(m.url)+'" target="_blank" rel="noopener noreferrer" data-start="'+m.s+'">'+time(m.s)+' '+esc(m.label)+' ↗</a>').join('')+'</div>':'')+
         (video.frames?.length?'<div class="pt-video-frames">'+video.frames.map(f=>'<figure><img src="'+esc(f.src)+'" alt="'+esc(f.alt)+'" loading="lazy"><figcaption>원본 '+time(f.seconds)+'</figcaption></figure>').join('')+'</div>':'')+
         '<div class="training-player"><button class="btn primary" data-act="training-play" data-video="'+video.youtubeId+'">영상 재생</button></div>'+
-        '<a class="btn ghost" href="'+url+'" target="_blank" rel="noopener noreferrer">YouTube에서 '+(ref?'전체 ':'')+'보기 ↗</a>'+
-        (video.points?.length?'<ul>'+video.points.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul>':'')+
-        '<details class="training-evidence"><summary>출처와 확인 범위'+(ref?' · 댓글 참고':'')+'</summary><p>'+esc(video.evidence)+'</p>'+(video.sourceReview?.evidence?'<p>'+esc(video.sourceReview.evidence)+'</p>':'')+(ref?'<p>공개 댓글 '+video.commentsReviewed+'개 표본 확인. '+esc(video.commentSummary)+'</p>':'')+'<p>확인 '+esc(video.verifiedAt)+' · 앱 등록 '+esc(video.registeredAt.slice(0,10))+'</p></details></section>';
+        '<a class="btn ghost" href="'+url+'" target="_blank" rel="noopener noreferrer">YouTube에서 전체 보기 ↗</a>'+
+        (points.length?'<ul>'+points.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul>':'')+
+        '<details class="training-evidence"><summary>출처와 확인 범위'+(ref?' · 댓글 참고':'')+'</summary><p>'+esc(video.evidence)+'</p>'+(video.sourceReview?.evidence?'<p>'+esc(video.sourceReview.evidence)+'</p>':'')+(ref?'<p>공개 댓글 '+video.commentsReviewed+'개 표본 확인. '+esc(video.commentSummary)+'</p>':'')+'<p>확인 '+esc(video.verifiedAt)+' · 앱 등록 '+esc(video.registeredAt.slice(0,10))+'</p></details></details></section>';
     }).join('')+pending;
   }
   function relatedTrainingHtml(e) {
