@@ -64,7 +64,7 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   await page.locator('#search-input').fill('회귀 검사');
   await page.locator('.search-result').first().waitFor();await page.reload();await page.locator('#search-input').waitFor();assert.equal(await page.locator('#search-input').inputValue(),'회귀 검사');
   await page.locator('.search-result').first().click();await page.locator('.d-title').waitFor();await page.locator('#history-back').click();await page.locator('#search-input').waitFor();assert.equal(await page.locator('#search-input').inputValue(),'회귀 검사');
-  await page.locator('[data-nav=golf]').click();await page.locator('.coach-tabs').waitFor();assert.match(page.url(),/#golf\/now/);await page.goto(base+'#golf/videos?golfSeen=all');await page.locator('.g-summary-list').waitFor();await page.goto(base+'#golf/lessons');await page.locator('.g-summary-list').waitFor();await page.locator('.g-tabs a[href="#golf/videos"]').click();await page.locator('.g-summary-list').waitFor();assert.equal(await page.locator('.g-summary-row').count(),274);assert.equal(await page.locator('.g-summary-page img').count(),0);await page.goto(base+'#golf/group/recent');await page.locator('.g-summary-row:visible').first().waitFor();
+  await page.locator('[data-nav=golf]').click();await page.locator('.coach-tabs').waitFor();assert.match(page.url(),/#golf\/now/);await page.goto(base+'#golf/videos?golfSeen=all');await page.locator('.g-summary-list').waitFor();await page.goto(base+'#golf/lessons');await page.locator('.g-summary-list').waitFor();await page.locator('.g-tabs a[href="#golf/videos"]').click();await page.locator('.g-summary-list').waitFor();assert.equal(await page.locator('.g-summary-row').count(),292);assert.equal(await page.locator('.g-summary-page img').count(),0);await page.goto(base+'#golf/group/recent');await page.locator('.g-summary-row:visible').first().waitFor();
   assert((await page.locator('.g-summary-row').count())>0,'golf list shows summaries');
   assert.equal(await page.locator('.g-summary-row dl>div').count(),3*await page.locator('.g-summary-row').count());
   assert.match(await page.locator('.g-date-basis').textContent(),/앱 등록·재등록일 기준/);
@@ -73,7 +73,7 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   assert.deepEqual(registeredRecent.slice(0,2),['ldkU0D_Ylms','M-ryH3IhUXI'],'same-time registrations keep source order');
   assert(registeredRecent.includes('t_9sQjrS2o4'),'older YouTube video is recent by app registration');
   assert.equal(await page.locator('.g-summary-title').first().getAttribute('aria-label'),null,'takeaway remains in the link accessible text after duplicate badges are removed');
-  await page.goto(base+'#golf/videos');await page.locator('.g-summary-tools>summary').click();await page.locator('.g-summary-tools a[href="#golf/group/all"]').click();await page.waitForFunction(()=>document.querySelectorAll('.g-summary-row').length===274);await page.waitForTimeout(200);await page.evaluate(()=>window.scrollTo({top:600,behavior:'instant'}));await page.waitForFunction(()=>Math.abs(window.scrollY-600)<10&&Math.abs((history.state?.scrollY||0)-600)<10);await page.reload();await page.locator('.g-summary-row:visible').first().waitFor();await page.waitForFunction(()=>Math.abs(window.scrollY-600)<10);
+  await page.goto(base+'#golf/videos');await page.locator('.g-summary-tools>summary').click();await page.locator('.g-summary-tools a[href="#golf/group/all"]').click();await page.waitForFunction(()=>document.querySelectorAll('.g-summary-row').length===292);await page.waitForTimeout(200);await page.evaluate(()=>window.scrollTo({top:600,behavior:'instant'}));await page.waitForFunction(()=>Math.abs(window.scrollY-600)<10&&Math.abs((history.state?.scrollY||0)-600)<10);await page.reload();await page.locator('.g-summary-row:visible').first().waitFor();await page.waitForFunction(()=>Math.abs(window.scrollY-600)<10);
   const group=page.locator('.g-video-groups a[href*="/group/"]').first();await group.click();await page.locator('.g-tabs a[href="#golf/videos"]').click();assert.equal(new URL(page.url()).hash.split('?')[0],'#golf/videos');
   assert.equal(await page.locator('.g-video-card .g-delete-video').count(),0,'video lists do not show delete actions');
   await page.locator('.g-summary-tools>summary').click();await page.locator('.g-club-filters a[data-g-club=""]').click();await page.locator('a[href="#golf/videos/5glZX2pq15o"]').first().click();await page.locator('[data-g-form=video]').waitFor();
@@ -86,7 +86,7 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   await page.goto(base+'#golf/today');await page.locator('.g-final-lesson-practice').waitFor();assert.equal(await page.locator('[data-g-form=practice]').count(),0);assert.match(page.url(),/#golf\/now/);
   const afterPractice=await page.evaluate(()=>JSON.parse(localStorage.getItem('ptgolf_learning_v1'))||{lessons:[],questions:[],focus:[],videoNotes:{}});for(const k of ['lessons','questions','focus','videoNotes'])assert.deepEqual(afterPractice[k],beforePractice[k]);
   await page.goto(base+'#golf/group/all');await page.locator('.g-summary-row').first().waitFor();
-  assert.equal(await page.locator('.g-summary-row').count(),274);assert.equal(await page.locator('.g-hub img').count(),0);
+  assert.equal(await page.locator('.g-summary-row').count(),292);assert.equal(await page.locator('.g-hub img').count(),0);
   const frameUrls=await page.evaluate(()=>[...new Set(Object.values(GolfFrames).flat().map(f=>new URL(f.src,location.href).href))]);assert.equal(frameUrls.length,await page.evaluate(()=>Object.values(GolfFrames).flat().length));
   for(const url of frameUrls){const r=await page.request.get(url);assert(r.ok(),url+' must ship in built site');}
   // A tagged video keeps one memo/status across group, tag and lesson views.
@@ -374,7 +374,7 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   await require('./helpers/reference-batch-summary-browser.cjs')(browser,base);
   await require('./helpers/reference-batch-folded-browser.cjs')(browser,base);
   await require('./helpers/reference-existing-audit-browser.cjs')(browser,base);
-  await require('./helpers/source-reviews-browser.cjs')(browser,base);await require('./helpers/common-principles-browser.cjs')(browser,base);await require('./helpers/summary-expand-browser.cjs')(browser,base);
+  await require('./helpers/source-reviews-browser.cjs')(browser,base);await require('./helpers/common-principles-browser.cjs')(browser,base);await require('./helpers/summary-expand-browser.cjs')(browser,base);await require('./helpers/reference-batch-1210-browser.cjs')(browser,base);
   await require('./helpers/private-removal-browser.cjs')(browser,base);
   await require('./helpers/availability-browser.cjs')(browser,base);
   await require('./helpers/reference-batch-1203-browser.cjs')(browser,base);

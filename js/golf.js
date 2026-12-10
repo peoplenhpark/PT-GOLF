@@ -200,7 +200,8 @@ window.GolfHub = (() => {
   }
   const librarySections = content.videoSections;
   const libraryPages=['all','recent','recommended',...librarySections.map(s=>s.id),...Object.keys(content.videoCollections)];
-  const recommendedVideoIds=content.videos.filter(v=>['하와이골프 [박형준프로]','툭스장인 정용훈'].includes(v.channel)).map(v=>v.id);
+  const recommendedChannels=content.recommendedChannels||[{name:'하와이골프 [박형준프로]'},{name:'툭스장인 정용훈'}];
+  const recommendedVideoIds=content.videos.filter(v=>recommendedChannels.some(c=>c.name===v.channel)||(content.recommendedVideoIds||[]).includes(v.id)).map(v=>v.id);
   const collectionFor=id=>id==='recommended'?recommendedVideoIds:content.videoCollections[id];
   const canonicalGroup = id => content.groupAliases[id] || id;
   const sectionFor = id => librarySections.find(section=>section.id===id||section.groups.includes(id));
@@ -283,7 +284,7 @@ window.GolfHub = (() => {
   }
   function groupedVideos(list,selected) {
     const collection=collectionFor(selected);
-    if(selected==='recommended'){const items=collection.map(id=>list.find(v=>v.id===id)).filter(Boolean);return '<section class="g-video-section g-recommended"><h2>추천 <small>'+items.length+'편</small></h2>'+threeLineList(videoSummaryRows(items))+(items.length?'':'<p role="status">현재 조건에 맞는 추천 영상이 없습니다.</p>')+'<details class="g-category-guide"><summary>추천 기준</summary><p>사용자 우선 채널 · 하와이골프 [박형준프로], 툭스장인 정용훈의 등록 영상입니다.</p></details></section>'; }
+    if(selected==='recommended'){const items=collection.map(id=>list.find(v=>v.id===id)).filter(Boolean);return '<section class="g-video-section g-recommended"><h2>추천 <small>'+items.length+'편</small></h2>'+threeLineList(videoSummaryRows(items))+(items.length?'':'<p role="status">현재 조건에 맞는 추천 영상이 없습니다.</p>')+'<details class="g-category-guide"><summary>추천 기준</summary><p>사용자 우선 채널과 직접 지정한 영상입니다. 원래 분류도 유지합니다.</p><ul class="g-recommended-sources">'+recommendedChannels.map(c=>'<li>'+(c.url?'<a href="'+e(c.url)+'" target="_blank" rel="noopener noreferrer">'+e(c.name)+' 채널 ↗</a>':e(c.name))+(c.site?' · <a href="'+e(c.site)+'" target="_blank" rel="noopener noreferrer">원본에 연결된 사이트 ↗</a>':'')+'</li>').join('')+'</ul></details></section>'; }
     if(selected==='left-arm-relax'){
       const items=collection.map(id=>list.find(v=>v.id===id)).filter(Boolean);
       return `<section class="g-video-section"><h2>${leftArmFocusTitle} <small>${items.length}편</small></h2>${threeLineList(videoSummaryRows(items))}${items.length?`<details class="g-category-guide"><summary>연습 순서·확인</summary><ol>${leftArmFocusCards(items,true)}</ol></details>`:'<p class="g-muted">조건에 맞는 영상이 없습니다.</p>'}</section>`;

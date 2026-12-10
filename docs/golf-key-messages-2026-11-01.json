@@ -4035,6 +4035,264 @@
           "label": "몸의 움직임 뒤 팔 접힘과 당김 비교"
         }
       ]
+    },
+    {
+      "id": "fUOnV-K-i_M",
+      "source": "https://www.youtube.com/watch?v=fUOnV-K-i_M",
+      "message": "페이스만 열면 공이 오른쪽으로 간다는 화면 문구와 스윙 시범을 비교합니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-10",
+      "moments": [
+        {
+          "s": 0,
+          "label": "페이스 열기와 어프로치 방향"
+        }
+      ]
+    },
+    {
+      "id": "xHJvjynj__o",
+      "source": "https://www.youtube.com/watch?v=xHJvjynj__o",
+      "message": "장타자의 넓은 움직임을 보여 주는 짧은 드라이버 비교 시범입니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-10",
+      "moments": [
+        {
+          "s": 0,
+          "label": "넓은 스윙 폭과 기다리는 리듬"
+        }
+      ]
+    },
+    {
+      "id": "soxwGJ-z5HI",
+      "source": "https://www.youtube.com/watch?v=soxwGJ-z5HI",
+      "message": "세게 휘두르기보다 골반·가슴·팔·클럽으로 속도가 전달되는 순서를 설명합니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-10",
+      "moments": [
+        {
+          "s": 0,
+          "label": "힘보다 움직임 순서 · 애니메이션 설명"
+        }
+      ]
+    },
+    {
+      "id": "Jbrj8kfaMp0",
+      "source": "https://www.youtube.com/watch?v=Jbrj8kfaMp0",
+      "message": "드라이버를 세게 때리는 동작과 휘두르는 동작을 비교하는 짧은 시범입니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-10",
+      "moments": [
+        {
+          "s": 0,
+          "label": "세게 때리기와 드라이버 스윙 비교"
+        }
+      ]
+    },
+    {
+      "id": "HfM-eF_mrEs",
+      "source": "https://www.youtube.com/watch?v=HfM-eF_mrEs",
+      "message": "아이언을 설명하며 왼다리 지지, 무릎과 발등 위치, 누르는 감각을 나누어 보여 줍니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-10",
+      "moments": [
+        {
+          "s": 8,
+          "label": "왼다리 지지 비교"
+        },
+        {
+          "s": 20,
+          "label": "무릎과 발등 위치 비교"
+        },
+        {
+          "s": 34,
+          "label": "누르는 감각 시범"
+        }
+      ]
+    },
+    {
+      "id": "aTqw1yo58N4",
+      "source": "https://www.youtube.com/watch?v=aTqw1yo58N4",
+      "message": "왼어깨 위치가 백스윙과 슬라이스에 어떤 관계가 있는지 비교하는 설명입니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-10",
+      "moments": [
+        {
+          "s": 0,
+          "label": "왼어깨 위치와 백스윙 설명"
+        }
+      ]
+    },
+    {
+      "id": "oRU6ZRFw4TE",
+      "source": "https://www.youtube.com/watch?v=oRU6ZRFw4TE",
+      "message": "낮고 길게 빼는 하프스윙을 보여 주는 툭툭스윙 시범입니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-10",
+      "moments": [
+        {
+          "s": 0,
+          "label": "낮고 길게 빼는 하프스윙"
+        }
+      ]
+    },
+    {
+      "id": "oFFUu--xxSQ",
+      "source": "https://www.youtube.com/watch?v=oFFUu--xxSQ",
+      "message": "드라이버가 잘되지 않는 사람을 위한 짧은 스윙 시범입니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-10",
+      "moments": [
+        {
+          "s": 0,
+          "label": "드라이버 스윙 시범"
+        }
+      ]
+    },
+    {
+      "id": "NfBTjYQ7npE",
+      "source": "https://www.youtube.com/watch?v=NfBTjYQ7npE",
+      "message": "하나·둘·셋 박자에 맞춰 클럽을 놓아주는 리듬을 설명합니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-10",
+      "moments": [
+        {
+          "s": 0,
+          "label": "하나·둘·셋 리듬과 놓아주기"
+        }
+      ]
+    },
+    {
+      "id": "WfzJ3T4-PxI",
+      "source": "https://www.youtube.com/watch?v=WfzJ3T4-PxI",
+      "message": "팔과 몸의 타이밍이 맞지 않을 때 클럽이 풀리지 않는 모습을 설명합니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-10",
+      "moments": [
+        {
+          "s": 3,
+          "label": "팔과 몸의 타이밍 설명"
+        },
+        {
+          "s": 17,
+          "label": "클럽 중간을 잡는 드릴 준비"
+        },
+        {
+          "s": 29,
+          "label": "몸 회전과 양팔 교차 연결"
+        }
+      ]
+    },
+    {
+      "id": "I3hxJOhPMuk",
+      "source": "https://www.youtube.com/watch?v=I3hxJOhPMuk",
+      "message": "허리 높이에서 손을 멈추고 손목을 풀어 헤드가 내려가는 감각을 설명하는 부분 드릴입니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-10",
+      "moments": [
+        {
+          "s": 0,
+          "label": "허리 높이 손 위치"
+        },
+        {
+          "s": 2,
+          "label": "헤드를 내려놓는 부분 드릴"
+        },
+        {
+          "s": 6,
+          "label": "몸통 회전으로 연결"
+        }
+      ]
+    },
+    {
+      "id": "kCI92VNYnBg",
+      "source": "https://www.youtube.com/watch?v=kCI92VNYnBg",
+      "message": "아이언 다운블로를 설명하는 박지빈 프로의 시범입니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-10",
+      "moments": [
+        {
+          "s": 0,
+          "label": "아이언 다운블로 설명"
+        }
+      ]
+    },
+    {
+      "id": "YyNnfQPQBpU",
+      "source": "https://www.youtube.com/watch?v=YyNnfQPQBpU",
+      "message": "어프로치 거리를 손 위치로 기억하자는 화면 문구와 웨지 시범입니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-10",
+      "moments": [
+        {
+          "s": 0,
+          "label": "손 위치로 어프로치 거리 비교"
+        }
+      ]
+    },
+    {
+      "id": "QTOdH69WVQc",
+      "source": "https://www.youtube.com/watch?v=QTOdH69WVQc",
+      "message": "손이 튀어나오는 문제를 손만의 문제로 보지 않고 어깨·골반 움직임과 연결해 설명합니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-10",
+      "moments": [
+        {
+          "s": 0,
+          "label": "손 경로와 어깨·골반 설명"
+        }
+      ]
+    },
+    {
+      "id": "yTW3vaGTeO8",
+      "source": "https://www.youtube.com/watch?v=yTW3vaGTeO8",
+      "message": "로테이션을 손목만의 동작으로 보지 않고 팔꿈치를 펴는 감각으로 설명합니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-10",
+      "moments": [
+        {
+          "s": 0,
+          "label": "팔꿈치 펴기와 로테이션 시범"
+        }
+      ]
+    },
+    {
+      "id": "mo88R8n-gj0",
+      "source": "https://www.youtube.com/watch?v=mo88R8n-gj0",
+      "message": "드라이버를 끌기보다 오른팔을 옆으로 돌리는 감각을 설명합니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-10",
+      "moments": [
+        {
+          "s": 0,
+          "label": "끌기와 오른팔 옆 돌림 비교"
+        }
+      ]
+    },
+    {
+      "id": "1T1VJ1YwcZI",
+      "source": "https://www.youtube.com/watch?v=1T1VJ1YwcZI",
+      "message": "김석민 프로가 아이언 회전 순서를 보여 주는 짧은 설명입니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-10",
+      "moments": [
+        {
+          "s": 0,
+          "label": "아이언 백스윙과 회전 순서"
+        }
+      ]
+    },
+    {
+      "id": "Mn7hZJsCuWs",
+      "source": "https://www.youtube.com/watch?v=Mn7hZJsCuWs",
+      "message": "드라이버와 아이언을 던지는 방향을 나란히 보여 주는 비교 시범입니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-10",
+      "moments": [
+        {
+          "s": 0,
+          "label": "드라이버·아이언 분할 화면 비교"
+        }
+      ]
     }
   ],
   "updatedAt": "2026-11-05"
