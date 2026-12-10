@@ -469,3 +469,6 @@
 .g-summary-row{position:relative}.g-seen-control{position:absolute;right:0;bottom:14px;min-height:44px;padding:6px 9px;border:1px solid var(--line);border-radius:9px;background:var(--card);color:var(--sub);font:inherit;font-size:11px;cursor:pointer}.g-seen-control[aria-pressed=true]{color:var(--txt);border-color:var(--golf)}.g-seen-detail{position:static;margin:8px 0}.g-seen-control .g-last-video-marker{position:static;padding:0;border:0;min-height:0;font:inherit;background:none}.g-last-video .g-seen-control .g-seen-label{display:none}
 
 .g-recommended-sources{padding-left:20px}.g-recommended-sources a{display:inline-flex;align-items:center;min-height:44px}
+
+
+.g-recommendation-guide{margin:8px 0}.g-recommendation-guide>summary{min-height:44px;padding:11px 0;cursor:pointer;font-size:13px;line-height:1.5}

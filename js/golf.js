@@ -282,9 +282,10 @@ window.GolfHub = (() => {
     }).join('');
     return `<section class="g-section g-left-arm-pin g-final-lesson-practice g-stage-overview" aria-labelledby="g-final-practice-title"><h2 id="g-final-practice-title">11.11 마지막 레슨 · 연습 순서와 추천 영상</h2><p class="g-meta">백스윙 → 일찍 왼손 이완 → 편안한 하강 → 임팩트 → 넓은 통과. 한 번에 한 가지씩 확인하세요.</p><ol class="g-final-practice-steps" style="list-style:none;padding:0">${rows}</ol><a class="g-link" href="${href('lessons',source.id)}">마지막 레슨의 다섯 가지 기준 보기 ›</a></section>`;
   }
+  function recommendedGuide() {return '<details class="g-category-guide g-recommendation-guide"><summary>추천 기준</summary><p>사용자 우선 채널과 직접 지정한 영상입니다. 원래 분류도 유지합니다.</p><ul class="g-recommended-sources">'+recommendedChannels.map(c=>'<li>'+(c.url?'<a href="'+e(c.url)+'" target="_blank" rel="noopener noreferrer">'+e(c.name)+' 채널 ↗</a>':e(c.name))+(c.site?' · <a href="'+e(c.site)+'" target="_blank" rel="noopener noreferrer">원본에 연결된 사이트 ↗</a>':'')+'</li>').join('')+'</ul></details>';}
   function groupedVideos(list,selected) {
     const collection=collectionFor(selected);
-    if(selected==='recommended'){const items=collection.map(id=>list.find(v=>v.id===id)).filter(Boolean);return '<section class="g-video-section g-recommended"><h2>추천 <small>'+items.length+'편</small></h2>'+threeLineList(videoSummaryRows(items))+(items.length?'':'<p role="status">현재 조건에 맞는 추천 영상이 없습니다.</p>')+'<details class="g-category-guide"><summary>추천 기준</summary><p>사용자 우선 채널과 직접 지정한 영상입니다. 원래 분류도 유지합니다.</p><ul class="g-recommended-sources">'+recommendedChannels.map(c=>'<li>'+(c.url?'<a href="'+e(c.url)+'" target="_blank" rel="noopener noreferrer">'+e(c.name)+' 채널 ↗</a>':e(c.name))+(c.site?' · <a href="'+e(c.site)+'" target="_blank" rel="noopener noreferrer">원본에 연결된 사이트 ↗</a>':'')+'</li>').join('')+'</ul></details></section>'; }
+    if(selected==='recommended'){const items=collection.map(id=>list.find(v=>v.id===id)).filter(Boolean);return '<section class="g-video-section g-recommended"><h2>추천 <small>'+items.length+'편</small></h2>'+threeLineList(videoSummaryRows(items))+(items.length?'':'<p role="status">현재 조건에 맞는 추천 영상이 없습니다.</p>')+'</section>'; }
     if(selected==='left-arm-relax'){
       const items=collection.map(id=>list.find(v=>v.id===id)).filter(Boolean);
       return `<section class="g-video-section"><h2>${leftArmFocusTitle} <small>${items.length}편</small></h2>${threeLineList(videoSummaryRows(items))}${items.length?`<details class="g-category-guide"><summary>연습 순서·확인</summary><ol>${leftArmFocusCards(items,true)}</ol></details>`:'<p class="g-muted">조건에 맞는 영상이 없습니다.</p>'}</section>`;
@@ -437,7 +438,7 @@ window.GolfHub = (() => {
   function layout(body, selected='videos') {
     if(current?.golfTab==='added'){api.app.innerHTML='<div class="scr g-hub batch-screen"><a class="back" href="#home">‹ 오늘 운동</a>'+preserveSeenLinks(body)+'</div>'+api.tabbar('golf');return;}
 
-    api.app.innerHTML = `<div class="scr g-hub" data-part="golf">${current?.golfId?'<button class="back" data-nav="home">‹ 홈</button>':''}<div class="hd"><h1>골프</h1></div>${preserveSeenLinks(tabs(selected))}${(!current?.golfId||current?.golfTab==='topic')&&['videos','video-favorites','field','screen','topic','key-messages'].includes(current?.golfTab)?seenFilter():''}${loadError?'<p role="alert">이 기기의 골프 기록을 불러오지 못했습니다. 새로고침해 다시 확인해 주세요.</p>':''}${preserveSeenLinks(preserveClubLinks(body))}</div>${api.tabbar('golf')}`;
+    api.app.innerHTML = `<div class="scr g-hub" data-part="golf">${current?.golfId?'<button class="back" data-nav="home">‹ 홈</button>':''}<div class="hd"><h1>골프</h1></div>${preserveSeenLinks(tabs(selected))}${current?.golfTab==='videos'&&!current.golfId&&current.golfGroup==='recommended'?recommendedGuide():''}${(!current?.golfId||current?.golfTab==='topic')&&['videos','video-favorites','field','screen','topic','key-messages'].includes(current?.golfTab)?seenFilter():''}${loadError?'<p role="alert">이 기기의 골프 기록을 불러오지 못했습니다. 새로고침해 다시 확인해 주세요.</p>':''}${preserveSeenLinks(preserveClubLinks(body))}</div>${api.tabbar('golf')}`;
     window.AppDrafts?.bind(api.app);
   }
   function visibleFields(x) {
