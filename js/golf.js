@@ -787,7 +787,7 @@ window.GolfHub = (() => {
     });
     api.app.addEventListener('click', ev=>{
       const channelLink=ev.target.closest('.g-channel-filter a');
-      if(channelLink&&!ev.ctrlKey&&!ev.metaKey&&!ev.shiftKey&&!ev.altKey){
+      if(channelLink?.hash&&!ev.ctrlKey&&!ev.metaKey&&!ev.shiftKey&&!ev.altKey){
         const reveal=()=>requestAnimationFrame(()=>document.querySelector('.g-channel-filter')?.scrollIntoView({block:'start'}));
         if(channelLink.hash===location.hash)reveal();
         else window.addEventListener('ptgolf-screen-rendered',reveal,{once:true});
