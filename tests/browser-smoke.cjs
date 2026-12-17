@@ -64,11 +64,15 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   await page.locator('#search-input').fill('회귀 검사');
   await page.locator('.search-result').first().waitFor();await page.reload();await page.locator('#search-input').waitFor();assert.equal(await page.locator('#search-input').inputValue(),'회귀 검사');
   await page.locator('.search-result').first().click();await page.locator('.d-title').waitFor();await page.locator('#history-back').click();await page.locator('#search-input').waitFor();assert.equal(await page.locator('#search-input').inputValue(),'회귀 검사');
-  await page.locator('[data-nav=golf]').click();await page.locator('.coach-tabs').waitFor();assert.match(page.url(),/#golf\/now/);await page.goto(base+'#golf/videos?golfSeen=all');await page.locator('.g-summary-list').waitFor();await page.goto(base+'#golf/lessons');await page.locator('.g-summary-list').waitFor();await page.locator('.g-tabs a[href="#golf/videos"]').click();await page.locator('.g-summary-list').waitFor();assert.equal(await page.locator('.g-summary-row').count(),292);assert.equal(await page.locator('.g-summary-page img').count(),0);await page.goto(base+'#golf/group/recent');await page.locator('.g-summary-row:visible').first().waitFor();
+  await page.locator('[data-nav=golf]').click();await page.locator('.coach-tabs').waitFor();assert.match(page.url(),/#golf\/now/);await page.goto(base+'#golf/videos?golfSeen=all');await page.locator('.g-summary-list').waitFor();await page.goto(base+'#golf/lessons');await page.locator('.g-summary-list').waitFor();await page.locator('.g-tabs a[href="#golf/videos"]').click();await page.locator('.g-summary-list').waitFor();assert.equal(await page.locator('.g-summary-row').count(),292);assert.equal(await page.locator('.g-summary-page img').count(),0);
+  // Exercise a populated seven-day window even when no new videos have been added lately.
+  await page.clock.setFixedTime(new Date('2026-12-11T12:00:00+09:00'));
+  await page.goto(base+'#golf/group/recent');await page.locator('.g-summary-row:visible').first().waitFor();
   assert((await page.locator('.g-summary-row').count())>0,'golf list shows summaries');
   assert.equal(await page.locator('.g-summary-row dl>div').count(),3*await page.locator('.g-summary-row').count());
   assert.match(await page.locator('.g-date-basis').textContent(),/앱 등록·재등록일 기준/);
   assert.equal(await page.locator('.g-hub img').count(),0);
+  await page.clock.setFixedTime(new Date());
   const registeredRecent=await page.evaluate(()=>window.GolfContent.recentVideos(Date.parse('2026-09-30T16:00:00+09:00')).map(v=>v.id));
   assert.deepEqual(registeredRecent.slice(0,2),['ldkU0D_Ylms','M-ryH3IhUXI'],'same-time registrations keep source order');
   assert(registeredRecent.includes('t_9sQjrS2o4'),'older YouTube video is recent by app registration');
