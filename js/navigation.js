@@ -65,7 +65,7 @@ window.AppNavigation = (() => {
     function savedLibrary(){
       try{const raw=JSON.parse(localStorage.getItem(libraryKey)||'null');if(typeof raw?.hash!=='string'||raw.hash.length>2000||!raw.hash.startsWith('#golf/'))return null;const v=fromHash(raw.hash);if(!isLibrary(v))return null;
         if(v.golfGroup&&!/^[a-z0-9-]{1,80}$/.test(v.golfGroup))return null;
-        if(v.golfGroup&&window.GolfContent){const c=window.GolfContent,known=['all','recent','recommended',...(c.videoSections||[]).map(x=>x.id),...(c.videoGroups||[]).map(x=>x.id),...Object.keys(c.videoCollections||{}),...Object.keys(c.groupAliases||{})];if(!known.includes(v.golfGroup))return null;}
+        if(v.golfGroup&&window.GolfContent){const c=window.GolfContent,known=['all','recent','recommended','priority',...(c.videoSections||[]).map(x=>x.id),...(c.videoGroups||[]).map(x=>x.id),...Object.keys(c.videoCollections||{}),...Object.keys(c.groupAliases||{})];if(!known.includes(v.golfGroup))return null;}
         if(v.golfTab==='topic'&&window.GolfContent&&!([...(window.GolfContent.topics||[]),...(window.GolfContent.videoTags||[])].includes(v.golfId)))return null;
         return {...v,golfSeen:v.golfSeen||'unseen'};
       }catch{return null;}

@@ -5,9 +5,24 @@ assert.equal(await p.locator('.batch-video').count(),22);
 assert.deepEqual(await p.locator('.batch-video').evaluateAll(es=>es.slice(0,3).map(e=>e.dataset.summaryId)),['NR34HF28IUs','5DhV3U7TdBM','hd9RdzHcJTA']);
 await p.selectOption('#batch-category','priority');
 await p.waitForFunction(()=>document.querySelectorAll('.batch-video').length===15);
+const priorityIds=await p.locator('.batch-video').evaluateAll(es=>es.map(e=>e.dataset.summaryId));
 await p.goto(base+'#golf/added?sourceId=20261210');await p.waitForFunction(()=>document.querySelectorAll('.batch-video').length===18);await p.locator('#batch-title').waitFor();assert.equal(await p.locator('.batch-video').count(),18);assert.equal(await p.locator('[data-g-seen=unseen][aria-current=page]').count(),1);assert.equal(await p.locator('.batch-tools').getAttribute('open'),null);assert.equal(await p.locator('.batch-page img').count(),0);
 for(const [cat,count]of [['approach',2],['driver',7],['iron',4],['backswing',1],['downswing',1],['general',3],['',18]]){await p.locator('#batch-category').selectOption(cat);assert.equal(await p.locator('.batch-video').count(),count);}
 for(const id of a.newIds){const row=p.locator('[data-summary-id="'+id+'"]');assert.equal(await row.locator('dl>div').count(),3);assert.equal(await row.locator('.g-summary-title').getAttribute('href'),'https://www.youtube.com/watch?v='+id);await row.locator('.summary-disclosure').tap();assert.equal(await row.locator('.summary-disclosure').getAttribute('aria-expanded'),'true');await row.locator('.summary-disclosure').tap();}
+
+await p.goto(base+'#golf/group/recommended?golfSeen=all');
+await p.setViewportSize({width:320,height:667});
+const priorityLink=p.locator('.g-category-extra a[href*="/recommended"] + a[href*="/priority"]');
+assert.equal(await priorityLink.innerText(),'우선 연습');
+await priorityLink.tap();
+await p.locator('.g-priority').waitFor();
+assert.deepEqual(await p.locator('.g-priority .g-summary-row').evaluateAll(es=>es.map(e=>e.dataset.summaryId)),priorityIds);
+assert.equal(await p.locator('.g-priority img').count(),0);
+assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+await p.locator('[data-g-seen=unseen]').tap();
+await p.reload();
+await p.locator('.g-priority').waitFor();
+assert.equal(await priorityLink.getAttribute('aria-current'),'page');
 await p.goto(base+'#golf/group/recommended?golfSeen=all');await p.locator('.g-recommended').waitFor();assert.equal(await p.locator('.g-summary-row').count(),50);const guide=p.locator('.g-recommendation-guide');assert.equal(await guide.getAttribute('open'),null);assert(await guide.evaluate(e=>!!(e.compareDocumentPosition(e.parentElement.querySelector('.g-summary-list'))&Node.DOCUMENT_POSITION_FOLLOWING)));for(const width of [320,390,430])for(const theme of ['light','dark']){await p.setViewportSize({width,height:667});await p.evaluate(t=>{document.documentElement.dataset.theme=t;scrollTo(0,0);},theme);const bounds=await guide.locator('summary').boundingBox();assert(bounds.y>=0&&bounds.y+bounds.height<667,JSON.stringify({width,theme,bounds,scroll:await p.evaluate(()=>scrollY)}));assert(bounds.height>=44);await guide.locator('summary').tap();assert.equal(await guide.getAttribute('open'),'');assert.equal(await guide.locator('a:visible').count(),7);assert(await guide.locator('a').evaluateAll(es=>es.every(e=>e.getBoundingClientRect().height>=44)));assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await guide.locator('summary').tap();assert.equal(await guide.getAttribute('open'),null);}
 await p.setViewportSize({width:320,height:667});
 const channels=p.locator('.g-channel-filter a');
