@@ -24,7 +24,7 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   }
   await page.setViewportSize({width:390,height:844});
   await page.goto(base);await page.locator('#ht-routine').waitFor();
-  await page.locator('.exercise-quicknav>summary').click();await page.locator('.part.pt').click();await page.locator('.coach-tabs').waitFor();assert.match(page.url(),/#pt\/now/);await page.goto(base+'#pt');
+  await page.locator('.exercise-quicknav>summary').click();await page.locator('.part.pt').click();await page.locator('.coach-tabs').waitFor();assert.match(page.url(),/#pt\/now/);await page.goto(base+'#pt');await page.locator('.pt-exercise-grid').waitFor();
   await page.reload();await page.locator('.pt-exercise-grid').waitFor();assert.equal(await page.locator('[data-delete-ex]').count(),0,'exercise lists do not show delete actions');
   const firstId=await page.locator('.ex').first().getAttribute('data-open');
   await page.locator('.ex').first().click();await page.locator('.d-title').waitFor();assert.match(page.url(),/#exercise/);assert.equal(await page.locator('[data-act=delete]').count(),1,'exercise detail has one delete action');
