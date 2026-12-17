@@ -477,3 +477,7 @@
 .g-channel-filter a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:4px;border:1px solid var(--line);border-radius:8px;font-size:13px;color:var(--txt);word-break:keep-all}
 .g-channel-filter a:first-child{grid-column:1/-1}
 .g-channel-filter a[aria-current]{background:var(--golf-bg);border-color:var(--golf);font-weight:750}
+
+.g-hub nav.g-channel-filter{scroll-margin-top:0}
+.g-channel-filter a:first-child{grid-column:auto}
+.g-channel-filter a:last-child:nth-child(odd){grid-column:1/-1}

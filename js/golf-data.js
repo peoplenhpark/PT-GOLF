@@ -14359,3 +14359,1539 @@ window.GolfContent.removedVideoIds=["zT6zJCJ59js","JhE2A-kCaLI","0HjpF1MOwAw","2
 
 /* December10:18 new references; no new source images or media copies. */
 (()=>{const c=window.GolfContent,rows=[{"video":{"id":"fUOnV-K-i_M","title":"어프로치 · 페이스 열기와 방향","originalTitle":"페이스만 열면 오른쪽으로 갑니다","channel":"여기서던져","duration":"0:06","durationSeconds":6,"presentation":"original","category":"어프로치","topics":[],"tags":[],"summary":"페이스만 열면 공이 오른쪽으로 간다는 화면 문구와 스윙 시범을 비교합니다.","points":["페이스만 열면 공이 오른쪽으로 간다는 화면 문구와 스윙 시범을 비교합니다.","열린 페이스로 치는 장면에서 클럽의 방향과 공이 나가는 방향을 살펴봅니다.","페이스를 여는 동작과 실제 출발 방향이 내 움직임에서도 같은지 확인합니다."],"moments":[{"s":0,"label":"페이스 열기와 어프로치 방향"}],"question":"페이스를 여는 동작과 실제 출발 방향이 내 움직임에서도 같은지 확인합니다.","observationPractice":{"action":"페이스만 열면 공이 오른쪽으로 간다는 화면 문구와 스윙 시범을 비교합니다.","feel":"열린 페이스로 치는 장면에서 클럽의 방향과 공이 나가는 방향을 살펴봅니다."},"practicalSummary":{"action":"페이스만 열면 공이 오른쪽으로 간다는 화면 문구와 스윙 시범을 비교합니다.","feel":"열린 페이스로 치는 장면에서 클럽의 방향과 공이 나가는 방향을 살펴봅니다.","check":"페이스를 여는 동작과 실제 출발 방향이 내 움직임에서도 같은지 확인합니다.","caution":""},"practiceCaution":"","connection":"","evidence":"2026-12-10 원본 설명·화면 문구·시범 표본 대조. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.","addedAt":"2026-12-10","publishedAt":"2026-12-06","userClassification":"어프로치","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=fUOnV-K-i_M"},"group":"impact-face"},{"video":{"id":"xHJvjynj__o","title":"드라이버 · 넓은 스윙 궤도","originalTitle":"장타자들은 이렇게 넓게 간다","channel":"여기서던져","duration":"0:07","durationSeconds":7,"presentation":"original","category":"드라이버","topics":[],"tags":[],"summary":"장타자의 넓은 움직임을 보여 주는 짧은 드라이버 비교 시범입니다.","points":["장타자의 넓은 움직임을 보여 주는 짧은 드라이버 비교 시범입니다.","클럽을 넓게 움직였다가 내려오는 장면과 기다리는 리듬을 살펴봅니다.","스윙 폭을 늘릴 때 몸과 팔의 움직임이 편안하게 이어지는지 비교합니다."],"moments":[{"s":0,"label":"넓은 스윙 폭과 기다리는 리듬"}],"question":"스윙 폭을 늘릴 때 몸과 팔의 움직임이 편안하게 이어지는지 비교합니다.","observationPractice":{"action":"장타자의 넓은 움직임을 보여 주는 짧은 드라이버 비교 시범입니다.","feel":"클럽을 넓게 움직였다가 내려오는 장면과 기다리는 리듬을 살펴봅니다."},"practicalSummary":{"action":"장타자의 넓은 움직임을 보여 주는 짧은 드라이버 비교 시범입니다.","feel":"클럽을 넓게 움직였다가 내려오는 장면과 기다리는 리듬을 살펴봅니다.","check":"스윙 폭을 늘릴 때 몸과 팔의 움직임이 편안하게 이어지는지 비교합니다.","caution":""},"practiceCaution":"","connection":"","evidence":"2026-12-10 원본 설명·화면 문구·시범 표본 대조. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.","addedAt":"2026-12-10","publishedAt":"2026-12-07","userClassification":"드라이버","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=xHJvjynj__o"},"group":"backswing-takeaway"},{"video":{"id":"soxwGJ-z5HI","title":"스윙 순서 · 골반에서 클럽까지","originalTitle":"세게 칠수록 덜 나가는 이유 — 비거리는 순서에서 나온다 #골프 #shorts","channel":"mzgolf 골프레슨","duration":"0:42","durationSeconds":42,"presentation":"original","category":"스윙 일반","topics":[],"tags":[],"summary":"세게 휘두르기보다 골반·가슴·팔·클럽으로 속도가 전달되는 순서를 설명합니다.","points":["세게 휘두르기보다 골반·가슴·팔·클럽으로 속도가 전달되는 순서를 설명합니다.","팔이 먼저 나가는 모습과 순서대로 움직이는 모습을 애니메이션으로 비교합니다.","애니메이션의 순서 설명을 실제 내 스윙 영상과 대조합니다. 비거리 증가는 보장하지 않습니다."],"moments":[{"s":0,"label":"힘보다 움직임 순서 · 애니메이션 설명"}],"question":"애니메이션의 순서 설명을 실제 내 스윙 영상과 대조합니다. 비거리 증가는 보장하지 않습니다.","observationPractice":{"action":"세게 휘두르기보다 골반·가슴·팔·클럽으로 속도가 전달되는 순서를 설명합니다.","feel":"팔이 먼저 나가는 모습과 순서대로 움직이는 모습을 애니메이션으로 비교합니다."},"practicalSummary":{"action":"세게 휘두르기보다 골반·가슴·팔·클럽으로 속도가 전달되는 순서를 설명합니다.","feel":"팔이 먼저 나가는 모습과 순서대로 움직이는 모습을 애니메이션으로 비교합니다.","check":"애니메이션의 순서 설명을 실제 내 스윙 영상과 대조합니다. 비거리 증가는 보장하지 않습니다.","caution":""},"practiceCaution":"","connection":"","evidence":"2026-12-10 원본 설명·화면 문구·시범 표본 대조. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.","addedAt":"2026-12-10","publishedAt":"2026-12-07","userClassification":"스윙 일반","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=soxwGJ-z5HI"},"group":"downswing-shift"},{"video":{"id":"Jbrj8kfaMp0","title":"드라이버 · 강하게 치기와 휘두르기 비교","originalTitle":"드라이버는 세게 치는 게 아닙니다","channel":"티업 TeeUp","duration":"0:11","durationSeconds":11,"presentation":"original","category":"드라이버","topics":[],"tags":[],"summary":"드라이버를 세게 때리는 동작과 휘두르는 동작을 비교하는 짧은 시범입니다.","points":["드라이버를 세게 때리는 동작과 휘두르는 동작을 비교하는 짧은 시범입니다.","클럽이 내려와 공을 지나가는 흐름과 몸의 움직임을 함께 살펴봅니다.","더 세게 힘쓸 때와 부드럽게 움직일 때의 차이를 개인 영상에서 비교합니다."],"moments":[{"s":0,"label":"세게 때리기와 드라이버 스윙 비교"}],"question":"더 세게 힘쓸 때와 부드럽게 움직일 때의 차이를 개인 영상에서 비교합니다.","observationPractice":{"action":"드라이버를 세게 때리는 동작과 휘두르는 동작을 비교하는 짧은 시범입니다.","feel":"클럽이 내려와 공을 지나가는 흐름과 몸의 움직임을 함께 살펴봅니다."},"practicalSummary":{"action":"드라이버를 세게 때리는 동작과 휘두르는 동작을 비교하는 짧은 시범입니다.","feel":"클럽이 내려와 공을 지나가는 흐름과 몸의 움직임을 함께 살펴봅니다.","check":"더 세게 힘쓸 때와 부드럽게 움직일 때의 차이를 개인 영상에서 비교합니다.","caution":""},"practiceCaution":"","connection":"","evidence":"2026-12-10 원본 설명·화면 문구·시범 표본 대조. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.","addedAt":"2026-12-10","publishedAt":"2026-12-08","userClassification":"드라이버","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=Jbrj8kfaMp0"},"group":"downswing-tempo"},{"video":{"id":"HfM-eF_mrEs","title":"아이언 · 왼다리 지지와 회전·누르는 감각","originalTitle":"아이언 잘 치는 방법","channel":"투어프로 남궁요","duration":"0:58","durationSeconds":58,"presentation":"original","category":"아이언","topics":[],"tags":[],"summary":"아이언을 설명하며 왼다리 지지, 무릎과 발등 위치, 누르는 감각을 나누어 보여 줍니다.","points":["아이언을 설명하며 왼다리 지지, 무릎과 발등 위치, 누르는 감각을 나누어 보여 줍니다.","클럽과 손에 든 물체로 하체 회전과 손이 지나가는 모습을 비교합니다.","왼다리가 따라 움직이는지, 회전할 때 무릎과 손의 위치가 어떻게 달라지는지 확인합니다."],"moments":[{"s":8,"label":"왼다리 지지 비교"},{"s":20,"label":"무릎과 발등 위치 비교"},{"s":34,"label":"누르는 감각 시범"}],"question":"왼다리가 따라 움직이는지, 회전할 때 무릎과 손의 위치가 어떻게 달라지는지 확인합니다.","observationPractice":{"action":"아이언을 설명하며 왼다리 지지, 무릎과 발등 위치, 누르는 감각을 나누어 보여 줍니다.","feel":"클럽과 손에 든 물체로 하체 회전과 손이 지나가는 모습을 비교합니다."},"practicalSummary":{"action":"아이언을 설명하며 왼다리 지지, 무릎과 발등 위치, 누르는 감각을 나누어 보여 줍니다.","feel":"클럽과 손에 든 물체로 하체 회전과 손이 지나가는 모습을 비교합니다.","check":"왼다리가 따라 움직이는지, 회전할 때 무릎과 손의 위치가 어떻게 달라지는지 확인합니다.","caution":""},"practiceCaution":"","connection":"","evidence":"2026-12-10 원본 설명·화면 문구·시범 표본 대조. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.","addedAt":"2026-12-10","publishedAt":"2026-12-07","userClassification":"아이언","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=HfM-eF_mrEs"},"group":"impact-contact"},{"video":{"id":"aTqw1yo58N4","title":"백스윙 · 왼어깨 위치와 페이스 방향","originalTitle":"왼어깨 위치를 알면 슬라이스 안납니다!!","channel":"하와이골프 [박형준프로]","duration":"1:21","durationSeconds":81,"presentation":"original","category":"백스윙","topics":[],"tags":[],"summary":"왼어깨 위치가 백스윙과 슬라이스에 어떤 관계가 있는지 비교하는 설명입니다.","points":["왼어깨 위치가 백스윙과 슬라이스에 어떤 관계가 있는지 비교하는 설명입니다.","어드레스에서 백스윙으로 올라가는 모습과 클럽 페이스 방향을 함께 보여 줍니다.","어깨 위치를 바꿀 때 백스윙과 공의 출발 방향이 어떻게 달라지는지 확인합니다."],"moments":[{"s":0,"label":"왼어깨 위치와 백스윙 설명"}],"question":"어깨 위치를 바꿀 때 백스윙과 공의 출발 방향이 어떻게 달라지는지 확인합니다.","observationPractice":{"action":"왼어깨 위치가 백스윙과 슬라이스에 어떤 관계가 있는지 비교하는 설명입니다.","feel":"어드레스에서 백스윙으로 올라가는 모습과 클럽 페이스 방향을 함께 보여 줍니다."},"practicalSummary":{"action":"왼어깨 위치가 백스윙과 슬라이스에 어떤 관계가 있는지 비교하는 설명입니다.","feel":"어드레스에서 백스윙으로 올라가는 모습과 클럽 페이스 방향을 함께 보여 줍니다.","check":"어깨 위치를 바꿀 때 백스윙과 공의 출발 방향이 어떻게 달라지는지 확인합니다.","caution":""},"practiceCaution":"","connection":"","evidence":"2026-12-10 원본 설명·화면 문구·시범 표본 대조. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.","addedAt":"2026-12-10","publishedAt":"2026-12-08","userClassification":"백스윙","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=aTqw1yo58N4"},"group":"backswing-takeaway"},{"video":{"id":"oRU6ZRFw4TE","title":"드라이버 · 낮고 길게 시작하는 하프스윙","originalTitle":"하프스윙 고민이라면 꼭 보세요! #골프 #골프스윙 #골프레슨 #골프팁 #golf #golfswing #golflesson #golftips","channel":"툭스장인 정용훈","duration":"0:09","durationSeconds":9,"presentation":"original","category":"드라이버","topics":[],"tags":[],"summary":"낮고 길게 빼는 하프스윙을 보여 주는 툭툭스윙 시범입니다.","points":["낮고 길게 빼는 하프스윙을 보여 주는 툭툭스윙 시범입니다.","작은 스윙에서 클럽이 출발하고 공을 지나가는 흐름을 살펴봅니다.","원본 설명의 비거리 수치는 보장값으로 사용하지 않고 스윙 순서와 힘의 차이를 비교합니다."],"moments":[{"s":0,"label":"낮고 길게 빼는 하프스윙"}],"question":"원본 설명의 비거리 수치는 보장값으로 사용하지 않고 스윙 순서와 힘의 차이를 비교합니다.","observationPractice":{"action":"낮고 길게 빼는 하프스윙을 보여 주는 툭툭스윙 시범입니다.","feel":"작은 스윙에서 클럽이 출발하고 공을 지나가는 흐름을 살펴봅니다."},"practicalSummary":{"action":"낮고 길게 빼는 하프스윙을 보여 주는 툭툭스윙 시범입니다.","feel":"작은 스윙에서 클럽이 출발하고 공을 지나가는 흐름을 살펴봅니다.","check":"원본 설명의 비거리 수치는 보장값으로 사용하지 않고 스윙 순서와 힘의 차이를 비교합니다.","caution":""},"practiceCaution":"","connection":"","evidence":"2026-12-10 원본 설명·화면 문구·시범 표본 대조. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.","addedAt":"2026-12-10","publishedAt":"2026-12-07","userClassification":"드라이버","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=oRU6ZRFw4TE"},"group":"backswing-takeaway"},{"video":{"id":"oFFUu--xxSQ","title":"드라이버 · 스윙 시범 비교","originalTitle":"아직도 드라이버만 안되는 분들한테 보여주세요! #골프 #golf #ゴルフ","channel":"밉지않은 골프만랩 고순이","duration":"0:12","durationSeconds":12,"presentation":"original","category":"드라이버","topics":[],"tags":[],"summary":"드라이버가 잘되지 않는 사람을 위한 짧은 스윙 시범입니다.","points":["드라이버가 잘되지 않는 사람을 위한 짧은 스윙 시범입니다.","백스윙에서 피니시로 연결되는 모습과 몸·팔·클럽의 흐름을 살펴봅니다.","시범자의 모양을 그대로 강제하지 않고 내 스윙과 다른 움직임을 기록합니다."],"moments":[{"s":0,"label":"드라이버 스윙 시범"}],"question":"시범자의 모양을 그대로 강제하지 않고 내 스윙과 다른 움직임을 기록합니다.","observationPractice":{"action":"드라이버가 잘되지 않는 사람을 위한 짧은 스윙 시범입니다.","feel":"백스윙에서 피니시로 연결되는 모습과 몸·팔·클럽의 흐름을 살펴봅니다."},"practicalSummary":{"action":"드라이버가 잘되지 않는 사람을 위한 짧은 스윙 시범입니다.","feel":"백스윙에서 피니시로 연결되는 모습과 몸·팔·클럽의 흐름을 살펴봅니다.","check":"시범자의 모양을 그대로 강제하지 않고 내 스윙과 다른 움직임을 기록합니다.","caution":""},"practiceCaution":"","connection":"","evidence":"2026-12-10 원본 설명·화면 문구·시범 표본 대조. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.","addedAt":"2026-12-10","publishedAt":"2026-12-08","userClassification":"드라이버","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=oFFUu--xxSQ"},"group":"common"},{"video":{"id":"NfBTjYQ7npE","title":"스윙 리듬 · 하나·둘·셋에 놓아주기","originalTitle":"하나둘셋만 기억하세요 저절로 던져 집니다 #골프레슨","channel":"스윙닥터김남기프로","duration":"1:08","durationSeconds":68,"presentation":"original","category":"스윙 일반","topics":[],"tags":[],"summary":"하나·둘·셋 박자에 맞춰 클럽을 놓아주는 리듬을 설명합니다.","points":["하나·둘·셋 박자에 맞춰 클럽을 놓아주는 리듬을 설명합니다.","박자와 팔 동작을 함께 보여 주는 장면에서 움직임의 연결을 살펴봅니다.","박자를 세는 동안 급하게 당기거나 멈추는 부분이 있는지 확인합니다."],"moments":[{"s":0,"label":"하나·둘·셋 리듬과 놓아주기"}],"question":"박자를 세는 동안 급하게 당기거나 멈추는 부분이 있는지 확인합니다.","observationPractice":{"action":"하나·둘·셋 박자에 맞춰 클럽을 놓아주는 리듬을 설명합니다.","feel":"박자와 팔 동작을 함께 보여 주는 장면에서 움직임의 연결을 살펴봅니다."},"practicalSummary":{"action":"하나·둘·셋 박자에 맞춰 클럽을 놓아주는 리듬을 설명합니다.","feel":"박자와 팔 동작을 함께 보여 주는 장면에서 움직임의 연결을 살펴봅니다.","check":"박자를 세는 동안 급하게 당기거나 멈추는 부분이 있는지 확인합니다.","caution":""},"practiceCaution":"","connection":"","evidence":"2026-12-10 원본 설명·화면 문구·시범 표본 대조. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.","addedAt":"2026-12-10","publishedAt":"2026-12-07","userClassification":"스윙 일반","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=NfBTjYQ7npE"},"group":"downswing-tempo"},{"video":{"id":"WfzJ3T4-PxI","title":"드라이버 · 중간 그립에서 교차 동작으로","originalTitle":"드라이버를 시원하게 휘두르지 못 한다면 꼭 보세요","channel":"박주찬프로","duration":"0:49","durationSeconds":49,"presentation":"original","category":"드라이버","topics":[],"tags":[],"summary":"팔과 몸의 타이밍이 맞지 않을 때 클럽이 풀리지 않는 모습을 설명합니다.","points":["팔과 몸의 타이밍이 맞지 않을 때 클럽이 풀리지 않는 모습을 설명합니다.","클럽 중간을 잡고 오른쪽 공간으로 털어준 뒤, 몸 회전에 맞춰 양팔을 교차하는 단계로 이어집니다.","팔을 몸으로 당기는 모습과 클럽이 교차하는 감각을 비교합니다."],"moments":[{"s":3,"label":"팔과 몸의 타이밍 설명"},{"s":17,"label":"클럽 중간을 잡는 드릴 준비"},{"s":29,"label":"몸 회전과 양팔 교차 연결"}],"question":"팔을 몸으로 당기는 모습과 클럽이 교차하는 감각을 비교합니다.","observationPractice":{"action":"팔과 몸의 타이밍이 맞지 않을 때 클럽이 풀리지 않는 모습을 설명합니다.","feel":"클럽 중간을 잡고 오른쪽 공간으로 털어준 뒤, 몸 회전에 맞춰 양팔을 교차하는 단계로 이어집니다."},"practicalSummary":{"action":"팔과 몸의 타이밍이 맞지 않을 때 클럽이 풀리지 않는 모습을 설명합니다.","feel":"클럽 중간을 잡고 오른쪽 공간으로 털어준 뒤, 몸 회전에 맞춰 양팔을 교차하는 단계로 이어집니다.","check":"팔을 몸으로 당기는 모습과 클럽이 교차하는 감각을 비교합니다.","caution":""},"practiceCaution":"","connection":"","evidence":"2026-12-10 원본 설명·화면 문구·시범 표본 대조 및 공개 한국어 자막 확인. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.","addedAt":"2026-12-10","publishedAt":"2026-12-07","userClassification":"드라이버","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=WfzJ3T4-PxI"},"group":"impact-release"},{"video":{"id":"I3hxJOhPMuk","title":"드라이버 · 허리 높이에서 헤드 놓아보기","originalTitle":"드라이버 잘 치려면 이렇게 하세요","channel":"달콤골프","duration":"0:11","durationSeconds":11,"presentation":"original","category":"드라이버","topics":[],"tags":[],"summary":"허리 높이에서 손을 멈추고 손목을 풀어 헤드가 내려가는 감각을 설명하는 부분 드릴입니다.","points":["허리 높이에서 손을 멈추고 손목을 풀어 헤드가 내려가는 감각을 설명하는 부분 드릴입니다.","손을 둔 채 헤드를 떨어뜨린 다음 몸통 회전으로 연결하는 시범입니다.","부분 드릴의 정지·손목 표현을 실제 샷 전체에 강제하지 않고 헤드 흐름을 비교합니다."],"moments":[{"s":0,"label":"허리 높이 손 위치"},{"s":2,"label":"헤드를 내려놓는 부분 드릴"},{"s":6,"label":"몸통 회전으로 연결"}],"question":"부분 드릴의 정지·손목 표현을 실제 샷 전체에 강제하지 않고 헤드 흐름을 비교합니다.","observationPractice":{"action":"허리 높이에서 손을 멈추고 손목을 풀어 헤드가 내려가는 감각을 설명하는 부분 드릴입니다.","feel":"손을 둔 채 헤드를 떨어뜨린 다음 몸통 회전으로 연결하는 시범입니다."},"practicalSummary":{"action":"허리 높이에서 손을 멈추고 손목을 풀어 헤드가 내려가는 감각을 설명하는 부분 드릴입니다.","feel":"손을 둔 채 헤드를 떨어뜨린 다음 몸통 회전으로 연결하는 시범입니다.","check":"부분 드릴의 정지·손목 표현을 실제 샷 전체에 강제하지 않고 헤드 흐름을 비교합니다.","caution":""},"practiceCaution":"","connection":"","evidence":"2026-12-10 원본 설명·화면 문구·시범 표본 대조 및 공개 한국어 자막 확인. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.","addedAt":"2026-12-10","publishedAt":"2026-12-09","userClassification":"드라이버","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=I3hxJOhPMuk"},"group":"impact-release"},{"video":{"id":"kCI92VNYnBg","title":"아이언 · 다운블로 설명과 비교","originalTitle":"아이언은 무조건 다운블로~ 박지빈프로","channel":"골프앤 피플 [ Golf & People ]","duration":"1:12","durationSeconds":72,"presentation":"original","category":"아이언","topics":[],"tags":[],"summary":"아이언 다운블로를 설명하는 박지빈 프로의 시범입니다.","points":["아이언 다운블로를 설명하는 박지빈 프로의 시범입니다.","클럽이 내려와 공을 지나는 모습에서 손과 헤드의 관계를 살펴봅니다.","제목의 무조건이라는 표현을 보편적인 강제 지시로 바꾸지 않고 타점과 움직임을 비교합니다."],"moments":[{"s":0,"label":"아이언 다운블로 설명"}],"question":"제목의 무조건이라는 표현을 보편적인 강제 지시로 바꾸지 않고 타점과 움직임을 비교합니다.","observationPractice":{"action":"아이언 다운블로를 설명하는 박지빈 프로의 시범입니다.","feel":"클럽이 내려와 공을 지나는 모습에서 손과 헤드의 관계를 살펴봅니다."},"practicalSummary":{"action":"아이언 다운블로를 설명하는 박지빈 프로의 시범입니다.","feel":"클럽이 내려와 공을 지나는 모습에서 손과 헤드의 관계를 살펴봅니다.","check":"제목의 무조건이라는 표현을 보편적인 강제 지시로 바꾸지 않고 타점과 움직임을 비교합니다.","caution":""},"practiceCaution":"","connection":"","evidence":"2026-12-10 원본 설명·화면 문구·시범 표본 대조. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.","addedAt":"2026-12-10","publishedAt":"2026-12-08","userClassification":"아이언","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=kCI92VNYnBg"},"group":"impact-contact"},{"video":{"id":"YyNnfQPQBpU","title":"어프로치 · 손 위치로 거리 기억하기","originalTitle":"유익한골프정보퍼옴 #구독 #golf #퍼터 #gaming #골프 #골프레슨 #골프스윙 #라이브 #골프존 #웃긴 #웃긴영상 #웃긴짤 #아이언 #nx #shorts #골프쇼츠 #소통","channel":"휘경123당근골프모임","duration":"0:41","durationSeconds":41,"presentation":"original","category":"어프로치","topics":[],"tags":[],"summary":"어프로치 거리를 손 위치로 기억하자는 화면 문구와 웨지 시범입니다.","points":["어프로치 거리를 손 위치로 기억하자는 화면 문구와 웨지 시범입니다.","56도 표기가 있는 장면에서 손과 클럽이 올라가는 위치를 비교합니다.","표시된 클럽과 스윙 크기를 내 실제 거리로 단정하지 않고 결과를 따로 확인합니다."],"moments":[{"s":0,"label":"손 위치로 어프로치 거리 비교"}],"question":"표시된 클럽과 스윙 크기를 내 실제 거리로 단정하지 않고 결과를 따로 확인합니다.","observationPractice":{"action":"어프로치 거리를 손 위치로 기억하자는 화면 문구와 웨지 시범입니다.","feel":"56도 표기가 있는 장면에서 손과 클럽이 올라가는 위치를 비교합니다."},"practicalSummary":{"action":"어프로치 거리를 손 위치로 기억하자는 화면 문구와 웨지 시범입니다.","feel":"56도 표기가 있는 장면에서 손과 클럽이 올라가는 위치를 비교합니다.","check":"표시된 클럽과 스윙 크기를 내 실제 거리로 단정하지 않고 결과를 따로 확인합니다.","caution":""},"practiceCaution":"","connection":"","evidence":"2026-12-10 원본 설명·화면 문구·시범 표본 대조. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.","addedAt":"2026-12-10","publishedAt":"2026-12-08","userClassification":"어프로치","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=YyNnfQPQBpU"},"group":"impact-contact"},{"video":{"id":"QTOdH69WVQc","title":"아이언 · 손보다 골반 움직임 비교","originalTitle":"손 말고 골반에 집중하세요  #독학골퍼 #골프스윙 #골프레슨 #최호영프로","channel":"카미 골프","duration":"0:34","durationSeconds":34,"presentation":"original","category":"다운스윙","topics":[],"tags":[],"summary":"손이 튀어나오는 문제를 손만의 문제로 보지 않고 어깨·골반 움직임과 연결해 설명합니다.","points":["손이 튀어나오는 문제를 손만의 문제로 보지 않고 어깨·골반 움직임과 연결해 설명합니다.","어드레스와 회전 시범에서 손과 엉덩이의 위치 관계를 살펴봅니다.","손을 억지로 묶어 두지 않고 골반이 움직일 때 손 경로가 어떻게 달라지는지 비교합니다."],"moments":[{"s":0,"label":"손 경로와 어깨·골반 설명"}],"question":"손을 억지로 묶어 두지 않고 골반이 움직일 때 손 경로가 어떻게 달라지는지 비교합니다.","observationPractice":{"action":"손이 튀어나오는 문제를 손만의 문제로 보지 않고 어깨·골반 움직임과 연결해 설명합니다.","feel":"어드레스와 회전 시범에서 손과 엉덩이의 위치 관계를 살펴봅니다."},"practicalSummary":{"action":"손이 튀어나오는 문제를 손만의 문제로 보지 않고 어깨·골반 움직임과 연결해 설명합니다.","feel":"어드레스와 회전 시범에서 손과 엉덩이의 위치 관계를 살펴봅니다.","check":"손을 억지로 묶어 두지 않고 골반이 움직일 때 손 경로가 어떻게 달라지는지 비교합니다.","caution":""},"practiceCaution":"","connection":"","evidence":"2026-12-10 원본 설명·화면 문구·시범 표본 대조. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.","addedAt":"2026-12-10","publishedAt":"2026-12-08","userClassification":"다운스윙","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=QTOdH69WVQc"},"group":"downswing-shift"},{"video":{"id":"yTW3vaGTeO8","title":"아이언 · 손목 대신 팔꿈치 펴기 비교","originalTitle":"5타 줄이는 로티이션 ‘손목x 팔꿈치 편다o’👍🏻 #골프레슨 #골프 #아이언스윙 #아이언레슨","channel":"진근커플 jingeuncouple","duration":"0:46","durationSeconds":46,"presentation":"original","category":"아이언","topics":[],"tags":[],"summary":"로테이션을 손목만의 동작으로 보지 않고 팔꿈치를 펴는 감각으로 설명합니다.","points":["로테이션을 손목만의 동작으로 보지 않고 팔꿈치를 펴는 감각으로 설명합니다.","천천히 스윙을 따라가는 장면에서 팔꿈치와 클럽의 움직임을 비교합니다.","제목의 타수 감소를 보장하지 않으며 편안한 움직임과 타점을 따로 확인합니다."],"moments":[{"s":0,"label":"팔꿈치 펴기와 로테이션 시범"}],"question":"제목의 타수 감소를 보장하지 않으며 편안한 움직임과 타점을 따로 확인합니다.","observationPractice":{"action":"로테이션을 손목만의 동작으로 보지 않고 팔꿈치를 펴는 감각으로 설명합니다.","feel":"천천히 스윙을 따라가는 장면에서 팔꿈치와 클럽의 움직임을 비교합니다."},"practicalSummary":{"action":"로테이션을 손목만의 동작으로 보지 않고 팔꿈치를 펴는 감각으로 설명합니다.","feel":"천천히 스윙을 따라가는 장면에서 팔꿈치와 클럽의 움직임을 비교합니다.","check":"제목의 타수 감소를 보장하지 않으며 편안한 움직임과 타점을 따로 확인합니다.","caution":""},"practiceCaution":"","connection":"","evidence":"2026-12-10 원본 설명·화면 문구·시범 표본 대조. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.","addedAt":"2026-12-10","publishedAt":"2026-12-08","userClassification":"아이언","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=yTW3vaGTeO8"},"group":"impact-release"},{"video":{"id":"mo88R8n-gj0","title":"드라이버 · 오른팔을 옆으로 돌리는 감각","originalTitle":"드라이버 비거리 늘리는 핵심","channel":"Toptool","duration":"0:30","durationSeconds":30,"presentation":"original","category":"드라이버","topics":[],"tags":[],"summary":"드라이버를 끌기보다 오른팔을 옆으로 돌리는 감각을 설명합니다.","points":["드라이버를 끌기보다 오른팔을 옆으로 돌리는 감각을 설명합니다.","어드레스에서 팔과 클럽을 움직이는 시범으로 끌어당기는 모습과 비교합니다.","오른팔 감각을 과도한 손목 비틀기로 바꾸지 않고 실제 클럽 통과를 확인합니다."],"moments":[{"s":0,"label":"끌기와 오른팔 옆 돌림 비교"}],"question":"오른팔 감각을 과도한 손목 비틀기로 바꾸지 않고 실제 클럽 통과를 확인합니다.","observationPractice":{"action":"드라이버를 끌기보다 오른팔을 옆으로 돌리는 감각을 설명합니다.","feel":"어드레스에서 팔과 클럽을 움직이는 시범으로 끌어당기는 모습과 비교합니다."},"practicalSummary":{"action":"드라이버를 끌기보다 오른팔을 옆으로 돌리는 감각을 설명합니다.","feel":"어드레스에서 팔과 클럽을 움직이는 시범으로 끌어당기는 모습과 비교합니다.","check":"오른팔 감각을 과도한 손목 비틀기로 바꾸지 않고 실제 클럽 통과를 확인합니다.","caution":""},"practiceCaution":"","connection":"","evidence":"2026-12-10 원본 설명·화면 문구·시범 표본 대조. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.","addedAt":"2026-12-10","publishedAt":"2026-12-07","userClassification":"드라이버","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=mo88R8n-gj0"},"group":"impact-release"},{"video":{"id":"1T1VJ1YwcZI","title":"아이언 · 회전하는 순서 비교","originalTitle":"아이언 이렇게만 하시면 80타 달성요~ 김석민프로. 스텝골프","channel":"골프앤 피플 [ Golf & People ]","duration":"0:22","durationSeconds":22,"presentation":"original","category":"아이언","topics":[],"tags":[],"summary":"김석민 프로가 아이언 회전 순서를 보여 주는 짧은 설명입니다.","points":["김석민 프로가 아이언 회전 순서를 보여 주는 짧은 설명입니다.","백스윙에서 몸이 회전하고 클럽이 내려오는 연결을 살펴봅니다.","제목의 80타 달성을 보장값으로 보지 않고 내 움직임의 순서를 비교합니다."],"moments":[{"s":0,"label":"아이언 백스윙과 회전 순서"}],"question":"제목의 80타 달성을 보장값으로 보지 않고 내 움직임의 순서를 비교합니다.","observationPractice":{"action":"김석민 프로가 아이언 회전 순서를 보여 주는 짧은 설명입니다.","feel":"백스윙에서 몸이 회전하고 클럽이 내려오는 연결을 살펴봅니다."},"practicalSummary":{"action":"김석민 프로가 아이언 회전 순서를 보여 주는 짧은 설명입니다.","feel":"백스윙에서 몸이 회전하고 클럽이 내려오는 연결을 살펴봅니다.","check":"제목의 80타 달성을 보장값으로 보지 않고 내 움직임의 순서를 비교합니다.","caution":""},"practiceCaution":"","connection":"","evidence":"2026-12-10 원본 설명·화면 문구·시범 표본 대조. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.","addedAt":"2026-12-10","publishedAt":"2026-12-08","userClassification":"아이언","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=1T1VJ1YwcZI"},"group":"backswing-takeaway"},{"video":{"id":"Mn7hZJsCuWs","title":"드라이버·아이언 · 던지는 방향 비교","originalTitle":"드라이버•아이언 던지는 방법 #golf #퍼터 #골프레슨","channel":"평택골프레슨 강리한프로","duration":"0:20","durationSeconds":20,"presentation":"original","category":"스윙 일반","topics":[],"tags":[],"summary":"드라이버와 아이언을 던지는 방향을 나란히 보여 주는 비교 시범입니다.","points":["드라이버와 아이언을 던지는 방향을 나란히 보여 주는 비교 시범입니다.","분할 화면에서 팔·클럽이 내려와 공을 지나가는 모습을 비교합니다.","두 클럽의 움직임 차이를 확인하고 같은 손목 동작을 일률적으로 강제하지 않습니다."],"moments":[{"s":0,"label":"드라이버·아이언 분할 화면 비교"}],"question":"두 클럽의 움직임 차이를 확인하고 같은 손목 동작을 일률적으로 강제하지 않습니다.","observationPractice":{"action":"드라이버와 아이언을 던지는 방향을 나란히 보여 주는 비교 시범입니다.","feel":"분할 화면에서 팔·클럽이 내려와 공을 지나가는 모습을 비교합니다."},"practicalSummary":{"action":"드라이버와 아이언을 던지는 방향을 나란히 보여 주는 비교 시범입니다.","feel":"분할 화면에서 팔·클럽이 내려와 공을 지나가는 모습을 비교합니다.","check":"두 클럽의 움직임 차이를 확인하고 같은 손목 동작을 일률적으로 강제하지 않습니다.","caution":""},"practiceCaution":"","connection":"","evidence":"2026-12-10 원본 설명·화면 문구·시범 표본 대조. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.","addedAt":"2026-12-10","publishedAt":"2026-12-07","userClassification":"스윙 일반","platform":"youtube","sourceUrl":"https://www.youtube.com/watch?v=Mn7hZJsCuWs"},"group":"impact-release"}];for(const {video,group}of rows){c.videos.push(video);c.videoGroups.find(g=>g.id===group).videoIds.push(video.id);}Object.assign(c.clubReviews,{"fUOnV-K-i_M":{"value":"iron","reason":"사용자 분류 또는 원본 제목·화면 문구·시범에서 클럽 문맥을 확인했습니다.","reviewedAt":"2026-12-10"},"xHJvjynj__o":{"value":"driver","reason":"사용자 분류 또는 원본 제목·화면 문구·시범에서 클럽 문맥을 확인했습니다.","reviewedAt":"2026-12-10"},"soxwGJ-z5HI":{"value":"unknown","reason":"일반 스윙 설명으로 적용 클럽을 확정하지 않습니다.","reviewedAt":"2026-12-10"},"Jbrj8kfaMp0":{"value":"driver","reason":"사용자 분류 또는 원본 제목·화면 문구·시범에서 클럽 문맥을 확인했습니다.","reviewedAt":"2026-12-10"},"HfM-eF_mrEs":{"value":"iron","reason":"사용자 분류 또는 원본 제목·화면 문구·시범에서 클럽 문맥을 확인했습니다.","reviewedAt":"2026-12-10"},"aTqw1yo58N4":{"value":"driver","reason":"사용자 분류 또는 원본 제목·화면 문구·시범에서 클럽 문맥을 확인했습니다.","reviewedAt":"2026-12-10"},"oRU6ZRFw4TE":{"value":"driver","reason":"사용자 분류 또는 원본 제목·화면 문구·시범에서 클럽 문맥을 확인했습니다.","reviewedAt":"2026-12-10"},"oFFUu--xxSQ":{"value":"driver","reason":"사용자 분류 또는 원본 제목·화면 문구·시범에서 클럽 문맥을 확인했습니다.","reviewedAt":"2026-12-10"},"NfBTjYQ7npE":{"value":"unknown","reason":"일반 스윙 설명으로 적용 클럽을 확정하지 않습니다.","reviewedAt":"2026-12-10"},"WfzJ3T4-PxI":{"value":"driver","reason":"사용자 분류 또는 원본 제목·화면 문구·시범에서 클럽 문맥을 확인했습니다.","reviewedAt":"2026-12-10"},"I3hxJOhPMuk":{"value":"driver","reason":"사용자 분류 또는 원본 제목·화면 문구·시범에서 클럽 문맥을 확인했습니다.","reviewedAt":"2026-12-10"},"kCI92VNYnBg":{"value":"iron","reason":"사용자 분류 또는 원본 제목·화면 문구·시범에서 클럽 문맥을 확인했습니다.","reviewedAt":"2026-12-10"},"YyNnfQPQBpU":{"value":"iron","reason":"사용자 분류 또는 원본 제목·화면 문구·시범에서 클럽 문맥을 확인했습니다.","reviewedAt":"2026-12-10"},"QTOdH69WVQc":{"value":"iron","reason":"사용자 분류 또는 원본 제목·화면 문구·시범에서 클럽 문맥을 확인했습니다.","reviewedAt":"2026-12-10"},"yTW3vaGTeO8":{"value":"iron","reason":"사용자 분류 또는 원본 제목·화면 문구·시범에서 클럽 문맥을 확인했습니다.","reviewedAt":"2026-12-10"},"mo88R8n-gj0":{"value":"driver","reason":"사용자 분류 또는 원본 제목·화면 문구·시범에서 클럽 문맥을 확인했습니다.","reviewedAt":"2026-12-10"},"1T1VJ1YwcZI":{"value":"iron","reason":"사용자 분류 또는 원본 제목·화면 문구·시범에서 클럽 문맥을 확인했습니다.","reviewedAt":"2026-12-10"},"Mn7hZJsCuWs":{"value":"both","reason":"원본 제목과 분할 시범에 드라이버·아이언이 명시됩니다.","reviewedAt":"2026-12-10"}});Object.assign(c.keyMessages,{"fUOnV-K-i_M":{"text":"페이스만 열면 공이 오른쪽으로 간다는 화면 문구와 스윙 시범을 비교합니다.","kind":"observation","moments":[{"s":0,"label":"페이스 열기와 어프로치 방향"}],"reviewedAt":"2026-12-10"},"xHJvjynj__o":{"text":"장타자의 넓은 움직임을 보여 주는 짧은 드라이버 비교 시범입니다.","kind":"observation","moments":[{"s":0,"label":"넓은 스윙 폭과 기다리는 리듬"}],"reviewedAt":"2026-12-10"},"soxwGJ-z5HI":{"text":"세게 휘두르기보다 골반·가슴·팔·클럽으로 속도가 전달되는 순서를 설명합니다.","kind":"observation","moments":[{"s":0,"label":"힘보다 움직임 순서 · 애니메이션 설명"}],"reviewedAt":"2026-12-10"},"Jbrj8kfaMp0":{"text":"드라이버를 세게 때리는 동작과 휘두르는 동작을 비교하는 짧은 시범입니다.","kind":"observation","moments":[{"s":0,"label":"세게 때리기와 드라이버 스윙 비교"}],"reviewedAt":"2026-12-10"},"HfM-eF_mrEs":{"text":"아이언을 설명하며 왼다리 지지, 무릎과 발등 위치, 누르는 감각을 나누어 보여 줍니다.","kind":"observation","moments":[{"s":8,"label":"왼다리 지지 비교"},{"s":20,"label":"무릎과 발등 위치 비교"},{"s":34,"label":"누르는 감각 시범"}],"reviewedAt":"2026-12-10"},"aTqw1yo58N4":{"text":"왼어깨 위치가 백스윙과 슬라이스에 어떤 관계가 있는지 비교하는 설명입니다.","kind":"observation","moments":[{"s":0,"label":"왼어깨 위치와 백스윙 설명"}],"reviewedAt":"2026-12-10"},"oRU6ZRFw4TE":{"text":"낮고 길게 빼는 하프스윙을 보여 주는 툭툭스윙 시범입니다.","kind":"observation","moments":[{"s":0,"label":"낮고 길게 빼는 하프스윙"}],"reviewedAt":"2026-12-10"},"oFFUu--xxSQ":{"text":"드라이버가 잘되지 않는 사람을 위한 짧은 스윙 시범입니다.","kind":"observation","moments":[{"s":0,"label":"드라이버 스윙 시범"}],"reviewedAt":"2026-12-10"},"NfBTjYQ7npE":{"text":"하나·둘·셋 박자에 맞춰 클럽을 놓아주는 리듬을 설명합니다.","kind":"observation","moments":[{"s":0,"label":"하나·둘·셋 리듬과 놓아주기"}],"reviewedAt":"2026-12-10"},"WfzJ3T4-PxI":{"text":"팔과 몸의 타이밍이 맞지 않을 때 클럽이 풀리지 않는 모습을 설명합니다.","kind":"observation","moments":[{"s":3,"label":"팔과 몸의 타이밍 설명"},{"s":17,"label":"클럽 중간을 잡는 드릴 준비"},{"s":29,"label":"몸 회전과 양팔 교차 연결"}],"reviewedAt":"2026-12-10"},"I3hxJOhPMuk":{"text":"허리 높이에서 손을 멈추고 손목을 풀어 헤드가 내려가는 감각을 설명하는 부분 드릴입니다.","kind":"observation","moments":[{"s":0,"label":"허리 높이 손 위치"},{"s":2,"label":"헤드를 내려놓는 부분 드릴"},{"s":6,"label":"몸통 회전으로 연결"}],"reviewedAt":"2026-12-10"},"kCI92VNYnBg":{"text":"아이언 다운블로를 설명하는 박지빈 프로의 시범입니다.","kind":"observation","moments":[{"s":0,"label":"아이언 다운블로 설명"}],"reviewedAt":"2026-12-10"},"YyNnfQPQBpU":{"text":"어프로치 거리를 손 위치로 기억하자는 화면 문구와 웨지 시범입니다.","kind":"observation","moments":[{"s":0,"label":"손 위치로 어프로치 거리 비교"}],"reviewedAt":"2026-12-10"},"QTOdH69WVQc":{"text":"손이 튀어나오는 문제를 손만의 문제로 보지 않고 어깨·골반 움직임과 연결해 설명합니다.","kind":"observation","moments":[{"s":0,"label":"손 경로와 어깨·골반 설명"}],"reviewedAt":"2026-12-10"},"yTW3vaGTeO8":{"text":"로테이션을 손목만의 동작으로 보지 않고 팔꿈치를 펴는 감각으로 설명합니다.","kind":"observation","moments":[{"s":0,"label":"팔꿈치 펴기와 로테이션 시범"}],"reviewedAt":"2026-12-10"},"mo88R8n-gj0":{"text":"드라이버를 끌기보다 오른팔을 옆으로 돌리는 감각을 설명합니다.","kind":"observation","moments":[{"s":0,"label":"끌기와 오른팔 옆 돌림 비교"}],"reviewedAt":"2026-12-10"},"1T1VJ1YwcZI":{"text":"김석민 프로가 아이언 회전 순서를 보여 주는 짧은 설명입니다.","kind":"observation","moments":[{"s":0,"label":"아이언 백스윙과 회전 순서"}],"reviewedAt":"2026-12-10"},"Mn7hZJsCuWs":{"text":"드라이버와 아이언을 던지는 방향을 나란히 보여 주는 비교 시범입니다.","kind":"observation","moments":[{"s":0,"label":"드라이버·아이언 분할 화면 비교"}],"reviewedAt":"2026-12-10"}});Object.assign(c.referenceCategories,{"fUOnV-K-i_M":"어프로치","xHJvjynj__o":"드라이버","soxwGJ-z5HI":"스윙 일반","Jbrj8kfaMp0":"드라이버","HfM-eF_mrEs":"아이언","aTqw1yo58N4":"백스윙","oRU6ZRFw4TE":"드라이버","oFFUu--xxSQ":"드라이버","NfBTjYQ7npE":"스윙 일반","WfzJ3T4-PxI":"드라이버","I3hxJOhPMuk":"드라이버","kCI92VNYnBg":"아이언","YyNnfQPQBpU":"어프로치","QTOdH69WVQc":"다운스윙","yTW3vaGTeO8":"아이언","mo88R8n-gj0":"드라이버","1T1VJ1YwcZI":"아이언","Mn7hZJsCuWs":"스윙 일반"});c.videoCollections["short-game"].push("fUOnV-K-i_M","YyNnfQPQBpU");c.recommendedChannels=[{"name":"하와이골프 [박형준프로]","url":"https://www.youtube.com/@howhygolf"},{"name":"툭스장인 정용훈","url":"https://www.youtube.com/@Zalchileo"},{"name":"mzgolf 골프레슨","url":"https://www.youtube.com/@mzgolftv","site":"https://mzgolf.wellife.info"},{"name":"밉지않은 골프만랩 고순이","url":"https://www.youtube.com/@%EA%B3%A8%ED%94%84%EB%A7%8C%EB%9E%A9%EA%B3%A0%EC%88%9C%EC%9D%B4"}];c.recommendedVideoIds=["mo88R8n-gj0"];c.referenceCollections.push({id:"20261210",title:"이번 추가 영상",requestedAt:"2026-12-10",golfIds:["fUOnV-K-i_M","xHJvjynj__o","soxwGJ-z5HI","Jbrj8kfaMp0","HfM-eF_mrEs","aTqw1yo58N4","oRU6ZRFw4TE","oFFUu--xxSQ","NfBTjYQ7npE","WfzJ3T4-PxI","I3hxJOhPMuk","kCI92VNYnBg","YyNnfQPQBpU","QTOdH69WVQc","yTW3vaGTeO8","mo88R8n-gj0","1T1VJ1YwcZI","Mn7hZJsCuWs"],exerciseIds:[]});c.referenceCollection=c.referenceCollections.at(-1);})();
+
+;(({rows,reviews,messages,labels,channels,batch})=>{
+  const c=window.GolfContent;
+  for(const {video,group} of rows){c.videos.push(video);c.videoGroups.find(g=>g.id===group).videoIds.push(video.id);}
+  Object.assign(c.clubReviews,reviews);Object.assign(c.keyMessages,messages);Object.assign(c.referenceCategories,labels);
+  c.recommendedChannels.push(...channels);c.referenceCollections.push(batch);c.referenceCollection=batch;
+})({
+  "rows": [
+    {
+      "video": {
+        "id": "NR34HF28IUs",
+        "title": "헤드 가속의 두 가지 조건",
+        "originalTitle": "헤드가속을 위해선 2가지를 지키세요",
+        "channel": "남프로TV & 브릿지골프",
+        "duration": "0:57",
+        "durationSeconds": 57,
+        "presentation": "original",
+        "category": "임팩트",
+        "topics": [],
+        "tags": [],
+        "summary": "남프로가 헤드 가속을 위한 양손의 두 가지 원리를 설명합니다.",
+        "points": [
+          "남프로가 헤드 가속을 위한 양손의 두 가지 원리를 설명합니다.",
+          "전환할 때와 공을 지날 때의 헤드 움직임을 비교합니다.",
+          "두 조건을 각각 연습한 뒤 연결해 봅니다."
+        ],
+        "moments": [
+          {
+            "s": 0,
+            "label": "헤드 가속의 두 가지 조건"
+          }
+        ],
+        "question": "두 조건을 각각 연습한 뒤 연결해 봅니다.",
+        "observationPractice": {
+          "action": "남프로가 헤드 가속을 위한 양손의 두 가지 원리를 설명합니다.",
+          "feel": "전환할 때와 공을 지날 때의 헤드 움직임을 비교합니다."
+        },
+        "practicalSummary": {
+          "action": "남프로가 헤드 가속을 위한 양손의 두 가지 원리를 설명합니다.",
+          "feel": "전환할 때와 공을 지날 때의 헤드 움직임을 비교합니다.",
+          "check": "두 조건을 각각 연습한 뒤 연결해 봅니다.",
+          "caution": ""
+        },
+        "practiceCaution": "",
+        "connection": "",
+        "evidence": "2026-12-18 원본 제목·설명 기준, 연습 확인 항목은 편집 제안. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.",
+        "addedAt": "2026-12-18",
+        "publishedAt": "2026-12-17",
+        "userClassification": "임팩트",
+        "platform": "youtube",
+        "sourceUrl": "https://www.youtube.com/watch?v=NR34HF28IUs"
+      },
+      "group": "impact-release"
+    },
+    {
+      "video": {
+        "id": "5DhV3U7TdBM",
+        "title": "낮고 길게 시작해 공 쪽으로 던지기",
+        "originalTitle": "원을 크게 크리고 공쪽으로 던져! #golf #golfswing #golflesson #golftips #골프 #골프스윙 #골프레슨 #골프팁",
+        "channel": "툭스장인 정용훈",
+        "duration": "0:09",
+        "durationSeconds": 9,
+        "presentation": "original",
+        "category": "백스윙",
+        "topics": [],
+        "tags": [],
+        "summary": "헤드를 낮고 길게 빼면서 백스윙을 시작합니다.",
+        "points": [
+          "헤드를 낮고 길게 빼면서 백스윙을 시작합니다.",
+          "큰 원을 그린 뒤 반으로 자르듯 공 쪽으로 던집니다.",
+          "공 쪽으로 던질 때 원이 작아지는지 살핍니다."
+        ],
+        "moments": [
+          {
+            "s": 0,
+            "label": "낮고 길게 시작해 공 쪽으로 던지기"
+          }
+        ],
+        "question": "공 쪽으로 던질 때 원이 작아지는지 살핍니다.",
+        "observationPractice": {
+          "action": "헤드를 낮고 길게 빼면서 백스윙을 시작합니다.",
+          "feel": "큰 원을 그린 뒤 반으로 자르듯 공 쪽으로 던집니다."
+        },
+        "practicalSummary": {
+          "action": "헤드를 낮고 길게 빼면서 백스윙을 시작합니다.",
+          "feel": "큰 원을 그린 뒤 반으로 자르듯 공 쪽으로 던집니다.",
+          "check": "공 쪽으로 던질 때 원이 작아지는지 살핍니다.",
+          "caution": ""
+        },
+        "practiceCaution": "",
+        "connection": "",
+        "evidence": "2026-12-18 원본 제목·설명 기준, 연습 확인 항목은 편집 제안. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.",
+        "addedAt": "2026-12-18",
+        "publishedAt": "2026-10-25",
+        "userClassification": "백스윙",
+        "platform": "youtube",
+        "sourceUrl": "https://www.youtube.com/watch?v=5DhV3U7TdBM"
+      },
+      "group": "backswing-takeaway"
+    },
+    {
+      "video": {
+        "id": "SyDbf_fFcas",
+        "title": "드라이버 고속 샷 시범",
+        "originalTitle": "볼 스피드 100을 넘긴 드라이버 샷",
+        "channel": "Toptool",
+        "duration": "0:48",
+        "durationSeconds": 48,
+        "presentation": "original",
+        "category": "드라이버",
+        "topics": [],
+        "tags": [],
+        "summary": "볼 스피드 100을 넘겼다고 소개한 드라이버 샷입니다.",
+        "points": [
+          "볼 스피드 100을 넘겼다고 소개한 드라이버 샷입니다.",
+          "전환부터 임팩트까지 이어지는 속도를 관찰합니다.",
+          "수치보다 피니시까지 이어지는 흐름을 비교합니다."
+        ],
+        "moments": [
+          {
+            "s": 0,
+            "label": "드라이버 고속 샷 시범"
+          }
+        ],
+        "question": "수치보다 피니시까지 이어지는 흐름을 비교합니다.",
+        "observationPractice": {
+          "action": "볼 스피드 100을 넘겼다고 소개한 드라이버 샷입니다.",
+          "feel": "전환부터 임팩트까지 이어지는 속도를 관찰합니다."
+        },
+        "practicalSummary": {
+          "action": "볼 스피드 100을 넘겼다고 소개한 드라이버 샷입니다.",
+          "feel": "전환부터 임팩트까지 이어지는 속도를 관찰합니다.",
+          "check": "수치보다 피니시까지 이어지는 흐름을 비교합니다.",
+          "caution": ""
+        },
+        "practiceCaution": "",
+        "connection": "",
+        "evidence": "2026-12-18 원본 제목·설명 기준, 연습 확인 항목은 편집 제안. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.",
+        "addedAt": "2026-12-18",
+        "publishedAt": "2026-11-23",
+        "userClassification": "드라이버",
+        "platform": "youtube",
+        "sourceUrl": "https://www.youtube.com/watch?v=SyDbf_fFcas"
+      },
+      "group": "impact-release"
+    },
+    {
+      "video": {
+        "id": "K_jN_ZGSAv8",
+        "title": "오버스윙을 줄이는 오른어깨 기준",
+        "originalTitle": "오버스윙 이게 아니라 손 오른어깨에서 멈추세요",
+        "channel": "여기서던져",
+        "duration": "0:08",
+        "durationSeconds": 8,
+        "presentation": "original",
+        "category": "백스윙",
+        "topics": [],
+        "tags": [],
+        "summary": "손이 오른어깨에 닿는 높이를 기준으로 백스윙을 멈춥니다.",
+        "points": [
+          "손이 오른어깨에 닿는 높이를 기준으로 백스윙을 멈춥니다.",
+          "오른어깨보다 손을 더 올리는 습관과 비교합니다.",
+          "짧게 멈춘 뒤에도 전환이 자연스러운지 봅니다."
+        ],
+        "moments": [
+          {
+            "s": 0,
+            "label": "오버스윙을 줄이는 오른어깨 기준"
+          }
+        ],
+        "question": "짧게 멈춘 뒤에도 전환이 자연스러운지 봅니다.",
+        "observationPractice": {
+          "action": "손이 오른어깨에 닿는 높이를 기준으로 백스윙을 멈춥니다.",
+          "feel": "오른어깨보다 손을 더 올리는 습관과 비교합니다."
+        },
+        "practicalSummary": {
+          "action": "손이 오른어깨에 닿는 높이를 기준으로 백스윙을 멈춥니다.",
+          "feel": "오른어깨보다 손을 더 올리는 습관과 비교합니다.",
+          "check": "짧게 멈춘 뒤에도 전환이 자연스러운지 봅니다.",
+          "caution": ""
+        },
+        "practiceCaution": "",
+        "connection": "",
+        "evidence": "2026-12-18 원본 제목·설명 기준, 연습 확인 항목은 편집 제안. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.",
+        "addedAt": "2026-12-18",
+        "publishedAt": "2026-12-16",
+        "userClassification": "백스윙",
+        "platform": "youtube",
+        "sourceUrl": "https://www.youtube.com/watch?v=K_jN_ZGSAv8"
+      },
+      "group": "backswing-arm"
+    },
+    {
+      "video": {
+        "id": "CgmQh1i-SNM",
+        "title": "그네처럼 작게 시작하는 스윙",
+        "originalTitle": "힘 빼는 법 그네 태우듯이 #golf #골프 #golftips",
+        "channel": "공맞는순간",
+        "duration": "0:07",
+        "durationSeconds": 7,
+        "presentation": "original",
+        "category": "팔로우",
+        "topics": [],
+        "tags": [],
+        "summary": "그네를 처음부터 세게 밀지 않는 모습을 떠올립니다.",
+        "points": [
+          "그네를 처음부터 세게 밀지 않는 모습을 떠올립니다.",
+          "그네처럼 작게 흔들며 폭을 점차 키웁니다.",
+          "공을 칠 때도 같은 흐름을 유지합니다."
+        ],
+        "moments": [
+          {
+            "s": 0,
+            "label": "그네처럼 작게 시작하는 스윙"
+          }
+        ],
+        "question": "공을 칠 때도 같은 흐름을 유지합니다.",
+        "observationPractice": {
+          "action": "그네를 처음부터 세게 밀지 않는 모습을 떠올립니다.",
+          "feel": "그네처럼 작게 흔들며 폭을 점차 키웁니다."
+        },
+        "practicalSummary": {
+          "action": "그네를 처음부터 세게 밀지 않는 모습을 떠올립니다.",
+          "feel": "그네처럼 작게 흔들며 폭을 점차 키웁니다.",
+          "check": "공을 칠 때도 같은 흐름을 유지합니다.",
+          "caution": ""
+        },
+        "practiceCaution": "",
+        "connection": "",
+        "evidence": "2026-12-18 원본 제목·설명 기준, 연습 확인 항목은 편집 제안 및 공개 한국어 자막 확인. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.",
+        "addedAt": "2026-12-18",
+        "publishedAt": "2026-12-14",
+        "userClassification": "팔로우",
+        "platform": "youtube",
+        "sourceUrl": "https://www.youtube.com/watch?v=CgmQh1i-SNM"
+      },
+      "group": "follow-relax"
+    },
+    {
+      "video": {
+        "id": "pDM1rk9jsk0",
+        "title": "지나친 레깅 비교",
+        "originalTitle": "⭐️ 레깅을 ‘과하게’ 만들면 오히려 스윙이 망가집니다! Excessive Lag vs Accurate Lag ⛳️  #레깅 #임팩트 #비거리늘리기 #노준현프로 #골프노하우",
+        "channel": "골프노하우 [노준현•김하린]",
+        "duration": "0:19",
+        "durationSeconds": 19,
+        "presentation": "original",
+        "category": "다운스윙",
+        "topics": [],
+        "tags": [],
+        "summary": "다운스윙에서 레깅을 과하게 만드는 동작을 다룹니다.",
+        "points": [
+          "다운스윙에서 레깅을 과하게 만드는 동작을 다룹니다.",
+          "손과 헤드 사이 각도가 풀리는 시점을 봅니다.",
+          "각도를 오래 붙들 때 궤도가 어떻게 달라지는지 비교합니다."
+        ],
+        "moments": [
+          {
+            "s": 0,
+            "label": "지나친 레깅 비교"
+          }
+        ],
+        "question": "각도를 오래 붙들 때 궤도가 어떻게 달라지는지 비교합니다.",
+        "observationPractice": {
+          "action": "다운스윙에서 레깅을 과하게 만드는 동작을 다룹니다.",
+          "feel": "손과 헤드 사이 각도가 풀리는 시점을 봅니다."
+        },
+        "practicalSummary": {
+          "action": "다운스윙에서 레깅을 과하게 만드는 동작을 다룹니다.",
+          "feel": "손과 헤드 사이 각도가 풀리는 시점을 봅니다.",
+          "check": "각도를 오래 붙들 때 궤도가 어떻게 달라지는지 비교합니다.",
+          "caution": ""
+        },
+        "practiceCaution": "",
+        "connection": "",
+        "evidence": "2026-12-18 원본 제목·설명 기준, 연습 확인 항목은 편집 제안. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.",
+        "addedAt": "2026-12-18",
+        "publishedAt": "2026-12-11",
+        "userClassification": "다운스윙",
+        "platform": "youtube",
+        "sourceUrl": "https://www.youtube.com/watch?v=pDM1rk9jsk0"
+      },
+      "group": "downswing-path"
+    },
+    {
+      "video": {
+        "id": "HSPp4cYrTsc",
+        "title": "헤드를 가볍게 던지는 감각",
+        "originalTitle": "해드가 가장 가볍고 강하개 던져지는 법! | #골프스윙 #골프연습 #골프레슨 #골프팁 #아이언스윙 #드라이버스윙  #원포인트레슨 #훅교정 #드라이버거리 #스윙교정",
+        "channel": "이건프로 | 123골프",
+        "duration": "2:04",
+        "durationSeconds": 124,
+        "presentation": "original",
+        "category": "임팩트",
+        "topics": [],
+        "tags": [],
+        "summary": "이건 프로가 헤드를 가볍게 던지는 방법을 소개합니다.",
+        "points": [
+          "이건 프로가 헤드를 가볍게 던지는 방법을 소개합니다.",
+          "팔과 헤드가 공을 지나가는 순서를 봅니다.",
+          "그립에 힘을 줄 때와 풀 때의 차이를 비교합니다."
+        ],
+        "moments": [
+          {
+            "s": 0,
+            "label": "헤드를 가볍게 던지는 감각"
+          }
+        ],
+        "question": "그립에 힘을 줄 때와 풀 때의 차이를 비교합니다.",
+        "observationPractice": {
+          "action": "이건 프로가 헤드를 가볍게 던지는 방법을 소개합니다.",
+          "feel": "팔과 헤드가 공을 지나가는 순서를 봅니다."
+        },
+        "practicalSummary": {
+          "action": "이건 프로가 헤드를 가볍게 던지는 방법을 소개합니다.",
+          "feel": "팔과 헤드가 공을 지나가는 순서를 봅니다.",
+          "check": "그립에 힘을 줄 때와 풀 때의 차이를 비교합니다.",
+          "caution": ""
+        },
+        "practiceCaution": "",
+        "connection": "",
+        "evidence": "2026-12-18 원본 제목·설명 기준, 연습 확인 항목은 편집 제안. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.",
+        "addedAt": "2026-12-18",
+        "publishedAt": "2026-11-25",
+        "userClassification": "임팩트",
+        "platform": "youtube",
+        "sourceUrl": "https://www.youtube.com/watch?v=HSPp4cYrTsc"
+      },
+      "group": "impact-release"
+    },
+    {
+      "video": {
+        "id": "AzTxPGxN1u4",
+        "title": "드라이버를 편하게 멀리 보내기",
+        "originalTitle": "드라이버는 '이렇게' 치는게 가장 쉽게 멀리갑니다! | #골프스윙 #골프연습 #골프레슨 #골프팁 #아이언스윙 #드라이버스윙  #원포인트레슨 #훅교정 #드라이버거리 #스윙교정",
+        "channel": "이건프로 | 123골프",
+        "duration": "2:15",
+        "durationSeconds": 135,
+        "presentation": "original",
+        "category": "드라이버",
+        "topics": [],
+        "tags": [],
+        "summary": "이건 프로의 드라이버 비거리 설명입니다.",
+        "points": [
+          "이건 프로의 드라이버 비거리 설명입니다.",
+          "힘을 쓰는 시점과 헤드가 지나가는 구간을 살핍니다.",
+          "같은 리듬으로 반복할 수 있는지 확인합니다."
+        ],
+        "moments": [
+          {
+            "s": 0,
+            "label": "드라이버를 편하게 멀리 보내기"
+          }
+        ],
+        "question": "같은 리듬으로 반복할 수 있는지 확인합니다.",
+        "observationPractice": {
+          "action": "이건 프로의 드라이버 비거리 설명입니다.",
+          "feel": "힘을 쓰는 시점과 헤드가 지나가는 구간을 살핍니다."
+        },
+        "practicalSummary": {
+          "action": "이건 프로의 드라이버 비거리 설명입니다.",
+          "feel": "힘을 쓰는 시점과 헤드가 지나가는 구간을 살핍니다.",
+          "check": "같은 리듬으로 반복할 수 있는지 확인합니다.",
+          "caution": ""
+        },
+        "practiceCaution": "",
+        "connection": "",
+        "evidence": "2026-12-18 원본 제목·설명 기준, 연습 확인 항목은 편집 제안. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.",
+        "addedAt": "2026-12-18",
+        "publishedAt": "2026-11-30",
+        "userClassification": "드라이버",
+        "platform": "youtube",
+        "sourceUrl": "https://www.youtube.com/watch?v=AzTxPGxN1u4"
+      },
+      "group": "impact-release"
+    },
+    {
+      "video": {
+        "id": "9UPqqJtoPxk",
+        "title": "낮은 백스윙 높이 조절",
+        "originalTitle": "골프 백스윙이 낮아지는 이유! 높이 잡는 연습 방법",
+        "channel": "193Golf",
+        "duration": "0:09",
+        "durationSeconds": 9,
+        "presentation": "original",
+        "category": "백스윙",
+        "topics": [],
+        "tags": [],
+        "summary": "팔로만 당기지 않고 허리 높이까지 어깨를 돌립니다.",
+        "points": [
+          "팔로만 당기지 않고 허리 높이까지 어깨를 돌립니다.",
+          "오른발에 무게를 두고 이후 위로 올립니다.",
+          "열 번 리허설한 뒤 실제 샷과 비교합니다."
+        ],
+        "moments": [
+          {
+            "s": 0,
+            "label": "낮은 백스윙 높이 조절"
+          }
+        ],
+        "question": "열 번 리허설한 뒤 실제 샷과 비교합니다.",
+        "observationPractice": {
+          "action": "팔로만 당기지 않고 허리 높이까지 어깨를 돌립니다.",
+          "feel": "오른발에 무게를 두고 이후 위로 올립니다."
+        },
+        "practicalSummary": {
+          "action": "팔로만 당기지 않고 허리 높이까지 어깨를 돌립니다.",
+          "feel": "오른발에 무게를 두고 이후 위로 올립니다.",
+          "check": "열 번 리허설한 뒤 실제 샷과 비교합니다.",
+          "caution": ""
+        },
+        "practiceCaution": "",
+        "connection": "",
+        "evidence": "2026-12-18 원본 제목·설명 기준, 연습 확인 항목은 편집 제안. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.",
+        "addedAt": "2026-12-18",
+        "publishedAt": "2026-12-11",
+        "userClassification": "백스윙",
+        "platform": "youtube",
+        "sourceUrl": "https://www.youtube.com/watch?v=9UPqqJtoPxk"
+      },
+      "group": "backswing-takeaway"
+    },
+    {
+      "video": {
+        "id": "ufrV2fRRFqU",
+        "title": "아이언 다운스윙 시범",
+        "originalTitle": "이 깨달음으로 60만뷰와 1000분을 얻었다 #골프 #아이언 #다운스윙",
+        "channel": "골아이",
+        "duration": "0:08",
+        "durationSeconds": 8,
+        "presentation": "original",
+        "category": "아이언",
+        "topics": [],
+        "tags": [],
+        "summary": "골아이의 짧은 아이언 전환 시범입니다.",
+        "points": [
+          "골아이의 짧은 아이언 전환 시범입니다.",
+          "백스윙 끝에서 클럽이 내려오는 경로를 봅니다.",
+          "공에 접근할 때 손과 헤드 위치를 비교합니다."
+        ],
+        "moments": [
+          {
+            "s": 0,
+            "label": "아이언 다운스윙 시범"
+          }
+        ],
+        "question": "공에 접근할 때 손과 헤드 위치를 비교합니다.",
+        "observationPractice": {
+          "action": "골아이의 짧은 아이언 전환 시범입니다.",
+          "feel": "백스윙 끝에서 클럽이 내려오는 경로를 봅니다."
+        },
+        "practicalSummary": {
+          "action": "골아이의 짧은 아이언 전환 시범입니다.",
+          "feel": "백스윙 끝에서 클럽이 내려오는 경로를 봅니다.",
+          "check": "공에 접근할 때 손과 헤드 위치를 비교합니다.",
+          "caution": ""
+        },
+        "practiceCaution": "",
+        "connection": "",
+        "evidence": "2026-12-18 원본 제목·설명 기준, 연습 확인 항목은 편집 제안. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.",
+        "addedAt": "2026-12-18",
+        "publishedAt": "2026-12-11",
+        "userClassification": "아이언",
+        "platform": "youtube",
+        "sourceUrl": "https://www.youtube.com/watch?v=ufrV2fRRFqU"
+      },
+      "group": "downswing-path"
+    },
+    {
+      "video": {
+        "id": "p21DiawnhLU",
+        "title": "드라이버의 몸과 팔 순서",
+        "originalTitle": "골프를 오래 쳐도 실력이 늘지 않는 다면 결정적인 차이는 따로 있습니다 |골프레슨 | 드라이버레슨 | 골프초보",
+        "channel": "박주찬프로",
+        "duration": "9:07",
+        "durationSeconds": 547,
+        "presentation": "original",
+        "category": "드라이버",
+        "topics": [],
+        "tags": [],
+        "summary": "몸이 먼저 움직이고 팔이 따라가는 리듬을 익힙니다.",
+        "points": [
+          "몸이 먼저 움직이고 팔이 따라가는 리듬을 익힙니다.",
+          "왼팔을 가슴 앞에 가볍게 붙여 공간을 만듭니다.",
+          "하프스윙에서 낮게 풀리는지 확인합니다."
+        ],
+        "moments": [
+          {
+            "s": 91,
+            "label": "드라이버 리듬"
+          },
+          {
+            "s": 120,
+            "label": "몸 다음 팔"
+          },
+          {
+            "s": 181,
+            "label": "왼팔 연결"
+          },
+          {
+            "s": 421,
+            "label": "하프스윙"
+          }
+        ],
+        "question": "하프스윙에서 낮게 풀리는지 확인합니다.",
+        "observationPractice": {
+          "action": "몸이 먼저 움직이고 팔이 따라가는 리듬을 익힙니다.",
+          "feel": "왼팔을 가슴 앞에 가볍게 붙여 공간을 만듭니다."
+        },
+        "practicalSummary": {
+          "action": "몸이 먼저 움직이고 팔이 따라가는 리듬을 익힙니다.",
+          "feel": "왼팔을 가슴 앞에 가볍게 붙여 공간을 만듭니다.",
+          "check": "하프스윙에서 낮게 풀리는지 확인합니다.",
+          "caution": ""
+        },
+        "practiceCaution": "",
+        "connection": "",
+        "evidence": "2026-12-18 원본 제목·설명 기준, 연습 확인 항목은 편집 제안 및 공개 한국어 자막 확인. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.",
+        "addedAt": "2026-12-18",
+        "publishedAt": "2026-12-08",
+        "userClassification": "드라이버",
+        "platform": "youtube",
+        "sourceUrl": "https://www.youtube.com/watch?v=p21DiawnhLU"
+      },
+      "group": "downswing-tempo"
+    },
+    {
+      "video": {
+        "id": "3z1o3SN6SGE",
+        "title": "백스윙 크기 줄이기",
+        "originalTitle": "백스윙 짧게 하면 대박입니다 #골프레슨",
+        "channel": "스윙닥터김남기프로",
+        "duration": "0:55",
+        "durationSeconds": 55,
+        "presentation": "original",
+        "category": "백스윙",
+        "topics": [],
+        "tags": [],
+        "summary": "김남기 프로가 짧은 백스윙을 설명합니다.",
+        "points": [
+          "김남기 프로가 짧은 백스윙을 설명합니다.",
+          "평소보다 작은 폭으로 백스윙을 올려 봅니다.",
+          "짧아진 탑에서 전환이 급해지는지 살핍니다."
+        ],
+        "moments": [
+          {
+            "s": 0,
+            "label": "백스윙 크기 줄이기"
+          }
+        ],
+        "question": "짧아진 탑에서 전환이 급해지는지 살핍니다.",
+        "observationPractice": {
+          "action": "김남기 프로가 짧은 백스윙을 설명합니다.",
+          "feel": "평소보다 작은 폭으로 백스윙을 올려 봅니다."
+        },
+        "practicalSummary": {
+          "action": "김남기 프로가 짧은 백스윙을 설명합니다.",
+          "feel": "평소보다 작은 폭으로 백스윙을 올려 봅니다.",
+          "check": "짧아진 탑에서 전환이 급해지는지 살핍니다.",
+          "caution": ""
+        },
+        "practiceCaution": "",
+        "connection": "",
+        "evidence": "2026-12-18 원본 제목·설명 기준, 연습 확인 항목은 편집 제안. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.",
+        "addedAt": "2026-12-18",
+        "publishedAt": "2026-12-14",
+        "userClassification": "백스윙",
+        "platform": "youtube",
+        "sourceUrl": "https://www.youtube.com/watch?v=3z1o3SN6SGE"
+      },
+      "group": "backswing-arm"
+    },
+    {
+      "video": {
+        "id": "FdQaiagtmKA",
+        "title": "팔로 때리기와 몸으로 휘두르기",
+        "originalTitle": "200m 에서 260m 만들어드린 방법!?",
+        "channel": "무난한골프",
+        "duration": "2:11",
+        "durationSeconds": 131,
+        "presentation": "original",
+        "category": "팔로우",
+        "topics": [],
+        "tags": [],
+        "summary": "팔을 접었다 펴며 직접 공을 맞추는 동작을 비교합니다.",
+        "points": [
+          "팔을 접었다 펴며 직접 공을 맞추는 동작을 비교합니다.",
+          "손목 힘을 풀고 몸으로 연습 스윙을 합니다.",
+          "팔을 쓸 때와 몸을 돌릴 때 바람 소리를 비교합니다."
+        ],
+        "moments": [
+          {
+            "s": 30,
+            "label": "공을 직접 맞추려는 동작"
+          },
+          {
+            "s": 91,
+            "label": "팔과 몸 비교"
+          },
+          {
+            "s": 120,
+            "label": "바람 소리"
+          }
+        ],
+        "question": "팔을 쓸 때와 몸을 돌릴 때 바람 소리를 비교합니다.",
+        "observationPractice": {
+          "action": "팔을 접었다 펴며 직접 공을 맞추는 동작을 비교합니다.",
+          "feel": "손목 힘을 풀고 몸으로 연습 스윙을 합니다."
+        },
+        "practicalSummary": {
+          "action": "팔을 접었다 펴며 직접 공을 맞추는 동작을 비교합니다.",
+          "feel": "손목 힘을 풀고 몸으로 연습 스윙을 합니다.",
+          "check": "팔을 쓸 때와 몸을 돌릴 때 바람 소리를 비교합니다.",
+          "caution": ""
+        },
+        "practiceCaution": "",
+        "connection": "",
+        "evidence": "2026-12-18 원본 제목·설명 기준, 연습 확인 항목은 편집 제안 및 공개 한국어 자막 확인. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.",
+        "addedAt": "2026-12-18",
+        "publishedAt": "2026-08-03",
+        "userClassification": "팔로우",
+        "platform": "youtube",
+        "sourceUrl": "https://www.youtube.com/watch?v=FdQaiagtmKA"
+      },
+      "group": "follow-relax"
+    },
+    {
+      "video": {
+        "id": "OfR8GXnzQ5E",
+        "title": "아이언 다운블로",
+        "originalTitle": "아이언 다운블로우 치는 방법 #골프레슨",
+        "channel": "김세연프로 - 비케이골프",
+        "duration": "1:02",
+        "durationSeconds": 62,
+        "presentation": "original",
+        "category": "아이언",
+        "topics": [],
+        "tags": [],
+        "summary": "김세연 프로의 아이언 다운블로 설명입니다.",
+        "points": [
+          "김세연 프로의 아이언 다운블로 설명입니다.",
+          "헤드가 내려오며 공을 만나는 구간을 봅니다.",
+          "공과 스윙 최저점의 위치를 비교합니다."
+        ],
+        "moments": [
+          {
+            "s": 0,
+            "label": "아이언 다운블로"
+          }
+        ],
+        "question": "공과 스윙 최저점의 위치를 비교합니다.",
+        "observationPractice": {
+          "action": "김세연 프로의 아이언 다운블로 설명입니다.",
+          "feel": "헤드가 내려오며 공을 만나는 구간을 봅니다."
+        },
+        "practicalSummary": {
+          "action": "김세연 프로의 아이언 다운블로 설명입니다.",
+          "feel": "헤드가 내려오며 공을 만나는 구간을 봅니다.",
+          "check": "공과 스윙 최저점의 위치를 비교합니다.",
+          "caution": ""
+        },
+        "practiceCaution": "",
+        "connection": "",
+        "evidence": "2026-12-18 원본 제목·설명 기준, 연습 확인 항목은 편집 제안. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.",
+        "addedAt": "2026-12-18",
+        "publishedAt": "2026-12-05",
+        "userClassification": "아이언",
+        "platform": "youtube",
+        "sourceUrl": "https://www.youtube.com/watch?v=OfR8GXnzQ5E"
+      },
+      "group": "impact-contact"
+    },
+    {
+      "video": {
+        "id": "fFpKXHA62CA",
+        "title": "어깨에서 어깨까지 단계별 연습",
+        "originalTitle": "이 연습을 진작 알았더라면.. 가장 빠르게 실력이 좋아지는 단계별 연습방법 입니다 |골프초보 |골프레슨",
+        "channel": "박주찬프로",
+        "duration": "11:31",
+        "durationSeconds": 691,
+        "presentation": "original",
+        "category": "아이언",
+        "topics": [],
+        "tags": [],
+        "summary": "발을 모으고 힘을 10%만 써서 헤드 무게를 느낍니다.",
+        "points": [
+          "발을 모으고 힘을 10%만 써서 헤드 무게를 느낍니다.",
+          "어깨에서 반대 어깨까지 흔들고 왼발 디딤을 더합니다.",
+          "힘을 늘려도 척추각과 리듬을 유지하는지 봅니다."
+        ],
+        "moments": [
+          {
+            "s": 61,
+            "label": "10%의 힘"
+          },
+          {
+            "s": 181,
+            "label": "어깨에서 어깨"
+          },
+          {
+            "s": 301,
+            "label": "왼발 디딤"
+          },
+          {
+            "s": 450,
+            "label": "7번 아이언"
+          },
+          {
+            "s": 630,
+            "label": "리듬 유지"
+          }
+        ],
+        "question": "힘을 늘려도 척추각과 리듬을 유지하는지 봅니다.",
+        "observationPractice": {
+          "action": "발을 모으고 힘을 10%만 써서 헤드 무게를 느낍니다.",
+          "feel": "어깨에서 반대 어깨까지 흔들고 왼발 디딤을 더합니다."
+        },
+        "practicalSummary": {
+          "action": "발을 모으고 힘을 10%만 써서 헤드 무게를 느낍니다.",
+          "feel": "어깨에서 반대 어깨까지 흔들고 왼발 디딤을 더합니다.",
+          "check": "힘을 늘려도 척추각과 리듬을 유지하는지 봅니다.",
+          "caution": ""
+        },
+        "practiceCaution": "",
+        "connection": "",
+        "evidence": "2026-12-18 원본 제목·설명 기준, 연습 확인 항목은 편집 제안 및 공개 한국어 자막 확인. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.",
+        "addedAt": "2026-12-18",
+        "publishedAt": "2026-12-14",
+        "userClassification": "아이언",
+        "platform": "youtube",
+        "sourceUrl": "https://www.youtube.com/watch?v=fFpKXHA62CA"
+      },
+      "group": "downswing-shift"
+    },
+    {
+      "video": {
+        "id": "lYoXrmoQkJM",
+        "title": "아이언과 드라이버 던지는 방향",
+        "originalTitle": "아이언과 드라이버의 던지는 방향은? #골프 #골프스윙 #골프레슨 #골프팁 #golf #golfswing #golflesson #golftips",
+        "channel": "툭스장인 정용훈",
+        "duration": "0:08",
+        "durationSeconds": 8,
+        "presentation": "original",
+        "category": "임팩트",
+        "topics": [],
+        "tags": [],
+        "summary": "아이언은 아래로 던지는 감각을 씁니다.",
+        "points": [
+          "아이언은 아래로 던지는 감각을 씁니다.",
+          "드라이버는 옆으로 던지는 감각과 대비합니다.",
+          "클럽을 바꿔 두 방향을 구분해 봅니다."
+        ],
+        "moments": [
+          {
+            "s": 0,
+            "label": "아이언과 드라이버 던지는 방향"
+          }
+        ],
+        "question": "클럽을 바꿔 두 방향을 구분해 봅니다.",
+        "observationPractice": {
+          "action": "아이언은 아래로 던지는 감각을 씁니다.",
+          "feel": "드라이버는 옆으로 던지는 감각과 대비합니다."
+        },
+        "practicalSummary": {
+          "action": "아이언은 아래로 던지는 감각을 씁니다.",
+          "feel": "드라이버는 옆으로 던지는 감각과 대비합니다.",
+          "check": "클럽을 바꿔 두 방향을 구분해 봅니다.",
+          "caution": ""
+        },
+        "practiceCaution": "",
+        "connection": "",
+        "evidence": "2026-12-18 원본 제목·설명 기준, 연습 확인 항목은 편집 제안. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.",
+        "addedAt": "2026-12-18",
+        "publishedAt": "2026-12-13",
+        "userClassification": "임팩트",
+        "platform": "youtube",
+        "sourceUrl": "https://www.youtube.com/watch?v=lYoXrmoQkJM"
+      },
+      "group": "impact-release"
+    },
+    {
+      "video": {
+        "id": "lBfvLFQ_aNM",
+        "title": "삼각형을 유지하는 임팩트",
+        "originalTitle": "삼각형이 유지되면 임팩트가 좋아집니다 #골프레슨",
+        "channel": "김세연프로 - 비케이골프",
+        "duration": "1:11",
+        "durationSeconds": 71,
+        "presentation": "original",
+        "category": "임팩트",
+        "topics": [],
+        "tags": [],
+        "summary": "김세연 프로가 임팩트와 삼각형의 관계를 설명합니다.",
+        "points": [
+          "김세연 프로가 임팩트와 삼각형의 관계를 설명합니다.",
+          "어드레스에서 양팔이 만드는 삼각형을 살핍니다.",
+          "공을 지나면서 모양이 무너지는지 비교합니다."
+        ],
+        "moments": [
+          {
+            "s": 0,
+            "label": "삼각형을 유지하는 임팩트"
+          }
+        ],
+        "question": "공을 지나면서 모양이 무너지는지 비교합니다.",
+        "observationPractice": {
+          "action": "김세연 프로가 임팩트와 삼각형의 관계를 설명합니다.",
+          "feel": "어드레스에서 양팔이 만드는 삼각형을 살핍니다."
+        },
+        "practicalSummary": {
+          "action": "김세연 프로가 임팩트와 삼각형의 관계를 설명합니다.",
+          "feel": "어드레스에서 양팔이 만드는 삼각형을 살핍니다.",
+          "check": "공을 지나면서 모양이 무너지는지 비교합니다.",
+          "caution": ""
+        },
+        "practiceCaution": "",
+        "connection": "",
+        "evidence": "2026-12-18 원본 제목·설명 기준, 연습 확인 항목은 편집 제안. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.",
+        "addedAt": "2026-12-18",
+        "publishedAt": "2026-11-10",
+        "userClassification": "임팩트",
+        "platform": "youtube",
+        "sourceUrl": "https://www.youtube.com/watch?v=lBfvLFQ_aNM"
+      },
+      "group": "impact-contact"
+    },
+    {
+      "video": {
+        "id": "F6TlRcTiEUE",
+        "title": "드라이버 손목 레깅",
+        "originalTitle": "손목 레깅으로 드라이버 비거리 업! #골프레슨",
+        "channel": "김세연프로 - 비케이골프",
+        "duration": "1:06",
+        "durationSeconds": 66,
+        "presentation": "original",
+        "category": "드라이버",
+        "topics": [],
+        "tags": [],
+        "summary": "드라이버 비거리와 손목 레깅을 다룹니다.",
+        "points": [
+          "드라이버 비거리와 손목 레깅을 다룹니다.",
+          "전환 때 손목과 샤프트 사이 각도를 봅니다.",
+          "헤드가 풀리는 시점까지 이어서 확인합니다."
+        ],
+        "moments": [
+          {
+            "s": 0,
+            "label": "드라이버 손목 레깅"
+          }
+        ],
+        "question": "헤드가 풀리는 시점까지 이어서 확인합니다.",
+        "observationPractice": {
+          "action": "드라이버 비거리와 손목 레깅을 다룹니다.",
+          "feel": "전환 때 손목과 샤프트 사이 각도를 봅니다."
+        },
+        "practicalSummary": {
+          "action": "드라이버 비거리와 손목 레깅을 다룹니다.",
+          "feel": "전환 때 손목과 샤프트 사이 각도를 봅니다.",
+          "check": "헤드가 풀리는 시점까지 이어서 확인합니다.",
+          "caution": ""
+        },
+        "practiceCaution": "",
+        "connection": "",
+        "evidence": "2026-12-18 원본 제목·설명 기준, 연습 확인 항목은 편집 제안. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.",
+        "addedAt": "2026-12-18",
+        "publishedAt": "2026-12-12",
+        "userClassification": "드라이버",
+        "platform": "youtube",
+        "sourceUrl": "https://www.youtube.com/watch?v=F6TlRcTiEUE"
+      },
+      "group": "downswing-path"
+    },
+    {
+      "video": {
+        "id": "wL5CAJXkRaM",
+        "title": "클럽 페이스 방향 비교",
+        "originalTitle": "FIX your CLUBFACAE",
+        "channel": "Tom Fearon Golf Coaching",
+        "duration": "0:13",
+        "durationSeconds": 13,
+        "presentation": "original",
+        "category": "임팩트",
+        "topics": [],
+        "tags": [],
+        "summary": "톰 피어런의 클럽 페이스 교정 시범입니다.",
+        "points": [
+          "톰 피어런의 클럽 페이스 교정 시범입니다.",
+          "두 예시에서 페이스가 향하는 방향을 비교합니다.",
+          "내 스윙이 어느 예시에 가까운지 살핍니다."
+        ],
+        "moments": [
+          {
+            "s": 0,
+            "label": "클럽 페이스 방향 비교"
+          }
+        ],
+        "question": "내 스윙이 어느 예시에 가까운지 살핍니다.",
+        "observationPractice": {
+          "action": "톰 피어런의 클럽 페이스 교정 시범입니다.",
+          "feel": "두 예시에서 페이스가 향하는 방향을 비교합니다."
+        },
+        "practicalSummary": {
+          "action": "톰 피어런의 클럽 페이스 교정 시범입니다.",
+          "feel": "두 예시에서 페이스가 향하는 방향을 비교합니다.",
+          "check": "내 스윙이 어느 예시에 가까운지 살핍니다.",
+          "caution": ""
+        },
+        "practiceCaution": "",
+        "connection": "",
+        "evidence": "2026-12-18 원본 제목·설명 기준, 연습 확인 항목은 편집 제안. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.",
+        "addedAt": "2026-12-18",
+        "publishedAt": "2026-12-12",
+        "userClassification": "임팩트",
+        "platform": "youtube",
+        "sourceUrl": "https://www.youtube.com/watch?v=wL5CAJXkRaM"
+      },
+      "group": "impact-face"
+    },
+    {
+      "video": {
+        "id": "2uwQmJ6AmrA",
+        "title": "아이언 다운스윙과 머리 위치",
+        "originalTitle": "1년전 호주 코치가 알려준 최고의 레슨 #골프 #아이언 #다운스윙 #머리고정",
+        "channel": "골아이",
+        "duration": "0:07",
+        "durationSeconds": 7,
+        "presentation": "original",
+        "category": "아이언",
+        "topics": [],
+        "tags": [],
+        "summary": "아이언을 내려올 때 머리 위치에 주목합니다.",
+        "points": [
+          "아이언을 내려올 때 머리 위치에 주목합니다.",
+          "어드레스와 다운스윙에서 기준점을 비교합니다.",
+          "회전 중 머리가 어느 쪽으로 움직이는지 봅니다."
+        ],
+        "moments": [
+          {
+            "s": 0,
+            "label": "아이언 다운스윙과 머리 위치"
+          }
+        ],
+        "question": "회전 중 머리가 어느 쪽으로 움직이는지 봅니다.",
+        "observationPractice": {
+          "action": "아이언을 내려올 때 머리 위치에 주목합니다.",
+          "feel": "어드레스와 다운스윙에서 기준점을 비교합니다."
+        },
+        "practicalSummary": {
+          "action": "아이언을 내려올 때 머리 위치에 주목합니다.",
+          "feel": "어드레스와 다운스윙에서 기준점을 비교합니다.",
+          "check": "회전 중 머리가 어느 쪽으로 움직이는지 봅니다.",
+          "caution": ""
+        },
+        "practiceCaution": "",
+        "connection": "",
+        "evidence": "2026-12-18 원본 제목·설명 기준, 연습 확인 항목은 편집 제안. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.",
+        "addedAt": "2026-12-18",
+        "publishedAt": "2026-12-12",
+        "userClassification": "아이언",
+        "platform": "youtube",
+        "sourceUrl": "https://www.youtube.com/watch?v=2uwQmJ6AmrA"
+      },
+      "group": "downswing-path"
+    },
+    {
+      "video": {
+        "id": "ooQ2yshhqSA",
+        "title": "반동으로 만드는 스냅",
+        "originalTitle": "진짜스냅과 가짜스냅의 차이점은? #골프 #골프스윙#골프레슨 #골프팁 #golf #golfswing #golflesson #golftips",
+        "channel": "툭스장인 정용훈",
+        "duration": "0:15",
+        "durationSeconds": 15,
+        "presentation": "original",
+        "category": "임팩트",
+        "topics": [],
+        "tags": [],
+        "summary": "힘으로 휘두르는 채찍과 반동으로 튀는 채찍을 비교합니다.",
+        "points": [
+          "힘으로 휘두르는 채찍과 반동으로 튀는 채찍을 비교합니다.",
+          "손목에 힘을 덜 주고 반동을 느껴 봅니다.",
+          "반동을 쓸 때 헤드가 튀어나가는 시점을 비교합니다."
+        ],
+        "moments": [
+          {
+            "s": 0,
+            "label": "반동으로 만드는 스냅"
+          }
+        ],
+        "question": "반동을 쓸 때 헤드가 튀어나가는 시점을 비교합니다.",
+        "observationPractice": {
+          "action": "힘으로 휘두르는 채찍과 반동으로 튀는 채찍을 비교합니다.",
+          "feel": "손목에 힘을 덜 주고 반동을 느껴 봅니다."
+        },
+        "practicalSummary": {
+          "action": "힘으로 휘두르는 채찍과 반동으로 튀는 채찍을 비교합니다.",
+          "feel": "손목에 힘을 덜 주고 반동을 느껴 봅니다.",
+          "check": "반동을 쓸 때 헤드가 튀어나가는 시점을 비교합니다.",
+          "caution": ""
+        },
+        "practiceCaution": "",
+        "connection": "",
+        "evidence": "2026-12-18 원본 제목·설명 기준, 연습 확인 항목은 편집 제안. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.",
+        "addedAt": "2026-12-18",
+        "publishedAt": "2026-11-22",
+        "userClassification": "임팩트",
+        "platform": "youtube",
+        "sourceUrl": "https://www.youtube.com/watch?v=ooQ2yshhqSA"
+      },
+      "group": "impact-release"
+    },
+    {
+      "video": {
+        "id": "hd9RdzHcJTA",
+        "title": "힘을 빼고 툭툭 이어 가기",
+        "originalTitle": "결국, 힘 빼고 툭툭이 오래갑니다! #골프 #골프스윙 #골프레슨 #골프팁 #golf #golfswing #golflesson #golftips",
+        "channel": "툭스장인 정용훈",
+        "duration": "0:09",
+        "durationSeconds": 9,
+        "presentation": "original",
+        "category": "팔로우",
+        "topics": [],
+        "tags": [],
+        "summary": "공을 강하게 맞히려고 팔에 주는 힘을 덜어냅니다.",
+        "points": [
+          "공을 강하게 맞히려고 팔에 주는 힘을 덜어냅니다.",
+          "짧고 부드러운 툭툭 스윙을 반복합니다.",
+          "여러 번 쳐도 리듬이 같은지 확인합니다."
+        ],
+        "moments": [
+          {
+            "s": 0,
+            "label": "힘을 빼고 툭툭 이어 가기"
+          }
+        ],
+        "question": "여러 번 쳐도 리듬이 같은지 확인합니다.",
+        "observationPractice": {
+          "action": "공을 강하게 맞히려고 팔에 주는 힘을 덜어냅니다.",
+          "feel": "짧고 부드러운 툭툭 스윙을 반복합니다."
+        },
+        "practicalSummary": {
+          "action": "공을 강하게 맞히려고 팔에 주는 힘을 덜어냅니다.",
+          "feel": "짧고 부드러운 툭툭 스윙을 반복합니다.",
+          "check": "여러 번 쳐도 리듬이 같은지 확인합니다.",
+          "caution": ""
+        },
+        "practiceCaution": "",
+        "connection": "",
+        "evidence": "2026-12-18 원본 제목·설명 기준, 연습 확인 항목은 편집 제안. 음악·홍보 문구는 요약 근거에서 제외. 전체 연속 시청을 뜻하지 않습니다. 미디어 다운로드·이미지 추출 없음.",
+        "addedAt": "2026-12-18",
+        "publishedAt": "2026-11-27",
+        "userClassification": "팔로우",
+        "platform": "youtube",
+        "sourceUrl": "https://www.youtube.com/watch?v=hd9RdzHcJTA"
+      },
+      "group": "follow-relax"
+    }
+  ],
+  "reviews": {
+    "NR34HF28IUs": {
+      "value": "unknown",
+      "reason": "일반 스윙 설명으로 적용 클럽을 확정하지 않습니다.",
+      "reviewedAt": "2026-12-18"
+    },
+    "5DhV3U7TdBM": {
+      "value": "unknown",
+      "reason": "일반 스윙 설명으로 적용 클럽을 확정하지 않습니다.",
+      "reviewedAt": "2026-12-18"
+    },
+    "SyDbf_fFcas": {
+      "value": "driver",
+      "reason": "사용자 분류 또는 원본 제목·화면 문구·시범에서 클럽 문맥을 확인했습니다.",
+      "reviewedAt": "2026-12-18"
+    },
+    "K_jN_ZGSAv8": {
+      "value": "unknown",
+      "reason": "일반 스윙 설명으로 적용 클럽을 확정하지 않습니다.",
+      "reviewedAt": "2026-12-18"
+    },
+    "CgmQh1i-SNM": {
+      "value": "unknown",
+      "reason": "일반 스윙 설명으로 적용 클럽을 확정하지 않습니다.",
+      "reviewedAt": "2026-12-18"
+    },
+    "pDM1rk9jsk0": {
+      "value": "unknown",
+      "reason": "일반 스윙 설명으로 적용 클럽을 확정하지 않습니다.",
+      "reviewedAt": "2026-12-18"
+    },
+    "HSPp4cYrTsc": {
+      "value": "unknown",
+      "reason": "일반 스윙 설명으로 적용 클럽을 확정하지 않습니다.",
+      "reviewedAt": "2026-12-18"
+    },
+    "AzTxPGxN1u4": {
+      "value": "driver",
+      "reason": "사용자 분류 또는 원본 제목·화면 문구·시범에서 클럽 문맥을 확인했습니다.",
+      "reviewedAt": "2026-12-18"
+    },
+    "9UPqqJtoPxk": {
+      "value": "unknown",
+      "reason": "일반 스윙 설명으로 적용 클럽을 확정하지 않습니다.",
+      "reviewedAt": "2026-12-18"
+    },
+    "ufrV2fRRFqU": {
+      "value": "iron",
+      "reason": "사용자 분류 또는 원본 제목·화면 문구·시범에서 클럽 문맥을 확인했습니다.",
+      "reviewedAt": "2026-12-18"
+    },
+    "p21DiawnhLU": {
+      "value": "driver",
+      "reason": "사용자 분류 또는 원본 제목·화면 문구·시범에서 클럽 문맥을 확인했습니다.",
+      "reviewedAt": "2026-12-18"
+    },
+    "3z1o3SN6SGE": {
+      "value": "unknown",
+      "reason": "일반 스윙 설명으로 적용 클럽을 확정하지 않습니다.",
+      "reviewedAt": "2026-12-18"
+    },
+    "FdQaiagtmKA": {
+      "value": "unknown",
+      "reason": "일반 스윙 설명으로 적용 클럽을 확정하지 않습니다.",
+      "reviewedAt": "2026-12-18"
+    },
+    "OfR8GXnzQ5E": {
+      "value": "iron",
+      "reason": "사용자 분류 또는 원본 제목·화면 문구·시범에서 클럽 문맥을 확인했습니다.",
+      "reviewedAt": "2026-12-18"
+    },
+    "fFpKXHA62CA": {
+      "value": "iron",
+      "reason": "사용자 분류 또는 원본 제목·화면 문구·시범에서 클럽 문맥을 확인했습니다.",
+      "reviewedAt": "2026-12-18"
+    },
+    "lYoXrmoQkJM": {
+      "value": "both",
+      "reason": "원본 제목과 설명에 드라이버·아이언이 명시됩니다.",
+      "reviewedAt": "2026-12-18"
+    },
+    "lBfvLFQ_aNM": {
+      "value": "unknown",
+      "reason": "일반 스윙 설명으로 적용 클럽을 확정하지 않습니다.",
+      "reviewedAt": "2026-12-18"
+    },
+    "F6TlRcTiEUE": {
+      "value": "driver",
+      "reason": "사용자 분류 또는 원본 제목·화면 문구·시범에서 클럽 문맥을 확인했습니다.",
+      "reviewedAt": "2026-12-18"
+    },
+    "wL5CAJXkRaM": {
+      "value": "unknown",
+      "reason": "일반 스윙 설명으로 적용 클럽을 확정하지 않습니다.",
+      "reviewedAt": "2026-12-18"
+    },
+    "2uwQmJ6AmrA": {
+      "value": "iron",
+      "reason": "사용자 분류 또는 원본 제목·화면 문구·시범에서 클럽 문맥을 확인했습니다.",
+      "reviewedAt": "2026-12-18"
+    },
+    "ooQ2yshhqSA": {
+      "value": "unknown",
+      "reason": "일반 스윙 설명으로 적용 클럽을 확정하지 않습니다.",
+      "reviewedAt": "2026-12-18"
+    },
+    "hd9RdzHcJTA": {
+      "value": "unknown",
+      "reason": "일반 스윙 설명으로 적용 클럽을 확정하지 않습니다.",
+      "reviewedAt": "2026-12-18"
+    }
+  },
+  "messages": {
+    "NR34HF28IUs": {
+      "text": "남프로가 헤드 가속을 위한 양손의 두 가지 원리를 설명합니다.",
+      "kind": "observation",
+      "moments": [
+        {
+          "s": 0,
+          "label": "헤드 가속의 두 가지 조건"
+        }
+      ],
+      "reviewedAt": "2026-12-18"
+    },
+    "5DhV3U7TdBM": {
+      "text": "헤드를 낮고 길게 빼면서 백스윙을 시작합니다.",
+      "kind": "observation",
+      "moments": [
+        {
+          "s": 0,
+          "label": "낮고 길게 시작해 공 쪽으로 던지기"
+        }
+      ],
+      "reviewedAt": "2026-12-18"
+    },
+    "SyDbf_fFcas": {
+      "text": "볼 스피드 100을 넘겼다고 소개한 드라이버 샷입니다.",
+      "kind": "observation",
+      "moments": [
+        {
+          "s": 0,
+          "label": "드라이버 고속 샷 시범"
+        }
+      ],
+      "reviewedAt": "2026-12-18"
+    },
+    "K_jN_ZGSAv8": {
+      "text": "손이 오른어깨에 닿는 높이를 기준으로 백스윙을 멈춥니다.",
+      "kind": "observation",
+      "moments": [
+        {
+          "s": 0,
+          "label": "오버스윙을 줄이는 오른어깨 기준"
+        }
+      ],
+      "reviewedAt": "2026-12-18"
+    },
+    "CgmQh1i-SNM": {
+      "text": "그네를 처음부터 세게 밀지 않는 모습을 떠올립니다.",
+      "kind": "observation",
+      "moments": [
+        {
+          "s": 0,
+          "label": "그네처럼 작게 시작하는 스윙"
+        }
+      ],
+      "reviewedAt": "2026-12-18"
+    },
+    "pDM1rk9jsk0": {
+      "text": "다운스윙에서 레깅을 과하게 만드는 동작을 다룹니다.",
+      "kind": "observation",
+      "moments": [
+        {
+          "s": 0,
+          "label": "지나친 레깅 비교"
+        }
+      ],
+      "reviewedAt": "2026-12-18"
+    },
+    "HSPp4cYrTsc": {
+      "text": "이건 프로가 헤드를 가볍게 던지는 방법을 소개합니다.",
+      "kind": "observation",
+      "moments": [
+        {
+          "s": 0,
+          "label": "헤드를 가볍게 던지는 감각"
+        }
+      ],
+      "reviewedAt": "2026-12-18"
+    },
+    "AzTxPGxN1u4": {
+      "text": "이건 프로의 드라이버 비거리 설명입니다.",
+      "kind": "observation",
+      "moments": [
+        {
+          "s": 0,
+          "label": "드라이버를 편하게 멀리 보내기"
+        }
+      ],
+      "reviewedAt": "2026-12-18"
+    },
+    "9UPqqJtoPxk": {
+      "text": "팔로만 당기지 않고 허리 높이까지 어깨를 돌립니다.",
+      "kind": "observation",
+      "moments": [
+        {
+          "s": 0,
+          "label": "낮은 백스윙 높이 조절"
+        }
+      ],
+      "reviewedAt": "2026-12-18"
+    },
+    "ufrV2fRRFqU": {
+      "text": "골아이의 짧은 아이언 전환 시범입니다.",
+      "kind": "observation",
+      "moments": [
+        {
+          "s": 0,
+          "label": "아이언 다운스윙 시범"
+        }
+      ],
+      "reviewedAt": "2026-12-18"
+    },
+    "p21DiawnhLU": {
+      "text": "몸이 먼저 움직이고 팔이 따라가는 리듬을 익힙니다.",
+      "kind": "observation",
+      "moments": [
+        {
+          "s": 91,
+          "label": "드라이버 리듬"
+        },
+        {
+          "s": 120,
+          "label": "몸 다음 팔"
+        },
+        {
+          "s": 181,
+          "label": "왼팔 연결"
+        },
+        {
+          "s": 421,
+          "label": "하프스윙"
+        }
+      ],
+      "reviewedAt": "2026-12-18"
+    },
+    "3z1o3SN6SGE": {
+      "text": "김남기 프로가 짧은 백스윙을 설명합니다.",
+      "kind": "observation",
+      "moments": [
+        {
+          "s": 0,
+          "label": "백스윙 크기 줄이기"
+        }
+      ],
+      "reviewedAt": "2026-12-18"
+    },
+    "FdQaiagtmKA": {
+      "text": "팔을 접었다 펴며 직접 공을 맞추는 동작을 비교합니다.",
+      "kind": "observation",
+      "moments": [
+        {
+          "s": 30,
+          "label": "공을 직접 맞추려는 동작"
+        },
+        {
+          "s": 91,
+          "label": "팔과 몸 비교"
+        },
+        {
+          "s": 120,
+          "label": "바람 소리"
+        }
+      ],
+      "reviewedAt": "2026-12-18"
+    },
+    "OfR8GXnzQ5E": {
+      "text": "김세연 프로의 아이언 다운블로 설명입니다.",
+      "kind": "observation",
+      "moments": [
+        {
+          "s": 0,
+          "label": "아이언 다운블로"
+        }
+      ],
+      "reviewedAt": "2026-12-18"
+    },
+    "fFpKXHA62CA": {
+      "text": "발을 모으고 힘을 10%만 써서 헤드 무게를 느낍니다.",
+      "kind": "observation",
+      "moments": [
+        {
+          "s": 61,
+          "label": "10%의 힘"
+        },
+        {
+          "s": 181,
+          "label": "어깨에서 어깨"
+        },
+        {
+          "s": 301,
+          "label": "왼발 디딤"
+        },
+        {
+          "s": 450,
+          "label": "7번 아이언"
+        },
+        {
+          "s": 630,
+          "label": "리듬 유지"
+        }
+      ],
+      "reviewedAt": "2026-12-18"
+    },
+    "lYoXrmoQkJM": {
+      "text": "아이언은 아래로 던지는 감각을 씁니다.",
+      "kind": "observation",
+      "moments": [
+        {
+          "s": 0,
+          "label": "아이언과 드라이버 던지는 방향"
+        }
+      ],
+      "reviewedAt": "2026-12-18"
+    },
+    "lBfvLFQ_aNM": {
+      "text": "김세연 프로가 임팩트와 삼각형의 관계를 설명합니다.",
+      "kind": "observation",
+      "moments": [
+        {
+          "s": 0,
+          "label": "삼각형을 유지하는 임팩트"
+        }
+      ],
+      "reviewedAt": "2026-12-18"
+    },
+    "F6TlRcTiEUE": {
+      "text": "드라이버 비거리와 손목 레깅을 다룹니다.",
+      "kind": "observation",
+      "moments": [
+        {
+          "s": 0,
+          "label": "드라이버 손목 레깅"
+        }
+      ],
+      "reviewedAt": "2026-12-18"
+    },
+    "wL5CAJXkRaM": {
+      "text": "톰 피어런의 클럽 페이스 교정 시범입니다.",
+      "kind": "observation",
+      "moments": [
+        {
+          "s": 0,
+          "label": "클럽 페이스 방향 비교"
+        }
+      ],
+      "reviewedAt": "2026-12-18"
+    },
+    "2uwQmJ6AmrA": {
+      "text": "아이언을 내려올 때 머리 위치에 주목합니다.",
+      "kind": "observation",
+      "moments": [
+        {
+          "s": 0,
+          "label": "아이언 다운스윙과 머리 위치"
+        }
+      ],
+      "reviewedAt": "2026-12-18"
+    },
+    "ooQ2yshhqSA": {
+      "text": "힘으로 휘두르는 채찍과 반동으로 튀는 채찍을 비교합니다.",
+      "kind": "observation",
+      "moments": [
+        {
+          "s": 0,
+          "label": "반동으로 만드는 스냅"
+        }
+      ],
+      "reviewedAt": "2026-12-18"
+    },
+    "hd9RdzHcJTA": {
+      "text": "공을 강하게 맞히려고 팔에 주는 힘을 덜어냅니다.",
+      "kind": "observation",
+      "moments": [
+        {
+          "s": 0,
+          "label": "힘을 빼고 툭툭 이어 가기"
+        }
+      ],
+      "reviewedAt": "2026-12-18"
+    }
+  },
+  "labels": {
+    "NR34HF28IUs": "임팩트",
+    "5DhV3U7TdBM": "백스윙",
+    "SyDbf_fFcas": "드라이버",
+    "K_jN_ZGSAv8": "백스윙",
+    "CgmQh1i-SNM": "팔로우",
+    "pDM1rk9jsk0": "다운스윙",
+    "HSPp4cYrTsc": "임팩트",
+    "AzTxPGxN1u4": "드라이버",
+    "9UPqqJtoPxk": "백스윙",
+    "ufrV2fRRFqU": "아이언",
+    "p21DiawnhLU": "드라이버",
+    "3z1o3SN6SGE": "백스윙",
+    "FdQaiagtmKA": "팔로우",
+    "OfR8GXnzQ5E": "아이언",
+    "fFpKXHA62CA": "아이언",
+    "lYoXrmoQkJM": "임팩트",
+    "lBfvLFQ_aNM": "임팩트",
+    "F6TlRcTiEUE": "드라이버",
+    "wL5CAJXkRaM": "임팩트",
+    "2uwQmJ6AmrA": "아이언",
+    "ooQ2yshhqSA": "임팩트",
+    "hd9RdzHcJTA": "팔로우"
+  },
+  "channels": [
+    {
+      "name": "이건프로 | 123골프",
+      "url": "https://www.youtube.com/channel/UCBjvvZB1cFxLNM2H7hCFmAQ"
+    },
+    {
+      "name": "김세연프로 - 비케이골프",
+      "url": "https://www.youtube.com/channel/UCjOxs6BbAq_3dUgFGyNWI3Q"
+    }
+  ],
+  "batch": {
+    "id": "20261218",
+    "title": "이번 추가 영상",
+    "requestedAt": "2026-12-18",
+    "golfIds": [
+      "NR34HF28IUs",
+      "5DhV3U7TdBM",
+      "hd9RdzHcJTA",
+      "SyDbf_fFcas",
+      "K_jN_ZGSAv8",
+      "CgmQh1i-SNM",
+      "pDM1rk9jsk0",
+      "HSPp4cYrTsc",
+      "AzTxPGxN1u4",
+      "9UPqqJtoPxk",
+      "ufrV2fRRFqU",
+      "p21DiawnhLU",
+      "3z1o3SN6SGE",
+      "FdQaiagtmKA",
+      "OfR8GXnzQ5E",
+      "fFpKXHA62CA",
+      "lYoXrmoQkJM",
+      "lBfvLFQ_aNM",
+      "F6TlRcTiEUE",
+      "wL5CAJXkRaM",
+      "2uwQmJ6AmrA",
+      "ooQ2yshhqSA"
+    ],
+    "exerciseIds": [],
+    "first": [
+      "NR34HF28IUs",
+      "5DhV3U7TdBM",
+      "hd9RdzHcJTA"
+    ],
+    "practice": [
+      "K_jN_ZGSAv8",
+      "CgmQh1i-SNM",
+      "9UPqqJtoPxk",
+      "ufrV2fRRFqU",
+      "p21DiawnhLU",
+      "3z1o3SN6SGE",
+      "FdQaiagtmKA",
+      "OfR8GXnzQ5E",
+      "fFpKXHA62CA",
+      "lYoXrmoQkJM",
+      "lBfvLFQ_aNM",
+      "F6TlRcTiEUE",
+      "wL5CAJXkRaM",
+      "2uwQmJ6AmrA",
+      "ooQ2yshhqSA"
+    ]
+  }
+});

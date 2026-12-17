@@ -484,6 +484,8 @@ window.GolfHub = (() => {
   function summaryVideoPage(view,screen=false) {
     const ids=screen?content.videoGroups.find(g=>g.id==='screen')?.videoIds:undefined;
     const scope=listedVideos().filter(v=>!ids||ids.includes(v.id)),list=scope.filter(clubMatches).filter(v=>matches({...v,...videoNote(v.id)},view));
+    const pinned=content.referenceCollection?.first||[];
+    if(!screen&&pinned.length)list.sort((a,b)=>(pinned.includes(b.id)?1:0)-(pinned.includes(a.id)?1:0)||pinned.indexOf(a.id)-pinned.indexOf(b.id));
     const controls=screen?archiveFilter():clubFilters(view,scope,'#golf/videos')+'<a class="g-link" href="#golf/group/all">구간별 영상 목록 보기 ›</a>';
     return layout('<section class="g-summary-page '+(screen?'g-screen-page':'')+'"><h2>'+(screen?'스크린':'전체 영상')+' <small>'+list.length+'편</small></h2>'+threeLineList(videoSummaryRows(list))+(list.length?'':'<p role="status">조건에 맞는 영상이 없습니다.</p>')+'<details class="g-summary-tools"><summary>찾기·분류·보관</summary>'+controls+filters(view)+'</details></section>',screen?'screen':'videos');
   }
@@ -614,16 +616,16 @@ window.GolfHub = (() => {
   function addedPage(view) {
     const collections=content.referenceCollections||[content.referenceCollection],batch=collections.find(b=>b?.id===view.sourceId)||content.referenceCollection;
     if(!batch)return layout('<h2>이번 추가 영상</h2><p>모아둔 영상이 없습니다.</p>');
-    const filters=[['','전체'],['driver','드라이버'],['iron','아이언'],['backswing','백스윙'],['downswing','다운스윙'],['general','스윙 일반'],['impact','임팩트'],['follow','팔로우'],['approach','어프로치'],['field','실전'],['screen','스크린'],['ht','HT']];
+    const filters=[['','전체'],...(batch.practice?[['priority','우선 연습'],['first','우선 노출']]:[]),['driver','드라이버'],['iron','아이언'],['backswing','백스윙'],['downswing','다운스윙'],['general','스윙 일반'],['impact','임팩트'],['follow','팔로우'],['approach','어프로치'],['field','실전'],['screen','스크린'],['ht','HT']];
     const filter=filters.find(([id])=>id===view.cat),selected=filter?.[0]||'',label=filter?.[1]||'';
     const terms=termsFor(view.golfQuery),search=text=>terms.every(t=>text.toLocaleLowerCase('ko').includes(t));
     const scope=batch.golfIds.map(video).filter(Boolean);
-    const golf=scope.filter(v=>seenMatches(v)&&selected!=='ht'&&(!selected|| (content.referenceCategories[v.id]||'').includes(label))&&search([videoTitle(v),v.originalTitle,v.channel,content.referenceCategories[v.id],keyMessage(v.id)?.text].join(' ')));
+    const golf=scope.filter(v=>seenMatches(v)&&selected!=='ht'&&(!selected||(selected==='priority'?batch.practice.includes(v.id):selected==='first'?batch.first.includes(v.id):(content.referenceCategories[v.id]||'').includes(label)))&&search([videoTitle(v),v.originalTitle,v.channel,content.referenceCategories[v.id],keyMessage(v.id)?.text].join(' ')));
     const exercises=batch.exerciseIds.map(id=>Store.getById(id)).filter(Boolean).filter(x=>(!selected||selected==='ht')&&search('HT '+x.name+' 발 간격 하체 스쿼트'));
     const ht=exercises.map(x=>({id:x.id,title:'HT · '+x.name,href:x.sourceVideo?.youtubeId?'https://www.youtube.com/watch?v='+encodeURIComponent(x.sourceVideo.youtubeId):'#exercise/'+encodeURIComponent(x.id),external:!!x.sourceVideo?.youtubeId,lines:[['핵심',x.practiceGuide?.core||x.spec],['동작',x.spec],['확인',x.practiceGuide?.caution||x.reminders?.[0]||'기존 수업 코칭과 비교해 확인합니다.']],links:'<a class="g-summary-detail" href="#exercise/'+e(x.id)+'">전체 설명·내 메모 ›</a>'}));
     const controls='<div class="batch-controls">'+seenFilter().replace(/<p class="g-seen-help">.*?<\/p>/,'')+'<label class="batch-category-label" for="batch-category">분류<select id="batch-category" name="category" form="batch-search-form" data-no-draft>'+filters.map(([id,t])=>'<option value="'+id+'" '+(id===selected?'selected':'')+'>'+t+'</option>').join('')+'</select></label></div>';
     const tools='<details class="batch-tools"><summary>설명·검색'+(view.golfQuery?' · 검색 적용 중':'')+'</summary><p class="g-meta">'+e(batch.requestedAt.slice(5).replace('-','월 ')+'일')+' 요청 묶음 · 골프 '+scope.length+'편'+(batch.exerciseIds.length?' · HT '+batch.exerciseIds.length+'편':'')+'</p>'+(collections.length>1?'<nav class="batch-collections" aria-label="추가한 날짜">'+collections.slice().reverse().map(b=>'<a href="#golf/added?sourceId='+e(b.id)+'" '+(b.id===batch.id?'aria-current="page"':'')+'>'+e(b.requestedAt.slice(5).replace('-','.'))+' 모음</a>').join('')+'</nav>':'')+'<form id="batch-search-form" class="batch-search" data-g-form="batch-search"><label for="batch-q">이번 영상에서 찾기</label><input id="batch-q" name="q" data-no-draft value="'+e(view.golfQuery||'')+'" placeholder="예: 힘 빼기, 눌러치기"><button class="g-btn">찾기</button></form><p class="g-meta">제목은 영상 바로 열기 · 전체 설명·내 메모는 별도 확인<br>본 영상 표시는 영상 열기 기준이며 직접 변경할 수 있습니다.</p></details>';
-    layout('<section class="batch-page g-summary-page" aria-labelledby="batch-title"><h2 id="batch-title">이번 추가 영상 <small>'+ (golf.length+exercises.length)+'편</small></h2>'+controls+tools+threeLineList([...ht,...videoSummaryRows(golf)],true)+(!golf.length&&!exercises.length?'<p role="status">조건에 맞는 영상이 없습니다.</p>':'')+'</section>','videos');
+    layout('<section class="batch-page g-summary-page" aria-labelledby="batch-title"><h2 id="batch-title">이번 추가 영상 <small>'+ (golf.length+exercises.length)+'편</small></h2>'+controls+tools+threeLineList([...ht,...videoSummaryRows(golf).map(row=>({...row,title:(batch.first?.includes(row.id)?'우선 노출 · ':batch.practice?.includes(row.id)?'우선 연습 · ':'')+row.title}))],true)+(!golf.length&&!exercises.length?'<p role="status">조건에 맞는 영상이 없습니다.</p>':'')+'</section>','videos');
   }
   function screenPage() {
     return summaryVideoPage(current,true);

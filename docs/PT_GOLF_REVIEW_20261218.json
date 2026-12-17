@@ -1,0 +1,215 @@
+{
+  "requested": [
+    "NR34HF28IUs",
+    "5DhV3U7TdBM",
+    "SyDbf_fFcas",
+    "K_jN_ZGSAv8",
+    "CgmQh1i-SNM",
+    "pDM1rk9jsk0",
+    "HSPp4cYrTsc",
+    "AzTxPGxN1u4",
+    "9UPqqJtoPxk",
+    "ufrV2fRRFqU",
+    "p21DiawnhLU",
+    "3z1o3SN6SGE",
+    "FdQaiagtmKA",
+    "OfR8GXnzQ5E",
+    "fFpKXHA62CA",
+    "lYoXrmoQkJM",
+    "lBfvLFQ_aNM",
+    "F6TlRcTiEUE",
+    "wL5CAJXkRaM",
+    "2uwQmJ6AmrA",
+    "ooQ2yshhqSA",
+    "hd9RdzHcJTA"
+  ],
+  "priority": [
+    "NR34HF28IUs",
+    "5DhV3U7TdBM",
+    "hd9RdzHcJTA"
+  ],
+  "practice": [
+    "K_jN_ZGSAv8",
+    "CgmQh1i-SNM",
+    "9UPqqJtoPxk",
+    "ufrV2fRRFqU",
+    "p21DiawnhLU",
+    "3z1o3SN6SGE",
+    "FdQaiagtmKA",
+    "OfR8GXnzQ5E",
+    "fFpKXHA62CA",
+    "lYoXrmoQkJM",
+    "lBfvLFQ_aNM",
+    "F6TlRcTiEUE",
+    "wL5CAJXkRaM",
+    "2uwQmJ6AmrA",
+    "ooQ2yshhqSA"
+  ],
+  "channelRequests": [
+    "AzTxPGxN1u4",
+    "lBfvLFQ_aNM",
+    "F6TlRcTiEUE"
+  ],
+  "uniqueChannelsAdded": 2,
+  "duplicatesById": 0,
+  "mediaDownloads": 0,
+  "existingAvailabilityChecks": 0,
+  "method": "앱 상세에서 각 링크를 열어 원본 ID, 재생 시간, 길이와 광고 여부 확인. 제목·설명과 공개 자막 및 일부 화면 표본 참고. 전체 연속 시청이나 재편집본 동일성 판정은 아님.",
+  "playbackChecks": [
+    {
+      "id": "NR34HF28IUs",
+      "target": 0,
+      "observed": 0
+    },
+    {
+      "id": "5DhV3U7TdBM",
+      "target": 0,
+      "observed": 0
+    },
+    {
+      "id": "SyDbf_fFcas",
+      "target": 0,
+      "observed": 0
+    },
+    {
+      "id": "K_jN_ZGSAv8",
+      "target": 0,
+      "observed": 0
+    },
+    {
+      "id": "CgmQh1i-SNM",
+      "target": 0,
+      "observed": 0
+    },
+    {
+      "id": "pDM1rk9jsk0",
+      "target": 0,
+      "observed": 0
+    },
+    {
+      "id": "HSPp4cYrTsc",
+      "target": 0,
+      "observed": 0
+    },
+    {
+      "id": "AzTxPGxN1u4",
+      "target": 0,
+      "observed": 0
+    },
+    {
+      "id": "9UPqqJtoPxk",
+      "target": 0,
+      "observed": 0
+    },
+    {
+      "id": "ufrV2fRRFqU",
+      "target": 0,
+      "observed": 0
+    },
+    {
+      "id": "p21DiawnhLU",
+      "target": 91,
+      "observed": 91
+    },
+    {
+      "id": "p21DiawnhLU",
+      "target": 120,
+      "observed": 120
+    },
+    {
+      "id": "p21DiawnhLU",
+      "target": 181,
+      "observed": 181
+    },
+    {
+      "id": "p21DiawnhLU",
+      "target": 421,
+      "observed": 421
+    },
+    {
+      "id": "3z1o3SN6SGE",
+      "target": 0,
+      "observed": 0
+    },
+    {
+      "id": "FdQaiagtmKA",
+      "target": 30,
+      "observed": 30
+    },
+    {
+      "id": "FdQaiagtmKA",
+      "target": 91,
+      "observed": 91
+    },
+    {
+      "id": "FdQaiagtmKA",
+      "target": 120,
+      "observed": 120
+    },
+    {
+      "id": "OfR8GXnzQ5E",
+      "target": 0,
+      "observed": 0
+    },
+    {
+      "id": "fFpKXHA62CA",
+      "target": 61,
+      "observed": 61
+    },
+    {
+      "id": "fFpKXHA62CA",
+      "target": 181,
+      "observed": 181
+    },
+    {
+      "id": "fFpKXHA62CA",
+      "target": 301,
+      "observed": 301
+    },
+    {
+      "id": "fFpKXHA62CA",
+      "target": 450,
+      "observed": 450
+    },
+    {
+      "id": "fFpKXHA62CA",
+      "target": 630,
+      "observed": 630
+    },
+    {
+      "id": "lYoXrmoQkJM",
+      "target": 0,
+      "observed": 0
+    },
+    {
+      "id": "lBfvLFQ_aNM",
+      "target": 0,
+      "observed": 0
+    },
+    {
+      "id": "F6TlRcTiEUE",
+      "target": 0,
+      "observed": 0
+    },
+    {
+      "id": "wL5CAJXkRaM",
+      "target": 0,
+      "observed": 0
+    },
+    {
+      "id": "2uwQmJ6AmrA",
+      "target": 0,
+      "observed": 0
+    },
+    {
+      "id": "ooQ2yshhqSA",
+      "target": 0,
+      "observed": 0
+    },
+    {
+      "id": "hd9RdzHcJTA",
+      "target": 0,
+      "observed": 0
+    }
+  ]
+}
