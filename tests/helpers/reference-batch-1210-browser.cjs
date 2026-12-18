@@ -23,6 +23,23 @@ await p.locator('[data-g-seen=unseen]').tap();
 await p.reload();
 await p.locator('.g-priority').waitFor();
 assert.equal(await priorityLink.getAttribute('aria-current'),'page');
+const firstLink=p.locator('.g-category-extra a[href*="/priority"] + a[href*="/first"]');
+assert.equal(await firstLink.innerText(),'우선 노출');
+for(const width of [320,390,430]){
+  await p.setViewportSize({width,height:667});
+  const a=await priorityLink.boundingBox(),b=await firstLink.boundingBox();
+  assert(a.y===b.y&&b.x>a.x&&b.height>=44&&b.x+b.width<=width);
+}
+await firstLink.tap();
+await p.locator('.g-first').waitFor();
+assert.equal(await p.locator('[data-g-seen=unseen]').getAttribute('aria-current'),'page');
+await p.locator('[data-g-seen=all]').tap();
+await p.reload();
+await p.locator('.g-first').waitFor();
+assert.equal(await firstLink.getAttribute('aria-current'),'page');
+assert.deepEqual(await p.locator('.g-first .g-summary-row').evaluateAll(es=>es.map(e=>e.dataset.summaryId)),['NR34HF28IUs','5DhV3U7TdBM','hd9RdzHcJTA']);
+assert.equal(await p.locator('.g-first .g-summary-title').count(),3);
+assert.equal(await p.locator('.g-first img').count(),0);
 await p.goto(base+'#golf/group/recommended?golfSeen=all');await p.locator('.g-recommended').waitFor();assert.equal(await p.locator('.g-summary-row').count(),50);const guide=p.locator('.g-recommendation-guide');assert.equal(await guide.getAttribute('open'),null);assert(await guide.evaluate(e=>!!(e.compareDocumentPosition(e.parentElement.querySelector('.g-summary-list'))&Node.DOCUMENT_POSITION_FOLLOWING)));for(const width of [320,390,430])for(const theme of ['light','dark']){await p.setViewportSize({width,height:667});await p.evaluate(t=>{document.documentElement.dataset.theme=t;scrollTo(0,0);},theme);const bounds=await guide.locator('summary').boundingBox();assert(bounds.y>=0&&bounds.y+bounds.height<667,JSON.stringify({width,theme,bounds,scroll:await p.evaluate(()=>scrollY)}));assert(bounds.height>=44);await guide.locator('summary').tap();assert.equal(await guide.getAttribute('open'),'');assert.equal(await guide.locator('a:visible').count(),7);assert(await guide.locator('a').evaluateAll(es=>es.every(e=>e.getBoundingClientRect().height>=44)));assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await guide.locator('summary').tap();assert.equal(await guide.getAttribute('open'),null);}
 await p.setViewportSize({width:320,height:667});
 const channels=p.locator('.g-channel-filter a');
