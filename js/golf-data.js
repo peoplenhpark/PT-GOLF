@@ -15895,3 +15895,65 @@ window.GolfContent.removedVideoIds=["zT6zJCJ59js","JhE2A-kCaLI","0HjpF1MOwAw","2
     ]
   }
 });
+
+;((c,v)=>{
+  const {id,addedAt:reviewedAt}=v;
+  c.videos.push(v);
+  c.videoGroups.find(g=>g.id==='impact-release').videoIds.push(id);
+  c.clubReviews[id]={value:'unknown',reason:'몸통 회전 설명에서 특정 클럽을 지정하지 않습니다.',reviewedAt};
+  c.keyMessages[id]={text:v.summary,kind:'observation',moments:v.moments,reviewedAt};
+  c.referenceCategories[id]=v.category;
+  const batch={id:'20261219',title:'이번 추가 영상',requestedAt:reviewedAt,golfIds:[id],exerciseIds:[],practice:[id],first:[]};
+  c.referenceCollections.push(batch);
+  c.referenceCollection=batch;
+})(window.GolfContent,{
+  "id": "A4oAsIukUng",
+  "title": "몸통 스윙 · 왼쪽 어깨와 그립 끝의 경로",
+  "originalTitle": "비거리 핵심은 왼쪽 어깨에 있습니다 몸통 스윙의 핵심 포인트",
+  "channel": "스윙닥터김남기프로",
+  "duration": "1:36",
+  "durationSeconds": 96,
+  "presentation": "original",
+  "category": "스윙 일반",
+  "topics": [],
+  "tags": [],
+  "summary": "임팩트 직후까지 왼쪽 어깨가 클럽과 함께 일찍 열리지 않도록 합니다.",
+  "points": [
+    "임팩트 직후까지 왼쪽 어깨가 클럽과 함께 일찍 열리지 않도록 합니다.",
+    "왼손을 앞으로 뻗고 어깨를 억지로 고정하지 않은 채 가슴·옆구리·골반을 돌립니다.",
+    "그립 끝이 몸 바깥으로 밀리지 않고 몸통 회전으로 클럽이 공까지 오는지 확인합니다."
+  ],
+  "moments": [
+    {
+      "s": 17,
+      "label": "왼쪽 어깨 기준점과 일찍 열리는 동작 비교"
+    },
+    {
+      "s": 40,
+      "label": "왼손을 뻗고 가슴·옆구리·골반 돌리기"
+    },
+    {
+      "s": 66,
+      "label": "그립 끝이 바깥으로 밀리는지 확인"
+    }
+  ],
+  "question": "그립 끝이 몸 바깥으로 밀리지 않고 몸통 회전으로 클럽이 공까지 오는지 확인합니다.",
+  "observationPractice": {
+    "action": "임팩트 직후까지 왼쪽 어깨가 클럽과 함께 일찍 열리지 않도록 합니다.",
+    "feel": "왼손을 앞으로 뻗고 어깨를 억지로 고정하지 않은 채 가슴·옆구리·골반을 돌립니다."
+  },
+  "practicalSummary": {
+    "action": "임팩트 직후까지 왼쪽 어깨가 클럽과 함께 일찍 열리지 않도록 합니다.",
+    "feel": "왼손을 앞으로 뻗고 어깨를 억지로 고정하지 않은 채 가슴·옆구리·골반을 돌립니다.",
+    "check": "그립 끝이 몸 바깥으로 밀리지 않고 몸통 회전으로 클럽이 공까지 오는지 확인합니다.",
+    "caution": ""
+  },
+  "practiceCaution": "",
+  "connection": "",
+  "evidence": "유튜브 한국어 자동 자막 0:17~1:30 및 비교 시범 화면 표본 확인.",
+  "addedAt": "2026-12-19",
+  "publishedAt": "2026-12-03",
+  "userClassification": "우선 연습",
+  "platform": "youtube",
+  "sourceUrl": "https://www.youtube.com/watch?v=A4oAsIukUng"
+});

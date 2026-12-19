@@ -491,7 +491,7 @@ window.GolfHub = (() => {
   function summaryVideoPage(view,screen=false) {
     const ids=screen?content.videoGroups.find(g=>g.id==='screen')?.videoIds:undefined;
     const scope=listedVideos().filter(v=>!ids||ids.includes(v.id)),list=scope.filter(clubMatches).filter(v=>matches({...v,...videoNote(v.id)},view));
-    const pinned=content.referenceCollection?.first||[];
+    const pinned=firstIds;
     if(!screen&&pinned.length)list.sort((a,b)=>(pinned.includes(b.id)?1:0)-(pinned.includes(a.id)?1:0)||pinned.indexOf(a.id)-pinned.indexOf(b.id));
     const controls=screen?archiveFilter():clubFilters(view,scope,'#golf/videos')+'<a class="g-link" href="#golf/group/all">구간별 영상 목록 보기 ›</a>';
     return layout('<section class="g-summary-page '+(screen?'g-screen-page':'')+'"><h2>'+(screen?'스크린':'전체 영상')+' <small>'+list.length+'편</small></h2>'+threeLineList(videoSummaryRows(list))+(list.length?'':'<p role="status">조건에 맞는 영상이 없습니다.</p>')+'<details class="g-summary-tools"><summary>찾기·분류·보관</summary>'+controls+filters(view)+'</details></section>',screen?'screen':'videos');
@@ -623,7 +623,7 @@ window.GolfHub = (() => {
   function addedPage(view) {
     const collections=content.referenceCollections||[content.referenceCollection],batch=collections.find(b=>b?.id===view.sourceId)||content.referenceCollection;
     if(!batch)return layout('<h2>이번 추가 영상</h2><p>모아둔 영상이 없습니다.</p>');
-    const filters=[['','전체'],...(batch.practice?[['priority','우선 연습'],['first','우선 노출']]:[]),['driver','드라이버'],['iron','아이언'],['backswing','백스윙'],['downswing','다운스윙'],['general','스윙 일반'],['impact','임팩트'],['follow','팔로우'],['approach','어프로치'],['field','실전'],['screen','스크린'],['ht','HT']];
+    const filters=[['','전체'],...(batch.practice?.length?[['priority','우선 연습']]:[]),...(batch.first?.length?[['first','우선 노출']]:[]),['driver','드라이버'],['iron','아이언'],['backswing','백스윙'],['downswing','다운스윙'],['general','스윙 일반'],['impact','임팩트'],['follow','팔로우'],['approach','어프로치'],['field','실전'],['screen','스크린'],['ht','HT']];
     const filter=filters.find(([id])=>id===view.cat),selected=filter?.[0]||'',label=filter?.[1]||'';
     const terms=termsFor(view.golfQuery),search=text=>terms.every(t=>text.toLocaleLowerCase('ko').includes(t));
     const scope=batch.golfIds.map(video).filter(Boolean);

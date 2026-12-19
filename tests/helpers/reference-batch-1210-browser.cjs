@@ -1,7 +1,10 @@
 const assert=require('assert/strict'),a=require('../../docs/PT_GOLF_REVIEW_20261210.json'),snapshot=require('./personal-snapshot.cjs');module.exports=async(browser,base)=>{const c=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,serviceWorkers:'block'}),p=await c.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));await c.route('https://www.youtube.com/**',r=>r.fulfill({contentType:'text/html',body:'Source fixture'}));try{
 await p.goto(base+'#golf/videos?golfSeen=all');await p.locator('.g-summary-list').waitFor();const before=await snapshot(p);await p.goto(base+'#home');await p.locator('.home-simple>.new-video-entry').click();
 await p.locator('#batch-title').waitFor();
-assert.equal(await p.locator('.batch-video').count(),22);
+assert.equal(await p.locator('.batch-video').count(),1);
+assert.equal(await p.locator('.batch-video').getAttribute('data-summary-id'),'A4oAsIukUng');
+await p.goto(base+'#golf/added?sourceId=20261218');
+await p.waitForFunction(()=>document.querySelectorAll('.batch-video').length===22);
 assert.deepEqual(await p.locator('.batch-video').evaluateAll(es=>es.slice(0,3).map(e=>e.dataset.summaryId)),['NR34HF28IUs','5DhV3U7TdBM','hd9RdzHcJTA']);
 await p.selectOption('#batch-category','priority');
 await p.waitForFunction(()=>document.querySelectorAll('.batch-video').length===15);
@@ -16,7 +19,7 @@ const priorityLink=p.locator('.g-category-extra a[href*="/recommended"] + a[href
 assert.equal(await priorityLink.innerText(),'우선 연습');
 await priorityLink.tap();
 await p.locator('.g-priority').waitFor();
-assert.deepEqual(await p.locator('.g-priority .g-summary-row').evaluateAll(es=>es.map(e=>e.dataset.summaryId)),priorityIds);
+assert.deepEqual(await p.locator('.g-priority .g-summary-row').evaluateAll(es=>es.map(e=>e.dataset.summaryId)), [...priorityIds,'A4oAsIukUng']);
 assert.equal(await p.locator('.g-priority img').count(),0);
 assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
 await p.locator('[data-g-seen=unseen]').tap();

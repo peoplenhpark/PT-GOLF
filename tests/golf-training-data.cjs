@@ -2,7 +2,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('nod
 const root=path.resolve(__dirname,'..'),read=p=>fs.readFileSync(path.join(root,p),'utf8');
 const ctx={window:{}};vm.createContext(ctx);vm.runInContext(read('js/golf-data.js'),ctx);vm.runInContext(read('js/exercise-media.js'),ctx);
 const c=ctx.window.GolfContent,media=ctx.window.ExerciseMedia;
-assert.equal(c.videos.length,314);assert.equal(new Set(c.videos.map(v=>v.id)).size,314);
+assert.equal(c.videos.length,315);assert.equal(new Set(c.videos.map(v=>v.id)).size,315);
 assert.equal(c.videos[0].id,'9YWDNMyTQy4');
 for(const duration of ['2:00','3:00','3:01','15:53'])assert.equal(c.presentationFor({duration}),'original');
 for(const v of c.videos){
@@ -30,7 +30,7 @@ for(const {video,practical} of reviewedRows)assert.equal(practical.check,video.q
 assert.equal(c.durationSeconds(c.videos.find(v=>v.id==='IsSS-GnQQyY')),611);
 assert.equal(c.durationSeconds(c.videos.find(v=>v.id==='du58mmLNMnQ')),566);
 const grouped=c.videoGroups.flatMap(g=>g.videoIds);
-assert.equal(c.videoGroups.length,16);assert.equal(new Set(grouped).size,314);assert.equal(grouped.length,314);
+assert.equal(c.videoGroups.length,16);assert.equal(new Set(grouped).size,315);assert.equal(grouped.length,315);
 assert.equal(c.videoSections.length,4);
 assert(c.videoSections.every(s=>s.groups.length===3));
 for(const v of c.videos)assert(c.videoGroupFor(v));
@@ -93,4 +93,4 @@ for(const [file,query,suffix] of [
  for(const match of html.matchAll(/<script>([\s\S]*?)<\/script>/g))vm.runInNewContext(match[1],local);
  assert(url.endsWith(suffix),file+' redirect '+url);
 }
-console.log('PASS: 314 originals, 12 subsections + common + review, no golf 3D UI/cache, 54 PT models and HT media match seed/media, 7 old URL redirects, no storage writes.');
+console.log('PASS: 315 originals, 12 subsections + common + review, no golf 3D UI/cache, 54 PT models and HT media match seed/media, 7 old URL redirects, no storage writes.');

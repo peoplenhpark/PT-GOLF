@@ -4615,6 +4615,27 @@
           "label": "힘을 빼고 툭툭 이어 가기"
         }
       ]
+    },
+    {
+      "id": "A4oAsIukUng",
+      "source": "https://www.youtube.com/watch?v=A4oAsIukUng",
+      "message": "임팩트 직후까지 왼쪽 어깨가 클럽과 함께 일찍 열리지 않도록 합니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-19",
+      "moments": [
+        {
+          "s": 17,
+          "label": "왼쪽 어깨 기준점과 일찍 열리는 동작 비교"
+        },
+        {
+          "s": 40,
+          "label": "왼손을 뻗고 가슴·옆구리·골반 돌리기"
+        },
+        {
+          "s": 66,
+          "label": "그립 끝이 바깥으로 밀리는지 확인"
+        }
+      ]
     }
   ],
   "updatedAt": "2026-11-05"
