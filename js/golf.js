@@ -300,6 +300,8 @@ window.GolfHub = (() => {
     if(selected==='priority'||selected==='first'){
       const title=selected==='first'?'우선 노출':'우선 연습';
       const items=collection.map(id=>list.find(v=>v.id===id)).filter(Boolean);
+      // Stable sort keeps the submitted order for videos added on the same day.
+      if(selected==='priority')items.sort((a,b)=>(Date.parse(b.addedAt)||0)-(Date.parse(a.addedAt)||0));
       return '<section class="g-video-section g-'+selected+'"><h2>'+title+' <small>'+items.length+'편</small></h2>'+threeLineList(videoSummaryRows(items))+(items.length?'':'<p role="status">현재 조건에 맞는 '+title+' 영상이 없습니다.</p>')+'</section>';
     }
     if(selected==='recommended'){const channel=recommendedChannel();const items=collection.map(id=>list.find(v=>v.id===id)).filter(v=>v&&(!channel||v.channel===channel));return '<section class="g-video-section g-recommended"><h2>추천 <small>'+items.length+'편</small></h2>'+threeLineList(videoSummaryRows(items))+(items.length?'':'<p role="status">현재 조건에 맞는 추천 영상이 없습니다.</p>')+'</section>'; }

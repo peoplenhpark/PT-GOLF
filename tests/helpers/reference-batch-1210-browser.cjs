@@ -25,13 +25,14 @@ const priorityLink=p.locator('.g-category-extra a[href*="/recommended"] + a[href
 assert.equal(await priorityLink.innerText(),'우선 연습');
 await priorityLink.tap();
 await p.locator('.g-priority').waitFor();
-assert.deepEqual(await p.locator('.g-priority .g-summary-row').evaluateAll(es=>es.map(e=>e.dataset.summaryId)), [...priorityIds,'A4oAsIukUng',...four]);
+assert.deepEqual(await p.locator('.g-priority .g-summary-row').evaluateAll(es=>es.map(e=>e.dataset.summaryId)), [...four,'A4oAsIukUng',...priorityIds]);
 assert.equal(await p.locator('.g-priority img').count(),0);
 assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
 await p.locator('[data-g-seen=unseen]').tap();
 await p.reload();
 await p.locator('.g-priority').waitFor();
 assert.equal(await priorityLink.getAttribute('aria-current'),'page');
+assert.deepEqual(await p.locator('.g-priority .g-summary-row').evaluateAll(es=>es.slice(0,4).map(e=>e.dataset.summaryId)),four);
 const firstLink=p.locator('.g-category-extra a[href*="/priority"] + a[href*="/first"]');
 assert.equal(await firstLink.innerText(),'우선 노출');
 for(const width of [320,390,430]){
