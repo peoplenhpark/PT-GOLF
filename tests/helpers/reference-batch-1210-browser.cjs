@@ -50,6 +50,19 @@ assert.equal(await firstLink.getAttribute('aria-current'),'page');
 assert.deepEqual(await p.locator('.g-first .g-summary-row').evaluateAll(es=>es.map(e=>e.dataset.summaryId)),['NR34HF28IUs','5DhV3U7TdBM','hd9RdzHcJTA']);
 assert.equal(await p.locator('.g-first .g-summary-title').count(),3);
 assert.equal(await p.locator('.g-first img').count(),0);
+// The three live entries share a date. Simulate a newer registration only in this page.
+const savedDate=await p.evaluate(()=>{
+  const item=GolfContent.videos.find(v=>v.id==='hd9RdzHcJTA'),old=item.addedAt;
+  GolfContent.videos[GolfContent.videos.indexOf(item)]={...item,addedAt:'2026-12-27'};
+  return old;
+});
+await p.locator('[data-g-seen=unseen]').tap();
+const order=['hd9RdzHcJTA','NR34HF28IUs','5DhV3U7TdBM'];
+assert.deepEqual(await p.locator('.g-first .g-summary-row').evaluateAll(es=>es.map(e=>e.dataset.summaryId)),order);
+await p.goto(base+'#golf/videos?golfSeen=all');
+await p.locator('.g-summary-page').waitFor();
+assert.deepEqual(await p.locator('.g-summary-row').evaluateAll(es=>es.slice(0,3).map(e=>e.dataset.summaryId)),order);
+await p.evaluate(date=>{const i=GolfContent.videos.findIndex(v=>v.id==='hd9RdzHcJTA');GolfContent.videos[i]={...GolfContent.videos[i],addedAt:date};},savedDate);
 await p.goto(base+'#golf/group/recommended?golfSeen=all');await p.locator('.g-recommended').waitFor();assert.equal(await p.locator('.g-summary-row').count(),50);const guide=p.locator('.g-recommendation-guide');assert.equal(await guide.getAttribute('open'),null);assert(await guide.evaluate(e=>!!(e.compareDocumentPosition(e.parentElement.querySelector('.g-summary-list'))&Node.DOCUMENT_POSITION_FOLLOWING)));for(const width of [320,390,430])for(const theme of ['light','dark']){await p.setViewportSize({width,height:667});await p.evaluate(t=>{document.documentElement.dataset.theme=t;scrollTo(0,0);},theme);const bounds=await guide.locator('summary').boundingBox();assert(bounds.y>=0&&bounds.y+bounds.height<667,JSON.stringify({width,theme,bounds,scroll:await p.evaluate(()=>scrollY)}));assert(bounds.height>=44);await guide.locator('summary').tap();assert.equal(await guide.getAttribute('open'),'');assert.equal(await guide.locator('a:visible').count(),7);assert(await guide.locator('a').evaluateAll(es=>es.every(e=>e.getBoundingClientRect().height>=44)));assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await guide.locator('summary').tap();assert.equal(await guide.getAttribute('open'),null);}
 await p.setViewportSize({width:320,height:667});
 const channels=p.locator('.g-channel-filter a');

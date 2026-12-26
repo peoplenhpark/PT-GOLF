@@ -202,6 +202,7 @@ window.GolfHub = (() => {
   const libraryPages=['all','recent','recommended','priority','first',...librarySections.map(s=>s.id),...Object.keys(content.videoCollections)];
   const recommendedChannels=content.recommendedChannels||[{name:'하와이골프 [박형준프로]'},{name:'툭스장인 정용훈'}];
   const recommendedVideoIds=content.videos.filter(v=>recommendedChannels.some(c=>c.name===v.channel)||(content.recommendedVideoIds||[]).includes(v.id)).map(v=>v.id);
+  const newestFirst=(a,b)=>(Date.parse(b.addedAt)||0)-(Date.parse(a.addedAt)||0);
   const batchIds=key=>[...new Set((content.referenceCollections||[]).flatMap(batch=>batch[key]||[]))];
   const priorityIds=batchIds('practice'),firstIds=batchIds('first');
   const collectionFor=id=>id==='first'?firstIds:id==='priority'?priorityIds:id==='recommended'?recommendedVideoIds:content.videoCollections[id];
@@ -301,7 +302,7 @@ window.GolfHub = (() => {
       const title=selected==='first'?'우선 노출':'우선 연습';
       const items=collection.map(id=>list.find(v=>v.id===id)).filter(Boolean);
       // Stable sort keeps the submitted order for videos added on the same day.
-      if(selected==='priority')items.sort((a,b)=>(Date.parse(b.addedAt)||0)-(Date.parse(a.addedAt)||0));
+      items.sort(newestFirst);
       return '<section class="g-video-section g-'+selected+'"><h2>'+title+' <small>'+items.length+'편</small></h2>'+threeLineList(videoSummaryRows(items))+(items.length?'':'<p role="status">현재 조건에 맞는 '+title+' 영상이 없습니다.</p>')+'</section>';
     }
     if(selected==='recommended'){const channel=recommendedChannel();const items=collection.map(id=>list.find(v=>v.id===id)).filter(v=>v&&(!channel||v.channel===channel));return '<section class="g-video-section g-recommended"><h2>추천 <small>'+items.length+'편</small></h2>'+threeLineList(videoSummaryRows(items))+(items.length?'':'<p role="status">현재 조건에 맞는 추천 영상이 없습니다.</p>')+'</section>'; }
@@ -494,7 +495,7 @@ window.GolfHub = (() => {
     const ids=screen?content.videoGroups.find(g=>g.id==='screen')?.videoIds:undefined;
     const scope=listedVideos().filter(v=>!ids||ids.includes(v.id)),list=scope.filter(clubMatches).filter(v=>matches({...v,...videoNote(v.id)},view));
     const pinned=firstIds;
-    if(!screen&&pinned.length)list.sort((a,b)=>(pinned.includes(b.id)?1:0)-(pinned.includes(a.id)?1:0)||pinned.indexOf(a.id)-pinned.indexOf(b.id));
+    if(!screen&&pinned.length)list.sort((a,b)=>(pinned.includes(b.id)?1:0)-(pinned.includes(a.id)?1:0)||(pinned.includes(a.id)?newestFirst(a,b)||pinned.indexOf(a.id)-pinned.indexOf(b.id):0));
     const controls=screen?archiveFilter():clubFilters(view,scope,'#golf/videos')+'<a class="g-link" href="#golf/group/all">구간별 영상 목록 보기 ›</a>';
     return layout('<section class="g-summary-page '+(screen?'g-screen-page':'')+'"><h2>'+(screen?'스크린':'전체 영상')+' <small>'+list.length+'편</small></h2>'+threeLineList(videoSummaryRows(list))+(list.length?'':'<p role="status">조건에 맞는 영상이 없습니다.</p>')+'<details class="g-summary-tools"><summary>찾기·분류·보관</summary>'+controls+filters(view)+'</details></section>',screen?'screen':'videos');
   }
@@ -567,7 +568,7 @@ window.GolfHub = (() => {
       if(lessons().length) body+=block('최근 레슨',lessonRow(lessons()[0]));
     } else if(tab==='videos'||favoriteOnly) {
       const list=listedVideos().filter(clubMatches).filter(v=>(selectedGroup!=='recent'||recent.some(r=>r.id===v.id))&&(!favoriteOnly||videoNote(v.id).favorite)&&matches({...v,...state.videoNotes[v.id]},view));
-      if(selectedGroup==='recent')list.sort((a,b)=>(Date.parse(b.addedAt)||0)-(Date.parse(a.addedAt)||0));
+      if(selectedGroup==='recent')list.sort(newestFirst);
       body+=favoriteOnly
         ? `<section class="g-video-section g-favorites-section" aria-labelledby="g-favorites-title"><header><h2 id="g-favorites-title">즐겨찾기 <span>${list.length}편</span></h2></header>${list.length?threeLineList(videoSummaryRows(list)):'<p class="g-muted">영상 상세에서 ☆를 누르면 여기에 모입니다.</p>'}</section>${pendingDeletions()}`
         : `${isAllVideos?'':selectedGroup==='recent'?`<section class="g-video-section"><header><h2>최근 등록 <span>7일 · ${list.length}편</span></h2></header><p class="g-date-basis">앱 등록·재등록일 기준</p>${list.length?threeLineList(videoSummaryRows(list)):'<p class="g-muted">최근 등록 영상이 없습니다.</p>'}</section>`:groupedVideos(list,selectedGroup)}${pendingDeletions()}`;
