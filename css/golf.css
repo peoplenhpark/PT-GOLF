@@ -482,3 +482,9 @@
 .g-channel-filter a:first-child{grid-column:auto}
 .g-channel-filter a:last-child:nth-child(odd){grid-column:1/-1}
 @media(max-width:480px){.g-category-tabs .g-category-extra>a{padding-inline:4px;font-size:12px;flex:1 0 auto}.g-hub:has(.g-channel-filter) .g-category-header{position:static}}
+
+.g-registration{float:right;margin-inline-start:8px;padding-block:4px;color:var(--sub);font-size:12px;line-height:1.5;font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap}
+.g-summary-row>.g-registration{padding-block:13px}
+.g-summary-row>.g-registration+.g-summary-title{overflow-wrap:anywhere}
+.g-summary-related li,.g-key-row-head>div{display:flow-root;min-width:0}
+.g-key-row-head>div>a,.g-summary-related .g-registration+a{display:block;overflow:hidden;overflow-wrap:anywhere}

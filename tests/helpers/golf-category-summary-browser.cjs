@@ -9,8 +9,21 @@ module.exports=async(browser,base)=>{
    const rows=await p.locator('.g-summary-row').evaluateAll(es=>es.map(el=>{const a=el.querySelector('.g-summary-title'),v=GolfContent.videos.find(v=>v.id===el.dataset.summaryId);return {id:v.id,lines:el.querySelectorAll('dl>div').length,href:a.getAttribute('href'),target:a.target,expected:v.platform==='tiktok'&&v.localSource?'media/golf-videos/player.html?video='+encodeURIComponent(v.id):(v.sourceUrl||'https://www.youtube.com/watch?v='+GolfContent.sourceIdFor(v)),detail:!!el.querySelector('.g-summary-detail'),text:[...el.querySelectorAll('dd')].every(e=>e.textContent.trim())};}));
    assert.equal(await p.locator('.g-hub img').count(),0,id+' no images');if(await p.locator('.g-category-tools').count()){assert.equal(await p.locator('.g-category-tools').getAttribute('open'),null);assert.equal(await p.locator('.g-category-tools .g-club-filters:visible,.g-category-tools .g-search:visible,.g-library-heading:visible').count(),0);}assert.equal(new Set(rows.map(r=>r.id)).size,rows.length,id+' unique rows');
    await require('./check-video-order.cjs')(p);
+   assert(await p.locator('.g-summary-row').evaluateAll(es=>{
+     const dates=new Map(GolfContent.videos.map(v=>[v.id,v]));
+     const fmt=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'});
+     return es.every(el=>{
+       const v=dates.get(el.dataset.summaryId),time=el.querySelector('time.g-registration');
+       const day=fmt.format(new Date(v.addedAt));
+       return time?.dateTime===day&&time.innerText===(v.originalAddedAt?'재등록 ':'등록 ')+day.slice(2).replaceAll('-','.');
+     });
+   }),id+' app registration date');
    for(const row of rows){assert.equal(row.lines,3,id);assert.equal(row.href,row.expected,id+' direct source');assert.equal(row.target,'_blank');assert(row.detail&&row.text,id+' summary + separate notes');}
-   for(const theme of ['light','dark'])for(const width of [320,390,768]){await p.setViewportSize({width,height:844});await p.evaluate(t=>document.documentElement.dataset.theme=t,theme);assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),id+' '+width+' '+theme);await p.evaluate(()=>scrollTo(0,0));if(rows.length){const first=await p.locator('.g-summary-row').first().boundingBox();assert(first.y<844-72,id+' first item above fold');}}
+   for(const theme of ['light','dark'])for(const width of [320,390,768]){await p.setViewportSize({width,height:844});await p.evaluate(t=>document.documentElement.dataset.theme=t,theme);assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),id+' '+width+' '+theme);await p.evaluate(()=>scrollTo(0,0));if(rows.length){const first=await p.locator('.g-summary-row').first().boundingBox();assert(await p.locator('.g-summary-row').evaluateAll(es=>es.every(el=>{
+     const date=el.querySelector('.g-registration').getBoundingClientRect(),title=el.querySelector('.g-summary-title').getBoundingClientRect();
+     return date.width>0&&date.right<=innerWidth&&title.right<=date.left+1&&date.top<title.bottom;
+   })),id+' dates beside titles');
+   assert(first.y<844-72,id+' first item above fold');}}
   }
   await p.goto(base+'#golf/group/wood');assert.equal(await p.locator('.g-category-tools').getAttribute('open'),null);await p.locator('.g-category-tools>summary').click();assert.match(await p.locator('.g-breadcrumb').innerText(),/우드/);
   await p.setViewportSize({width:390,height:844});await p.goto(base+'#golf/group/backswing');await p.locator('.g-summary-row').first().waitFor();
