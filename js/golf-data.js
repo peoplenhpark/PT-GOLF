@@ -15957,3 +15957,243 @@ window.GolfContent.removedVideoIds=["zT6zJCJ59js","JhE2A-kCaLI","0HjpF1MOwAw","2
   "platform": "youtube",
   "sourceUrl": "https://www.youtube.com/watch?v=A4oAsIukUng"
 });
+
+;((c,rows)=>{
+  for(const {group,club,video:v} of rows){
+    const {id,addedAt:reviewedAt}=v;
+    c.videos.push(v);
+    c.videoGroups.find(g=>g.id===group).videoIds.push(id);
+    c.clubReviews[id]={value:club,reason:club==='unknown'?'특정 클럽을 지정하지 않은 양손 역할 설명입니다.':'원본 제목 또는 설명의 클럽 표기를 확인했습니다.',reviewedAt};
+    c.keyMessages[id]={text:v.summary,kind:'observation',moments:v.moments,reviewedAt};
+    c.referenceCategories[id]=v.category;
+  }
+  const golfIds=rows.map(r=>r.video.id);
+  const batch={id:'20261226',title:'이번 추가 영상',requestedAt:'2026-12-26',golfIds,exerciseIds:[],practice:[...golfIds],first:[]};
+  c.referenceCollections.push(batch);
+  c.referenceCollection=batch;
+})(window.GolfContent,[
+  {
+    "group": "downswing-path",
+    "club": "unknown",
+    "video": {
+      "id": "v1gU_5Tvxs0",
+      "title": "다운스윙 · 왼손은 길잡이, 오른손은 공 앞에서",
+      "originalTitle": "골프 다운스윙, 처음부터 오른손으로 밀지 마세요 | 도끼로 배우는 왼손·오른손 역할",
+      "channel": "FITBULLGYM 핏불짐",
+      "duration": "1:05",
+      "durationSeconds": 65,
+      "presentation": "original",
+      "category": "다운스윙",
+      "topics": [],
+      "tags": [],
+      "summary": "백스윙 끝에서 오른손으로 밀지 말고 클럽이 내려오는 동안 몸을 먼저 돌립니다.",
+      "points": [
+        "백스윙 끝에서 오른손으로 밀지 말고 클럽이 내려오는 동안 몸을 먼저 돌립니다.",
+        "왼손이 헤드보다 앞서 내려오며 클럽이 지나갈 길을 잡습니다.",
+        "오른손은 공 앞까지 기다렸다가 밀고, 헤드가 왼손을 너무 일찍 앞지르지 않는지 봅니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "도끼가 떨어지는 감각"
+        },
+        {
+          "s": 21,
+          "label": "두 손의 역할과 다운스윙 순서"
+        },
+        {
+          "s": 48,
+          "label": "오른손을 일찍 쓸 때의 차이"
+        }
+      ],
+      "question": "오른손은 공 앞까지 기다렸다가 밀고, 헤드가 왼손을 너무 일찍 앞지르지 않는지 봅니다.",
+      "observationPractice": {
+        "action": "백스윙 끝에서 오른손으로 밀지 말고 클럽이 내려오는 동안 몸을 먼저 돌립니다.",
+        "feel": "왼손이 헤드보다 앞서 내려오며 클럽이 지나갈 길을 잡습니다."
+      },
+      "practicalSummary": {
+        "action": "백스윙 끝에서 오른손으로 밀지 말고 클럽이 내려오는 동안 몸을 먼저 돌립니다.",
+        "feel": "왼손이 헤드보다 앞서 내려오며 클럽이 지나갈 길을 잡습니다.",
+        "check": "오른손은 공 앞까지 기다렸다가 밀고, 헤드가 왼손을 너무 일찍 앞지르지 않는지 봅니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 설명과 한국어 자막",
+      "addedAt": "2026-12-26",
+      "publishedAt": "2026-12-19",
+      "userClassification": "우선 연습",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=v1gU_5Tvxs0"
+    }
+  },
+  {
+    "group": "impact-release",
+    "club": "driver",
+    "video": {
+      "id": "VUg8-fgI_3c",
+      "title": "드라이버 · 어깨 힘을 빼고 채찍처럼 던지기",
+      "originalTitle": "공이 총알처럼 날아가는 드라이버 스윙을 깨달았습니다  어깨 힘을 빼고, 손목을 부드럽게 써서 채찍처럼 클럽을 던졌더니",
+      "channel": "파워스윙",
+      "duration": "0:06",
+      "durationSeconds": 6,
+      "presentation": "original",
+      "category": "드라이버",
+      "topics": [],
+      "tags": [],
+      "summary": "드라이버를 휘두르기 전에 어깨의 긴장을 덜어냅니다.",
+      "points": [
+        "드라이버를 휘두르기 전에 어깨의 긴장을 덜어냅니다.",
+        "손목을 부드럽게 써서 채찍처럼 클럽을 던지는 감각을 살핍니다.",
+        "공을 지나 피니시까지 스윙이 끊기지 않는지 시범과 비교합니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "어깨와 손목을 부드럽게 쓰는 드라이버 시범"
+        }
+      ],
+      "question": "공을 지나 피니시까지 스윙이 끊기지 않는지 시범과 비교합니다.",
+      "observationPractice": {
+        "action": "드라이버를 휘두르기 전에 어깨의 긴장을 덜어냅니다.",
+        "feel": "손목을 부드럽게 써서 채찍처럼 클럽을 던지는 감각을 살핍니다."
+      },
+      "practicalSummary": {
+        "action": "드라이버를 휘두르기 전에 어깨의 긴장을 덜어냅니다.",
+        "feel": "손목을 부드럽게 써서 채찍처럼 클럽을 던지는 감각을 살핍니다.",
+        "check": "공을 지나 피니시까지 스윙이 끊기지 않는지 시범과 비교합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 제목과 드라이버 시범",
+      "addedAt": "2026-12-26",
+      "publishedAt": "2026-12-25",
+      "userClassification": "우선 연습",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=VUg8-fgI_3c"
+    }
+  },
+  {
+    "group": "downswing-tempo",
+    "club": "driver",
+    "video": {
+      "id": "FZUWehwKMDU",
+      "title": "드라이버 · 헤드를 가속하는 리듬과 백스윙 공간",
+      "originalTitle": "여기서 던지는 순간 바로 40m 늘어나요!",
+      "channel": "땡그랑TV (MASTERGOLF)",
+      "duration": "18:05",
+      "durationSeconds": 1085,
+      "presentation": "original",
+      "category": "드라이버",
+      "topics": [],
+      "tags": [],
+      "summary": "빠르게, 느리게, 다시 빠르게 휘두르며 오른팔을 자연스럽게 펴는 시점을 찾습니다.",
+      "points": [
+        "빠르게, 느리게, 다시 빠르게 휘두르며 오른팔을 자연스럽게 펴는 시점을 찾습니다.",
+        "어깨 회전과 팔의 움직임에 왼쪽 무릎을 연결해 클럽이 내려올 공간을 만듭니다.",
+        "중심축을 유지한 채 클럽을 억지로 끌어내리지 않아도 헤드가 내려오는지 봅니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "힘을 쓰는 타이밍과 오른팔"
+        },
+        {
+          "s": 302,
+          "label": "공이 왼쪽으로 감기는 원인"
+        },
+        {
+          "s": 558,
+          "label": "힘을 뺀 백스윙"
+        },
+        {
+          "s": 778,
+          "label": "회전 중 중심축 유지"
+        },
+        {
+          "s": 938,
+          "label": "클럽이 내려올 공간 만들기"
+        }
+      ],
+      "question": "중심축을 유지한 채 클럽을 억지로 끌어내리지 않아도 헤드가 내려오는지 봅니다.",
+      "observationPractice": {
+        "action": "빠르게, 느리게, 다시 빠르게 휘두르며 오른팔을 자연스럽게 펴는 시점을 찾습니다.",
+        "feel": "어깨 회전과 팔의 움직임에 왼쪽 무릎을 연결해 클럽이 내려올 공간을 만듭니다."
+      },
+      "practicalSummary": {
+        "action": "빠르게, 느리게, 다시 빠르게 휘두르며 오른팔을 자연스럽게 펴는 시점을 찾습니다.",
+        "feel": "어깨 회전과 팔의 움직임에 왼쪽 무릎을 연결해 클럽이 내려올 공간을 만듭니다.",
+        "check": "중심축을 유지한 채 클럽을 억지로 끌어내리지 않아도 헤드가 내려오는지 봅니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 설명과 제작자 타임라인",
+      "addedAt": "2026-12-26",
+      "publishedAt": "2026-12-25",
+      "userClassification": "우선 연습",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=FZUWehwKMDU"
+    }
+  },
+  {
+    "group": "downswing-shift",
+    "club": "iron",
+    "video": {
+      "id": "QxJMRlQmJlI",
+      "title": "7번 아이언 · 손보다 하체가 먼저 움직이는 다운스윙",
+      "originalTitle": "골프 인생, 이 순서를 알기 전과 후로 나뉩니다 (7번 119m→166m)",
+      "channel": "한인규프로",
+      "duration": "7:23",
+      "durationSeconds": 443,
+      "presentation": "original",
+      "category": "아이언",
+      "topics": [],
+      "tags": [],
+      "summary": "백스윙 탑에서 한 박자 기다리고 왼팔과 클럽의 각을 유지하며 하체를 엽니다.",
+      "points": [
+        "백스윙 탑에서 한 박자 기다리고 왼팔과 클럽의 각을 유지하며 하체를 엽니다.",
+        "손이 오른쪽 주머니까지 내려온 뒤 공을 맞히는 구간에서 속도를 높입니다.",
+        "골반을 돌릴 때 엉덩이가 공 쪽으로 밀려나지 않는지 확인합니다."
+      ],
+      "moments": [
+        {
+          "s": 110,
+          "label": "손부터 내릴 때와 하체로 내릴 때의 샷 비교"
+        },
+        {
+          "s": 177,
+          "label": "골반 회전과 손목 각도"
+        },
+        {
+          "s": 245,
+          "label": "엉덩이가 앞으로 나오지 않는 하체 사용"
+        },
+        {
+          "s": 375,
+          "label": "탑에서 기다리며 임팩트에 힘 싣기"
+        }
+      ],
+      "question": "골반을 돌릴 때 엉덩이가 공 쪽으로 밀려나지 않는지 확인합니다.",
+      "observationPractice": {
+        "action": "백스윙 탑에서 한 박자 기다리고 왼팔과 클럽의 각을 유지하며 하체를 엽니다.",
+        "feel": "손이 오른쪽 주머니까지 내려온 뒤 공을 맞히는 구간에서 속도를 높입니다."
+      },
+      "practicalSummary": {
+        "action": "백스윙 탑에서 한 박자 기다리고 왼팔과 클럽의 각을 유지하며 하체를 엽니다.",
+        "feel": "손이 오른쪽 주머니까지 내려온 뒤 공을 맞히는 구간에서 속도를 높입니다.",
+        "check": "골반을 돌릴 때 엉덩이가 공 쪽으로 밀려나지 않는지 확인합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 설명과 한국어 자막",
+      "addedAt": "2026-12-26",
+      "publishedAt": "2026-12-23",
+      "userClassification": "우선 연습",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=QxJMRlQmJlI"
+    }
+  }
+]);

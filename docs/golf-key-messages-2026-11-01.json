@@ -4636,6 +4636,94 @@
           "label": "그립 끝이 바깥으로 밀리는지 확인"
         }
       ]
+    },
+    {
+      "id": "v1gU_5Tvxs0",
+      "source": "https://www.youtube.com/watch?v=v1gU_5Tvxs0",
+      "message": "백스윙 끝에서 오른손으로 밀지 말고 클럽이 내려오는 동안 몸을 먼저 돌립니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-26",
+      "moments": [
+        {
+          "s": 0,
+          "label": "도끼가 떨어지는 감각"
+        },
+        {
+          "s": 21,
+          "label": "두 손의 역할과 다운스윙 순서"
+        },
+        {
+          "s": 48,
+          "label": "오른손을 일찍 쓸 때의 차이"
+        }
+      ]
+    },
+    {
+      "id": "VUg8-fgI_3c",
+      "source": "https://www.youtube.com/watch?v=VUg8-fgI_3c",
+      "message": "드라이버를 휘두르기 전에 어깨의 긴장을 덜어냅니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-26",
+      "moments": [
+        {
+          "s": 0,
+          "label": "어깨와 손목을 부드럽게 쓰는 드라이버 시범"
+        }
+      ]
+    },
+    {
+      "id": "FZUWehwKMDU",
+      "source": "https://www.youtube.com/watch?v=FZUWehwKMDU",
+      "message": "빠르게, 느리게, 다시 빠르게 휘두르며 오른팔을 자연스럽게 펴는 시점을 찾습니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-26",
+      "moments": [
+        {
+          "s": 0,
+          "label": "힘을 쓰는 타이밍과 오른팔"
+        },
+        {
+          "s": 302,
+          "label": "공이 왼쪽으로 감기는 원인"
+        },
+        {
+          "s": 558,
+          "label": "힘을 뺀 백스윙"
+        },
+        {
+          "s": 778,
+          "label": "회전 중 중심축 유지"
+        },
+        {
+          "s": 938,
+          "label": "클럽이 내려올 공간 만들기"
+        }
+      ]
+    },
+    {
+      "id": "QxJMRlQmJlI",
+      "source": "https://www.youtube.com/watch?v=QxJMRlQmJlI",
+      "message": "백스윙 탑에서 한 박자 기다리고 왼팔과 클럽의 각을 유지하며 하체를 엽니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-26",
+      "moments": [
+        {
+          "s": 110,
+          "label": "손부터 내릴 때와 하체로 내릴 때의 샷 비교"
+        },
+        {
+          "s": 177,
+          "label": "골반 회전과 손목 각도"
+        },
+        {
+          "s": 245,
+          "label": "엉덩이가 앞으로 나오지 않는 하체 사용"
+        },
+        {
+          "s": 375,
+          "label": "탑에서 기다리며 임팩트에 힘 싣기"
+        }
+      ]
     }
   ],
   "updatedAt": "2026-11-05"
