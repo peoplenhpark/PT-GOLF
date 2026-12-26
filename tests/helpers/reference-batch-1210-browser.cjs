@@ -66,10 +66,24 @@ await p.evaluate(date=>{const i=GolfContent.videos.findIndex(v=>v.id==='hd9RdzHc
 await p.goto(base+'#golf/group/recommended?golfSeen=all');await p.locator('.g-recommended').waitFor();assert.equal(await p.locator('.g-summary-row').count(),50);const guide=p.locator('.g-recommendation-guide');assert.equal(await guide.getAttribute('open'),null);assert(await guide.evaluate(e=>!!(e.compareDocumentPosition(e.parentElement.querySelector('.g-summary-list'))&Node.DOCUMENT_POSITION_FOLLOWING)));for(const width of [320,390,430])for(const theme of ['light','dark']){await p.setViewportSize({width,height:667});await p.evaluate(t=>{document.documentElement.dataset.theme=t;scrollTo(0,0);},theme);const bounds=await guide.locator('summary').boundingBox();assert(bounds.y>=0&&bounds.y+bounds.height<667,JSON.stringify({width,theme,bounds,scroll:await p.evaluate(()=>scrollY)}));assert(bounds.height>=44);await guide.locator('summary').tap();assert.equal(await guide.getAttribute('open'),'');assert.equal(await guide.locator('a:visible').count(),7);assert(await guide.locator('a').evaluateAll(es=>es.every(e=>e.getBoundingClientRect().height>=44)));assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await guide.locator('summary').tap();assert.equal(await guide.getAttribute('open'),null);}
 await p.setViewportSize({width:320,height:667});
 const channels=p.locator('.g-channel-filter a');
+const assertNewestRecommendations=async()=>{
+  const rows=await p.locator('.g-recommended .g-summary-row').evaluateAll(es=>{
+    const order=new Map(GolfContent.videos.map((v,index)=>[v.id,{date:Date.parse(v.addedAt)||0,index}]));
+    return es.map(e=>order.get(e.dataset.summaryId));
+  });
+  assert.deepEqual(rows,[...rows].sort((a,b)=>b.date-a.date||a.index-b.index));
+};
+await assertNewestRecommendations();
+await p.locator('[data-g-seen=unseen]').tap();
+await p.locator('[data-g-seen=unseen][aria-current]').waitFor();
+await assertNewestRecommendations();
+await p.locator('[data-g-seen=all]').tap();
+await p.locator('[data-g-seen=all][aria-current]').waitFor();
 for(const [i,count] of [[1,20],[2,15],[3,1],[4,6],[5,2],[6,5],[0,50]]){
   await channels.nth(i).tap();
   await p.waitForFunction(n=>document.querySelectorAll('.g-recommended .g-summary-row').length===n,count);
   assert.equal(await channels.nth(i).getAttribute('aria-current'),'page');
+  await assertNewestRecommendations();
   assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
   if(i===3){
     await p.locator('[data-g-seen=unseen]').tap();

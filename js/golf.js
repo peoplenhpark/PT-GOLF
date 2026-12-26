@@ -305,7 +305,13 @@ window.GolfHub = (() => {
       items.sort(newestFirst);
       return '<section class="g-video-section g-'+selected+'"><h2>'+title+' <small>'+items.length+'편</small></h2>'+threeLineList(videoSummaryRows(items))+(items.length?'':'<p role="status">현재 조건에 맞는 '+title+' 영상이 없습니다.</p>')+'</section>';
     }
-    if(selected==='recommended'){const channel=recommendedChannel();const items=collection.map(id=>list.find(v=>v.id===id)).filter(v=>v&&(!channel||v.channel===channel));return '<section class="g-video-section g-recommended"><h2>추천 <small>'+items.length+'편</small></h2>'+threeLineList(videoSummaryRows(items))+(items.length?'':'<p role="status">현재 조건에 맞는 추천 영상이 없습니다.</p>')+'</section>'; }
+    if(selected==='recommended'){
+      const channel=recommendedChannel();
+      const items=collection.map(id=>list.find(v=>v.id===id))
+        .filter(v=>v&&(!channel||v.channel===channel))
+        .sort(newestFirst);
+      return '<section class="g-video-section g-recommended"><h2>추천 <small>'+items.length+'편</small></h2>'+threeLineList(videoSummaryRows(items))+(items.length?'':'<p role="status">현재 조건에 맞는 추천 영상이 없습니다.</p>')+'</section>';
+    }
     if(selected==='left-arm-relax'){
       const items=collection.map(id=>list.find(v=>v.id===id)).filter(Boolean);
       return `<section class="g-video-section"><h2>${leftArmFocusTitle} <small>${items.length}편</small></h2>${threeLineList(videoSummaryRows(items))}${items.length?`<details class="g-category-guide"><summary>연습 순서·확인</summary><ol>${leftArmFocusCards(items,true)}</ol></details>`:'<p class="g-muted">조건에 맞는 영상이 없습니다.</p>'}</section>`;
