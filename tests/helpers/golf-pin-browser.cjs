@@ -30,9 +30,9 @@ module.exports=async(browser,base)=>{
    await p.goto(base+'#'+route);await p.locator('.g-category-tools>summary').click();await p.locator('.g-daily-pin').waitFor();assert(await p.locator('.g-daily-actions a[href="#golf/now"]').isVisible());
    assert(await p.evaluate(()=>document.querySelector('.g-daily-pin').compareDocumentPosition(document.querySelector('.g-library-heading'))&Node.DOCUMENT_POSITION_FOLLOWING));
   }
-  assert.equal(await p.locator('.g-summary-detail').first().getAttribute('href'),'#golf/videos/hxXJnJRKKcE');
+  {await require('./check-video-order.cjs')(p);assert.equal(await p.locator('.g-summary-detail[href="#golf/videos/hxXJnJRKKcE"]').count(),1);}
   await p.goto(base+'#golf/group/all?golfClub=iron');await p.locator('.g-club-filters').waitFor({state:'attached'});assert.equal(await p.locator('.g-daily-pin').count(),0);
-  await p.goto(base+'#golf/group/backswing');await p.locator('.g-summary-row').first().waitFor();assert.equal(await p.locator('.g-summary-detail').first().getAttribute('href'),'#golf/videos/2tam4sbJQtM');
+  await p.goto(base+'#golf/group/backswing');await p.locator('.g-summary-row').first().waitFor();{await require('./check-video-order.cjs')(p);assert.equal(await p.locator('.g-summary-detail[href="#golf/videos/2tam4sbJQtM"]').count(),1);}
   await p.clock.setFixedTime(new Date('2030-01-01T12:00:00+09:00'));await p.goto(base+'#golf/group/recent');await p.locator('.g-category-tools>summary').click();await p.locator('.g-daily-pin').waitFor();assert.match(await p.locator('.g-video-section header').innerText(),/0편/);
   assert.deepEqual(errors,[]);console.log('PASS: focused Now without old pins, library practice guide with visible 3+3, correct video/memo, club filters, recent expiry, old backswing pin and mobile themes.');
  }finally{await context.close();}
