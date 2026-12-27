@@ -5153,6 +5153,58 @@
           "label": "비거리 점검 · 시작"
         }
       ]
+    },
+    {
+      "id": "cFllM5g1hwU",
+      "source": "https://www.youtube.com/watch?v=cFllM5g1hwU",
+      "message": "김세연 프로가 골프 스윙을 쉽게 하는 방법을 소개합니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "골프 스윙 설명 · 시작"
+        }
+      ]
+    },
+    {
+      "id": "gik3rLW4pak",
+      "source": "https://www.youtube.com/watch?v=gik3rLW4pak",
+      "message": "클럽 헤드를 쉽게 던지는 방법을 다룬 영상입니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "헤드 던지기 · 시작"
+        }
+      ]
+    },
+    {
+      "id": "TjIeRoSb5_Y",
+      "source": "https://www.youtube.com/watch?v=TjIeRoSb5_Y",
+      "message": "아이언과 드라이버는 클럽을 보내는 목표점을 다르게 잡습니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "아이언과 드라이버의 경로 비교"
+        }
+      ]
+    },
+    {
+      "id": "45IvkKPhRdY",
+      "source": "https://www.youtube.com/watch?v=45IvkKPhRdY",
+      "message": "클럽을 가볍게 흔들어 리듬을 만든 뒤 스윙합니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "리듬을 이용한 힘 빼기"
+        }
+      ]
     }
   ],
   "updatedAt": "2026-11-05"

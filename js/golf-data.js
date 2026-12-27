@@ -16214,6 +16214,198 @@ window.GolfContent.removedVideoIds=["zT6zJCJ59js","JhE2A-kCaLI","0HjpF1MOwAw","2
   c.recommendedChannels.push({name:"행님의 팁",url:"https://www.youtube.com/channel/UC0lrtNgL5v8Hwl9TiGHKjaw"});
 })(window.GolfContent,[
   {
+    "group": "downswing-path",
+    "club": "both",
+    "video": {
+      "id": "TjIeRoSb5_Y",
+      "title": "스윙 시범 영상 · 아이언은 가파르게, 드라이버는 옆으로",
+      "originalTitle": "아이언은 가파르게, 드라이버는 옆으로 던져! #골프 #골프스윙 #골프레슨 #골프팁 #golf #golfswing #golflesson #golftips",
+      "channel": "툭스장인 정용훈",
+      "duration": "0:13",
+      "durationSeconds": 13,
+      "presentation": "original",
+      "category": "스윙 일반",
+      "topics": [],
+      "tags": [
+        "스윙 시범"
+      ],
+      "summary": "아이언과 드라이버는 클럽을 보내는 목표점을 다르게 잡습니다.",
+      "points": [
+        "아이언과 드라이버는 클럽을 보내는 목표점을 다르게 잡습니다.",
+        "아이언은 그립 끝과 왼손날이 공을 향해 가파르게 내려옵니다.",
+        "드라이버는 물수제비를 뜨듯 목표 쪽으로 완만하게 던집니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "아이언과 드라이버의 경로 비교"
+        }
+      ],
+      "question": "드라이버는 물수제비를 뜨듯 목표 쪽으로 완만하게 던집니다.",
+      "observationPractice": {
+        "action": "아이언과 드라이버는 클럽을 보내는 목표점을 다르게 잡습니다.",
+        "feel": "아이언은 그립 끝과 왼손날이 공을 향해 가파르게 내려옵니다."
+      },
+      "practicalSummary": {
+        "action": "아이언과 드라이버는 클럽을 보내는 목표점을 다르게 잡습니다.",
+        "feel": "아이언은 그립 끝과 왼손날이 공을 향해 가파르게 내려옵니다.",
+        "check": "드라이버는 물수제비를 뜨듯 목표 쪽으로 완만하게 던집니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 설명",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-11-13",
+      "userClassification": "시범 영상",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=TjIeRoSb5_Y"
+    }
+  },
+  {
+    "group": "follow-relax",
+    "club": "unknown",
+    "video": {
+      "id": "45IvkKPhRdY",
+      "title": "스윙 시범 영상 · 흔들며 힘 빼고 헤드 무게 느끼기",
+      "originalTitle": "흔들흔들 툭툭이 힘 빼는데 최고입니다! #골프 #골프스윙 #골프레슨 #골프팁 #golf #golfswing #golflesson #golftips",
+      "channel": "툭스장인 정용훈",
+      "duration": "0:08",
+      "durationSeconds": 8,
+      "presentation": "original",
+      "category": "스윙 일반",
+      "topics": [],
+      "tags": [
+        "스윙 시범"
+      ],
+      "summary": "클럽을 가볍게 흔들어 리듬을 만든 뒤 스윙합니다.",
+      "points": [
+        "클럽을 가볍게 흔들어 리듬을 만든 뒤 스윙합니다.",
+        "손과 팔의 힘이 빠지면서 헤드 무게가 느껴지는지 봅니다.",
+        "헤드가 반대 방향으로 돌아오는 반동을 이용해 속도를 냅니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "리듬을 이용한 힘 빼기"
+        }
+      ],
+      "question": "헤드가 반대 방향으로 돌아오는 반동을 이용해 속도를 냅니다.",
+      "observationPractice": {
+        "action": "클럽을 가볍게 흔들어 리듬을 만든 뒤 스윙합니다.",
+        "feel": "손과 팔의 힘이 빠지면서 헤드 무게가 느껴지는지 봅니다."
+      },
+      "practicalSummary": {
+        "action": "클럽을 가볍게 흔들어 리듬을 만든 뒤 스윙합니다.",
+        "feel": "손과 팔의 힘이 빠지면서 헤드 무게가 느껴지는지 봅니다.",
+        "check": "헤드가 반대 방향으로 돌아오는 반동을 이용해 속도를 냅니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 설명",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-12-17",
+      "userClassification": "시범 영상",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=45IvkKPhRdY"
+    }
+  },
+  {
+    "group": "common",
+    "club": "unknown",
+    "video": {
+      "id": "cFllM5g1hwU",
+      "title": "김세연 프로의 쉬운 골프 스윙",
+      "originalTitle": "쉅게 잘치는 골프스윙 #골프레슨",
+      "channel": "김세연프로 - 비케이골프",
+      "duration": "1:41",
+      "durationSeconds": 101,
+      "presentation": "original",
+      "category": "스윙 일반",
+      "topics": [],
+      "tags": [],
+      "summary": "김세연 프로가 골프 스윙을 쉽게 하는 방법을 소개합니다.",
+      "points": [
+        "김세연 프로가 골프 스윙을 쉽게 하는 방법을 소개합니다.",
+        "제목에는 특정 클럽이나 교정할 동작이 명시되지 않았습니다.",
+        "전체 스윙을 먼저 보고 내가 어렵게 느끼는 구간과 비교합니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "골프 스윙 설명 · 시작"
+        }
+      ],
+      "question": "전체 스윙을 먼저 보고 내가 어렵게 느끼는 구간과 비교합니다.",
+      "observationPractice": {
+        "action": "김세연 프로가 골프 스윙을 쉽게 하는 방법을 소개합니다.",
+        "feel": "제목에는 특정 클럽이나 교정할 동작이 명시되지 않았습니다."
+      },
+      "practicalSummary": {
+        "action": "김세연 프로가 골프 스윙을 쉽게 하는 방법을 소개합니다.",
+        "feel": "제목에는 특정 클럽이나 교정할 동작이 명시되지 않았습니다.",
+        "check": "전체 스윙을 먼저 보고 내가 어렵게 느끼는 구간과 비교합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 제목 기준 · 세부 동작 미확인",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-12-18",
+      "userClassification": "스윙 일반",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=cFllM5g1hwU"
+    }
+  },
+  {
+    "group": "impact-release",
+    "club": "unknown",
+    "video": {
+      "id": "gik3rLW4pak",
+      "title": "김세연 프로의 헤드 던지기",
+      "originalTitle": "헤드를 쉽게 던지는 방법 #골프레슨",
+      "channel": "김세연프로 - 비케이골프",
+      "duration": "1:23",
+      "durationSeconds": 83,
+      "presentation": "original",
+      "category": "스윙 일반",
+      "topics": [],
+      "tags": [],
+      "summary": "클럽 헤드를 쉽게 던지는 방법을 다룬 영상입니다.",
+      "points": [
+        "클럽 헤드를 쉽게 던지는 방법을 다룬 영상입니다.",
+        "손이 움직이는 방향과 헤드가 지나가는 경로를 나누어 살펴봅니다.",
+        "다시 볼 때는 헤드를 보내는 시점에 집중해 내 스윙과 비교합니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "헤드 던지기 · 시작"
+        }
+      ],
+      "question": "다시 볼 때는 헤드를 보내는 시점에 집중해 내 스윙과 비교합니다.",
+      "observationPractice": {
+        "action": "클럽 헤드를 쉽게 던지는 방법을 다룬 영상입니다.",
+        "feel": "손이 움직이는 방향과 헤드가 지나가는 경로를 나누어 살펴봅니다."
+      },
+      "practicalSummary": {
+        "action": "클럽 헤드를 쉽게 던지는 방법을 다룬 영상입니다.",
+        "feel": "손이 움직이는 방향과 헤드가 지나가는 경로를 나누어 살펴봅니다.",
+        "check": "다시 볼 때는 헤드를 보내는 시점에 집중해 내 스윙과 비교합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 제목 기준",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-12-17",
+      "userClassification": "스윙 일반",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=gik3rLW4pak"
+    }
+  },
+  {
     "group": "common",
     "club": "unknown",
     "video": {
