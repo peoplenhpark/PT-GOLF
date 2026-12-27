@@ -41,14 +41,21 @@ window.GolfHub = (() => {
     const only=view.golfArchive==='only',count=allVideos().filter(v=>isArchived(v.id)).length;
     return `<button type="button" class="g-btn g-archive-filter" data-g="archive-filter">${only?'‹ 연습 영상':'보관영상 · '+count}</button>`;
   }
-  function clubFilters(view,list,pathOverride) {
+  function clubLinks(view,list,pathOverride,compact=false) {
     const path=pathOverride||(view.golfTab==='key-messages'?'#golf/key-messages':view.golfTab==='video-favorites'?'#golf/video-favorites':view.golfTab==='screen'?'#golf/screen':view.golfGroup?groupHref(view.golfGroup):'#golf/group/all');
     const options=[['','전체'],...Object.entries(content.clubLabels)];
-    return `<nav class="g-club-filters" aria-label="클럽 적용 필터">${options.map(([value,label])=>{
+    return `<nav class="g-club-filters${compact?" g-demo-clubs":""}" aria-label="클럽 적용 필터">${options.map(([value,label])=>{
       const params=[['golfQuery',view.golfQuery],['golfTopic',view.golfTopic],['golfClub',value],['golfArchive',view.golfArchive],['cat',view.golfTab==='key-messages'?view.cat:null]].filter(([,v])=>v).map(([k,v])=>k+'='+encodeURIComponent(v)).join('&');
       const count=value?list.filter(v=>content.clubFor(v).value===value).length:list.length;
+      if(compact&&value&&count===0&&selectedClub()!==value)return '';
       return `<a data-g-club="${value}" href="${e(path+(params?'?'+params:''))}" ${selectedClub()===value?'aria-current="page"':''}>${label} <small>${count}</small></a>`;
-    }).join('')}</nav>${archiveFilter(view)}<p class="g-club-help">아이언·드라이버는 확인한 설명·시범의 범위입니다. 공통 적용은 같은 핵심을 두 클럽에 설명한 경우입니다.</p>`;
+    }).join('')}</nav>`;
+  }
+  function clubFilters(view,list,pathOverride) {
+    return clubLinks(view,list,pathOverride)+clubExtras(view);
+  }
+  function clubExtras(view){
+    return `${archiveFilter(view)}<p class="g-club-help">아이언·드라이버는 확인한 설명·시범의 범위입니다. 공통 적용은 같은 핵심을 두 클럽에 설명한 경우입니다.</p>`;
   }
   function preserveClubLinks(html) {
     if(!selectedClub()&&current?.golfArchive!=='only')return html;
@@ -239,7 +246,7 @@ window.GolfHub = (() => {
   }
   function videoGroupNav(selected,clubControls='') {
     const parent=sectionFor(selected),home=!selected;
-    const title=parent?.title||({'left-arm-relax':leftArmFocusTitle,all:'전체 영상',recommended:'추천',priority:'우선 연습',first:'우선 노출',recent:'최근 등록',favorites:'즐겨찾기',common:'여러 구간 연결',review:'미분류 · 사용자 판단',shots:'실전 샷',wood:'우드','short-game':'어프로치','pro-swings':'스윙 시범'}[selected])||'영상 모아보기';
+    const title=parent?.title||({'left-arm-relax':leftArmFocusTitle,all:'전체 영상',recommended:'추천',priority:'우선 연습',first:'우선 노출',demo:'시범',recent:'최근 등록',favorites:'즐겨찾기',common:'여러 구간 연결',review:'미분류 · 사용자 판단',shots:'실전 샷',wood:'우드','short-game':'어프로치','pro-swings':'스윙 시범'}[selected])||'영상 모아보기';
     const subgroups=parent&&parent.groups.length>1?parent.groups.map(id=>videoGroups().find(g=>g.id===id)).filter(Boolean):[];
     const pin=selected!=='favorites'&&[null,'all','recent','common'].includes(selected)&&!current.golfTopic&&!(current.golfQuery||'').trim()?dailyPracticePin(true):'';
     return (subgroups.length?'<nav class="g-subsections" aria-label="'+e(parent.title)+' 하위 섹션"><a href="'+groupHref(parent.id)+'" '+(parent.id===selected?'aria-current="page"':'')+'>'+e(parent.title)+' 전체</a>'+subgroups.map((g,i)=>'<a href="'+groupHref(g.id)+'" '+(g.id===selected?'aria-current="page"':'')+'><span class="g-step-number">'+(i+1)+'</span>'+e(g.title)+' <small>'+groupCount([g.id])+'편</small></a>').join('')+'</nav>':'')+'<details class="g-category-tools"><summary>설명·필터·찾기'+(selectedClub()?' · '+e(content.clubLabels[selectedClub()]||selectedClub()):'')+'</summary>'+pin+'<div class="g-library-heading"><h2>영상 모아보기</h2><p>현재 레슨을 기준으로 필요한 자료를 골라 보세요.</p></div>'+
@@ -617,7 +624,10 @@ window.GolfHub = (() => {
     if(tab==='videos'||favoriteOnly){
       const scope=listedVideos().filter(v=>(selectedGroup!=='recent'||recent.some(r=>r.id===v.id))&&(!favoriteOnly||videoNote(v.id).favorite)&&matches({...v,...state.videoNotes[v.id]},view)).filter(v=>!selectedGroup||['all','recent'].includes(selectedGroup)||(collectionFor(selectedGroup)||[]).includes(v.id)||groupIdsFor(selectedGroup).includes(content.videoGroupFor(v)?.id)||(content.videoGroupFor(v)?.id==='common'&&[...(v.sharedSections||[]),...(v.sharedGroups||[])].includes(selectedGroup)));
       if(isAllVideos)body+=leftArmFocusLink();
-      body+=videoGroupNav(favoriteOnly?'favorites':selectedGroup,clubFilters(view,scope));
+      if(selectedGroup==='demo'&&!favoriteOnly){
+        const demos=scope.filter(v=>demoIds.includes(v.id));
+        body+=clubLinks(view,demos,groupHref('demo'),true)+videoGroupNav('demo',clubExtras(view));
+      }else body+=videoGroupNav(favoriteOnly?'favorites':selectedGroup,clubFilters(view,scope));
       if(isAllVideos)body+=ironRelaxPracticePin()+rightArmPracticePin()+window.GolfPractice.lessonBridge(state,'videos');
       body+=recentSection+(featured.length?`<section class="g-featured-video" aria-labelledby="g-featured-title"><h2 id="g-featured-title">기본영상</h2><p class="g-meta">${featured.length}편${featured[0]?.id===content.featuredVideoId?' · 첫 영상 상단 고정':''}</p><div class="g-video-grid">${featured.map(compactCard).join('')}</div></section>`:'');
     }else {
