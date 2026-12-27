@@ -5140,6 +5140,19 @@
           "label": "백스윙 시소 원리 · 시작"
         }
       ]
+    },
+    {
+      "id": "SFWqpRG9odU",
+      "source": "https://www.youtube.com/watch?v=SFWqpRG9odU",
+      "message": "나병관 프로가 비거리가 나지 않는 원인을 다루는 영상입니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "비거리 점검 · 시작"
+        }
+      ]
     }
   ],
   "updatedAt": "2026-11-05"

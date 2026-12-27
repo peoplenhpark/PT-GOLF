@@ -16208,11 +16208,58 @@ window.GolfContent.removedVideoIds=["zT6zJCJ59js","JhE2A-kCaLI","0HjpF1MOwAw","2
     c.referenceCategories[id]=v.category;
   }
   const golfIds=rows.map(r=>r.video.id);
-  const batch={id:'20261227',title:'이번 추가 영상',requestedAt:'2026-12-27',golfIds,exerciseIds:[],practice:["uvREHQpq-Nc","0IDr_eRewqw","CYtNuYe__Ew","lgkox06ECoQ","-c33FKxnXxc","7InJ1DBTRTY","VjKyeO_edfI","8rwEC7KQE90","-FgZq1vJ774","Jr9SRAzO-FE","pM8pzNKxy4w","Vf43oHKXjpg"],first:[]};
+  const batch={id:'20261227',title:'이번 추가 영상',requestedAt:'2026-12-27',golfIds,exerciseIds:[],practice:["SFWqpRG9odU","uvREHQpq-Nc","0IDr_eRewqw","CYtNuYe__Ew","lgkox06ECoQ","-c33FKxnXxc","7InJ1DBTRTY","VjKyeO_edfI","8rwEC7KQE90","-FgZq1vJ774","Jr9SRAzO-FE","pM8pzNKxy4w","Vf43oHKXjpg"],first:[]};
   c.referenceCollections.push(batch);
   c.referenceCollection=batch;
   c.recommendedChannels.push({name:"행님의 팁",url:"https://www.youtube.com/channel/UC0lrtNgL5v8Hwl9TiGHKjaw"});
 })(window.GolfContent,[
+  {
+    "group": "common",
+    "club": "unknown",
+    "video": {
+      "id": "SFWqpRG9odU",
+      "title": "나병관 프로의 비거리 점검",
+      "originalTitle": "대부분 이걸 못해서 거리가 안납니다 #나병관프로 #골프 #golf #ゴルフ",
+      "channel": "밉지않은 골프만랩 고순이",
+      "duration": "0:47",
+      "durationSeconds": 47,
+      "presentation": "original",
+      "category": "스윙 일반",
+      "topics": [],
+      "tags": [],
+      "summary": "나병관 프로가 비거리가 나지 않는 원인을 다루는 영상입니다.",
+      "points": [
+        "나병관 프로가 비거리가 나지 않는 원인을 다루는 영상입니다.",
+        "제목과 설명에는 구체적인 교정 동작이 명시되지 않았습니다.",
+        "연습 전 영상에서 지적하는 동작과 내 스윙의 차이를 먼저 확인합니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "비거리 점검 · 시작"
+        }
+      ],
+      "question": "연습 전 영상에서 지적하는 동작과 내 스윙의 차이를 먼저 확인합니다.",
+      "observationPractice": {
+        "action": "나병관 프로가 비거리가 나지 않는 원인을 다루는 영상입니다.",
+        "feel": "제목과 설명에는 구체적인 교정 동작이 명시되지 않았습니다."
+      },
+      "practicalSummary": {
+        "action": "나병관 프로가 비거리가 나지 않는 원인을 다루는 영상입니다.",
+        "feel": "제목과 설명에는 구체적인 교정 동작이 명시되지 않았습니다.",
+        "check": "연습 전 영상에서 지적하는 동작과 내 스윙의 차이를 먼저 확인합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 제목과 설명 기준 · 세부 동작 미확인",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-12-19",
+      "userClassification": "우선 연습",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=SFWqpRG9odU"
+    }
+  },
   {
     "group": "downswing-tempo",
     "club": "unknown",
