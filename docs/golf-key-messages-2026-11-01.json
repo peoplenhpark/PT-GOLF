@@ -5036,6 +5036,58 @@
           "label": "하체 리드와 클럽 속도"
         }
       ]
+    },
+    {
+      "id": "uvREHQpq-Nc",
+      "source": "https://www.youtube.com/watch?v=uvREHQpq-Nc",
+      "message": "왼팔 움직임을 늦추면서 헤드를 뿌리는 동작을 살펴봅니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "왼팔 감속과 헤드 릴리스 · 시작"
+        }
+      ]
+    },
+    {
+      "id": "tmM_mi7G0QA",
+      "source": "https://www.youtube.com/watch?v=tmM_mi7G0QA",
+      "message": "드라이버를 휘두를 때 팔과 손목을 펴는 동작에 집중합니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "팔과 손목을 펴고 회전 · 시작"
+        }
+      ]
+    },
+    {
+      "id": "zH4U_ojPDVw",
+      "source": "https://www.youtube.com/watch?v=zH4U_ojPDVw",
+      "message": "팔과 몸의 힘을 덜어 내고 클럽을 자연스럽게 떨어뜨립니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "힘을 뺀 드라이버 드릴"
+        }
+      ]
+    },
+    {
+      "id": "sKk_WXbsP4c",
+      "source": "https://www.youtube.com/watch?v=sKk_WXbsP4c",
+      "message": "드라이버 헤드를 채찍처럼 보내는 동작을 살펴봅니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "드라이버 헤드 가속 · 시작"
+        }
+      ]
     }
   ],
   "updatedAt": "2026-11-05"

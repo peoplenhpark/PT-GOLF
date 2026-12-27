@@ -16208,11 +16208,199 @@ window.GolfContent.removedVideoIds=["zT6zJCJ59js","JhE2A-kCaLI","0HjpF1MOwAw","2
     c.referenceCategories[id]=v.category;
   }
   const golfIds=rows.map(r=>r.video.id);
-  const batch={id:'20261227',title:'이번 추가 영상',requestedAt:'2026-12-27',golfIds,exerciseIds:[],practice:["0IDr_eRewqw","CYtNuYe__Ew","lgkox06ECoQ","-c33FKxnXxc","7InJ1DBTRTY","VjKyeO_edfI","8rwEC7KQE90","-FgZq1vJ774","Jr9SRAzO-FE","pM8pzNKxy4w","Vf43oHKXjpg"],first:[]};
+  const batch={id:'20261227',title:'이번 추가 영상',requestedAt:'2026-12-27',golfIds,exerciseIds:[],practice:["uvREHQpq-Nc","0IDr_eRewqw","CYtNuYe__Ew","lgkox06ECoQ","-c33FKxnXxc","7InJ1DBTRTY","VjKyeO_edfI","8rwEC7KQE90","-FgZq1vJ774","Jr9SRAzO-FE","pM8pzNKxy4w","Vf43oHKXjpg"],first:[]};
   c.referenceCollections.push(batch);
   c.referenceCollection=batch;
   c.recommendedChannels.push({name:"행님의 팁",url:"https://www.youtube.com/channel/UC0lrtNgL5v8Hwl9TiGHKjaw"});
 })(window.GolfContent,[
+  {
+    "group": "impact-release",
+    "club": "unknown",
+    "video": {
+      "id": "uvREHQpq-Nc",
+      "title": "왼팔에 브레이크를 걸어 헤드 보내기",
+      "originalTitle": "왼팔 브레이크 걸어보세요 헤드 미친듯이 뿌려집니다! #골프레슨 #골프스윙 #골프 #golf",
+      "channel": "강유정프로[골프미닛]",
+      "duration": "2:12",
+      "durationSeconds": 132,
+      "presentation": "original",
+      "category": "스윙 일반",
+      "topics": [],
+      "tags": [],
+      "summary": "왼팔 움직임을 늦추면서 헤드를 뿌리는 동작을 살펴봅니다.",
+      "points": [
+        "왼팔 움직임을 늦추면서 헤드를 뿌리는 동작을 살펴봅니다.",
+        "왼팔의 속도가 줄어드는 순간과 헤드가 지나가는 순간을 구분합니다.",
+        "왼팔과 헤드를 함께 끌고 갈 때와 헤드가 먼저 나갈 때를 비교합니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "왼팔 감속과 헤드 릴리스 · 시작"
+        }
+      ],
+      "question": "왼팔과 헤드를 함께 끌고 갈 때와 헤드가 먼저 나갈 때를 비교합니다.",
+      "observationPractice": {
+        "action": "왼팔 움직임을 늦추면서 헤드를 뿌리는 동작을 살펴봅니다.",
+        "feel": "왼팔의 속도가 줄어드는 순간과 헤드가 지나가는 순간을 구분합니다."
+      },
+      "practicalSummary": {
+        "action": "왼팔 움직임을 늦추면서 헤드를 뿌리는 동작을 살펴봅니다.",
+        "feel": "왼팔의 속도가 줄어드는 순간과 헤드가 지나가는 순간을 구분합니다.",
+        "check": "왼팔과 헤드를 함께 끌고 갈 때와 헤드가 먼저 나갈 때를 비교합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 제목 기준",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-12-21",
+      "userClassification": "우선 연습",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=uvREHQpq-Nc"
+    }
+  },
+  {
+    "group": "impact-release",
+    "club": "driver",
+    "video": {
+      "id": "tmM_mi7G0QA",
+      "title": "드라이버 팔과 손목을 편 상태에서 회전하기",
+      "originalTitle": "5타 줄이는 드라이버 ‘팔+손목 펴진 상태로 회전’👍🏻 #골프레슨 #골프 #드라이버스윙 #드라이버레슨",
+      "channel": "진근커플 jingeuncouple",
+      "duration": "0:52",
+      "durationSeconds": 52,
+      "presentation": "original",
+      "category": "드라이버",
+      "topics": [],
+      "tags": [],
+      "summary": "드라이버를 휘두를 때 팔과 손목을 펴는 동작에 집중합니다.",
+      "points": [
+        "드라이버를 휘두를 때 팔과 손목을 펴는 동작에 집중합니다.",
+        "팔과 손목을 편 상태에서 몸이 돌아가는 감각을 살펴봅니다.",
+        "팔이 펴지는 시점과 몸의 회전이 이어지는 순서를 비교합니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "팔과 손목을 펴고 회전 · 시작"
+        }
+      ],
+      "question": "팔이 펴지는 시점과 몸의 회전이 이어지는 순서를 비교합니다.",
+      "observationPractice": {
+        "action": "드라이버를 휘두를 때 팔과 손목을 펴는 동작에 집중합니다.",
+        "feel": "팔과 손목을 편 상태에서 몸이 돌아가는 감각을 살펴봅니다."
+      },
+      "practicalSummary": {
+        "action": "드라이버를 휘두를 때 팔과 손목을 펴는 동작에 집중합니다.",
+        "feel": "팔과 손목을 편 상태에서 몸이 돌아가는 감각을 살펴봅니다.",
+        "check": "팔이 펴지는 시점과 몸의 회전이 이어지는 순서를 비교합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 제목 기준",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-12-19",
+      "userClassification": "드라이버",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=tmM_mi7G0QA"
+    }
+  },
+  {
+    "group": "follow-relax",
+    "club": "driver",
+    "video": {
+      "id": "zH4U_ojPDVw",
+      "title": "드라이버 힘을 빼고 샤프트 탄성 느끼기",
+      "originalTitle": "힘 빼고 쳤더니 거리 더 늘었다는 드릴",
+      "channel": "골프좀보소?",
+      "duration": "0:11",
+      "durationSeconds": 11,
+      "presentation": "original",
+      "category": "드라이버",
+      "topics": [],
+      "tags": [],
+      "summary": "팔과 몸의 힘을 덜어 내고 클럽을 자연스럽게 떨어뜨립니다.",
+      "points": [
+        "팔과 몸의 힘을 덜어 내고 클럽을 자연스럽게 떨어뜨립니다.",
+        "샤프트의 탄성을 느끼며 채찍을 휘두르듯 클럽을 던집니다.",
+        "힘을 주고 칠 때와 힘을 뺄 때의 타격음과 비거리를 비교합니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "힘을 뺀 드라이버 드릴"
+        }
+      ],
+      "question": "힘을 주고 칠 때와 힘을 뺄 때의 타격음과 비거리를 비교합니다.",
+      "observationPractice": {
+        "action": "팔과 몸의 힘을 덜어 내고 클럽을 자연스럽게 떨어뜨립니다.",
+        "feel": "샤프트의 탄성을 느끼며 채찍을 휘두르듯 클럽을 던집니다."
+      },
+      "practicalSummary": {
+        "action": "팔과 몸의 힘을 덜어 내고 클럽을 자연스럽게 떨어뜨립니다.",
+        "feel": "샤프트의 탄성을 느끼며 채찍을 휘두르듯 클럽을 던집니다.",
+        "check": "힘을 주고 칠 때와 힘을 뺄 때의 타격음과 비거리를 비교합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 설명",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-12-20",
+      "userClassification": "드라이버",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=zH4U_ojPDVw"
+    }
+  },
+  {
+    "group": "impact-release",
+    "club": "driver",
+    "video": {
+      "id": "sKk_WXbsP4c",
+      "title": "드라이버 헤드를 채찍처럼 날리는 감각",
+      "originalTitle": "드라이버 헤드 채찍처럼 날리는 방법 #골프레슨",
+      "channel": "김세연프로 - 비케이골프",
+      "duration": "1:27",
+      "durationSeconds": 87,
+      "presentation": "original",
+      "category": "드라이버",
+      "topics": [],
+      "tags": [],
+      "summary": "드라이버 헤드를 채찍처럼 보내는 동작을 살펴봅니다.",
+      "points": [
+        "드라이버 헤드를 채찍처럼 보내는 동작을 살펴봅니다.",
+        "손이 움직이는 속도와 헤드가 따라오는 속도를 비교합니다.",
+        "공을 지나는 구간에서 헤드가 언제 빨라지는지 집중해서 봅니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "드라이버 헤드 가속 · 시작"
+        }
+      ],
+      "question": "공을 지나는 구간에서 헤드가 언제 빨라지는지 집중해서 봅니다.",
+      "observationPractice": {
+        "action": "드라이버 헤드를 채찍처럼 보내는 동작을 살펴봅니다.",
+        "feel": "손이 움직이는 속도와 헤드가 따라오는 속도를 비교합니다."
+      },
+      "practicalSummary": {
+        "action": "드라이버 헤드를 채찍처럼 보내는 동작을 살펴봅니다.",
+        "feel": "손이 움직이는 속도와 헤드가 따라오는 속도를 비교합니다.",
+        "check": "공을 지나는 구간에서 헤드가 언제 빨라지는지 집중해서 봅니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 제목 기준",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-12-15",
+      "userClassification": "드라이버",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=sKk_WXbsP4c"
+    }
+  },
   {
     "group": "impact-release",
     "club": "iron",
