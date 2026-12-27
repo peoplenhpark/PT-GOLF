@@ -17884,3 +17884,42 @@ window.GolfContent.removedVideoIds=["zT6zJCJ59js","JhE2A-kCaLI","0HjpF1MOwAw","2
     }
   }
 ]);
+
+// 2026-12-28 우선 연습·우선 노출·시범 원본 재검토
+Object.assign(window.GolfContent.clubReviews, {
+  "xys5zZWka6M": {
+    "value": "iron",
+    "reason": "원본 설명의 #아이언샷 표기를 근거로 수건 드릴과 비교한 스윙을 아이언으로 분류했습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "aVTjDb-XawM": {
+    "value": "iron",
+    "reason": "기존 원본 표본 0:02와 0:08에서 한 손으로 든 클럽의 얇은 금속 아이언 헤드를 확인했습니다. 시범 기준입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "DoMEbBovZLw": {
+    "value": "driver",
+    "reason": "기존 원본 표본 0:03과 0:10의 큰 헤드와 높은 티 위의 공을 근거로 드라이버 시범으로 분류했습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "9UPqqJtoPxk": {
+    "value": "iron",
+    "reason": "원본 댓글에서 아이언 백스윙과 드라이버를 구분한 질문에 제작자가 드라이버 편을 별도로 올리겠다고 답했습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "uvREHQpq-Nc": {
+    "value": "driver",
+    "reason": "원본 게시자가 지정한 ‘골프 드라이버 레슨’ 태그를 기준으로 분류했습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "VjKyeO_edfI": {
+    "value": "driver",
+    "reason": "원본 게시자가 볼 스피드와 팔꿈치 연습에 ‘드라이버’ 태그를 지정했습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "NR34HF28IUs": {
+    "value": "both",
+    "reason": "원본 댓글에서 드라이버 전용인지 묻는 질문에 제작자가 두 클럽 모두 해당한다고 답했습니다.",
+    "reviewedAt": "2026-12-28"
+  }
+});
