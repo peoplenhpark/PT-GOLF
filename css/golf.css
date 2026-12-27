@@ -505,3 +505,4 @@
 .g-channel-directory strong{white-space:nowrap;font-size:12px;padding:3px 5px;border-radius:8px;background:#def4e9;color:#145a42}
 @media(max-width:480px){.g-channel-directory>div{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:380px) and (max-width:480px){.g-category-tabs .g-category-extra{gap:3px}.g-category-tabs .g-category-extra>a{padding-inline:2px}}
+@media(max-width:379px){.g-category-tabs .g-category-extra{gap:2px}.g-category-tabs .g-category-extra>a{padding-inline:1px;font-size:11px}}

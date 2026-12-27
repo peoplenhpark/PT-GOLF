@@ -16197,3 +16197,730 @@ window.GolfContent.removedVideoIds=["zT6zJCJ59js","JhE2A-kCaLI","0HjpF1MOwAw","2
     }
   }
 ]);
+
+;((c,rows)=>{
+  for(const {group,club,video:v} of rows){
+    const {id,addedAt:reviewedAt}=v;
+    c.videos.push(v);
+    c.videoGroups.find(g=>g.id===group).videoIds.push(id);
+    c.clubReviews[id]={value:club,reason:club==='unknown'?'특정 클럽의 명시가 없습니다.':'원본 제목 또는 설명의 클럽 표기를 확인했습니다.',reviewedAt};
+    c.keyMessages[id]={text:v.summary,kind:'observation',moments:v.moments,reviewedAt};
+    c.referenceCategories[id]=v.category;
+  }
+  const golfIds=rows.map(r=>r.video.id);
+  const batch={id:'20261227',title:'이번 추가 영상',requestedAt:'2026-12-27',golfIds,exerciseIds:[],practice:[0,1,2,3,8,9,10,13].map(i=>golfIds[i]),first:[]};
+  c.referenceCollections.push(batch);
+  c.referenceCollection=batch;
+  c.recommendedChannels.push({name:"행님의 팁",url:"https://www.youtube.com/channel/UC0lrtNgL5v8Hwl9TiGHKjaw"});
+})(window.GolfContent,[
+  {
+    "group": "impact-release",
+    "club": "driver",
+    "video": {
+      "id": "-c33FKxnXxc",
+      "title": "드라이버 상체는 공 뒤에 두고 헤드 던지기",
+      "originalTitle": "드라이버 덤빈다면 상체는 공 뒤에 #golf #골프 #골프레슨",
+      "channel": "백돌이 탈출기",
+      "duration": "0:09",
+      "durationSeconds": 9,
+      "presentation": "original",
+      "category": "드라이버",
+      "topics": [],
+      "tags": [],
+      "summary": "드라이버를 칠 때 상체가 공 쪽으로 쏠리는지 봅니다.",
+      "points": [
+        "드라이버를 칠 때 상체가 공 쪽으로 쏠리는지 봅니다.",
+        "상체는 공 뒤에 남겨 둔 채 클럽 헤드를 던집니다.",
+        "헤드를 던질 때 몸이 먼저 앞으로 나가지 않는지 확인합니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "상체가 덤비는 동작"
+        },
+        {
+          "s": 5,
+          "label": "상체를 남기고 헤드 던지기"
+        }
+      ],
+      "question": "헤드를 던질 때 몸이 먼저 앞으로 나가지 않는지 확인합니다.",
+      "observationPractice": {
+        "action": "드라이버를 칠 때 상체가 공 쪽으로 쏠리는지 봅니다.",
+        "feel": "상체는 공 뒤에 남겨 둔 채 클럽 헤드를 던집니다."
+      },
+      "practicalSummary": {
+        "action": "드라이버를 칠 때 상체가 공 쪽으로 쏠리는지 봅니다.",
+        "feel": "상체는 공 뒤에 남겨 둔 채 클럽 헤드를 던집니다.",
+        "check": "헤드를 던질 때 몸이 먼저 앞으로 나가지 않는지 확인합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "한국어 자막",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-12-09",
+      "userClassification": "우선 연습",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=-c33FKxnXxc"
+    }
+  },
+  {
+    "group": "downswing-path",
+    "club": "unknown",
+    "video": {
+      "id": "7InJ1DBTRTY",
+      "title": "왼어깨를 잡고 오른손만으로 스윙하기",
+      "originalTitle": "헤드가 안 던져지는 진짜 이유는 왼쪽 어깨 — 오른손만 스윙 연습 #골프 #shorts",
+      "channel": "mzgolf 골프레슨",
+      "duration": "0:46",
+      "durationSeconds": 46,
+      "presentation": "original",
+      "category": "다운스윙",
+      "topics": [],
+      "tags": [],
+      "summary": "내려올 때 왼어깨가 일찍 뒤로 빠지는지 확인합니다.",
+      "points": [
+        "내려올 때 왼어깨가 일찍 뒤로 빠지는지 확인합니다.",
+        "왼팔을 앞으로 뻗어 두고 오른손만으로 클럽을 휘두릅니다.",
+        "팔이 몸 쪽으로 당겨지는지 헤드가 앞으로 나가는지 비교합니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "오른손 스윙 연습 · 시작"
+        }
+      ],
+      "question": "팔이 몸 쪽으로 당겨지는지 헤드가 앞으로 나가는지 비교합니다.",
+      "observationPractice": {
+        "action": "내려올 때 왼어깨가 일찍 뒤로 빠지는지 확인합니다.",
+        "feel": "왼팔을 앞으로 뻗어 두고 오른손만으로 클럽을 휘두릅니다."
+      },
+      "practicalSummary": {
+        "action": "내려올 때 왼어깨가 일찍 뒤로 빠지는지 확인합니다.",
+        "feel": "왼팔을 앞으로 뻗어 두고 오른손만으로 클럽을 휘두릅니다.",
+        "check": "팔이 몸 쪽으로 당겨지는지 헤드가 앞으로 나가는지 비교합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 설명",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-12-10",
+      "userClassification": "우선 연습",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=7InJ1DBTRTY"
+    }
+  },
+  {
+    "group": "downswing-path",
+    "club": "unknown",
+    "video": {
+      "id": "VjKyeO_edfI",
+      "title": "팔꿈치를 붙이고 헤드 속도 높이기",
+      "originalTitle": "볼 스피드를 올리려면 팔꿈치를 붙이세요 #골프 #shorts",
+      "channel": "mzgolf 골프레슨",
+      "duration": "0:42",
+      "durationSeconds": 42,
+      "presentation": "original",
+      "category": "다운스윙",
+      "topics": [],
+      "tags": [],
+      "summary": "양쪽 팔꿈치를 갈비뼈에 가볍게 붙입니다.",
+      "points": [
+        "양쪽 팔꿈치를 갈비뼈에 가볍게 붙입니다.",
+        "팔꿈치를 그 자리에 두고 손만 올렸다가 빠르게 내립니다.",
+        "손을 내리는 움직임에 몸의 회전을 더해 헤드가 빨라지는지 봅니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "팔꿈치와 손 동작 · 시작"
+        }
+      ],
+      "question": "손을 내리는 움직임에 몸의 회전을 더해 헤드가 빨라지는지 봅니다.",
+      "observationPractice": {
+        "action": "양쪽 팔꿈치를 갈비뼈에 가볍게 붙입니다.",
+        "feel": "팔꿈치를 그 자리에 두고 손만 올렸다가 빠르게 내립니다."
+      },
+      "practicalSummary": {
+        "action": "양쪽 팔꿈치를 갈비뼈에 가볍게 붙입니다.",
+        "feel": "팔꿈치를 그 자리에 두고 손만 올렸다가 빠르게 내립니다.",
+        "check": "손을 내리는 움직임에 몸의 회전을 더해 헤드가 빨라지는지 봅니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 설명",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-12-10",
+      "userClassification": "우선 연습",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=VjKyeO_edfI"
+    }
+  },
+  {
+    "group": "downswing-tempo",
+    "club": "unknown",
+    "video": {
+      "id": "8rwEC7KQE90",
+      "title": "왼어깨가 기다리는 동안 헤드 떨어뜨리기",
+      "originalTitle": "클럽헤드를 떨어뜨리는 방법",
+      "channel": "행님의 팁",
+      "duration": "0:28",
+      "durationSeconds": 28,
+      "presentation": "original",
+      "category": "다운스윙",
+      "topics": [],
+      "tags": [],
+      "summary": "왼어깨를 먼저 열면 몸이 일어나 헤드를 내리기 어려워집니다.",
+      "points": [
+        "왼어깨를 먼저 열면 몸이 일어나 헤드를 내리기 어려워집니다.",
+        "왼어깨를 잠시 기다리게 하며 클럽 헤드를 아래로 떨어뜨립니다.",
+        "헤드를 내린 다음 어깨를 여는 순서와 동시에 여는 동작을 비교합니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "왼어깨를 먼저 열 때"
+        },
+        {
+          "s": 10,
+          "label": "어깨가 기다리는 동작"
+        },
+        {
+          "s": 18,
+          "label": "헤드가 내려온 뒤 회전"
+        }
+      ],
+      "question": "헤드를 내린 다음 어깨를 여는 순서와 동시에 여는 동작을 비교합니다.",
+      "observationPractice": {
+        "action": "왼어깨를 먼저 열면 몸이 일어나 헤드를 내리기 어려워집니다.",
+        "feel": "왼어깨를 잠시 기다리게 하며 클럽 헤드를 아래로 떨어뜨립니다."
+      },
+      "practicalSummary": {
+        "action": "왼어깨를 먼저 열면 몸이 일어나 헤드를 내리기 어려워집니다.",
+        "feel": "왼어깨를 잠시 기다리게 하며 클럽 헤드를 아래로 떨어뜨립니다.",
+        "check": "헤드를 내린 다음 어깨를 여는 순서와 동시에 여는 동작을 비교합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "한국어 자막",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-04-30",
+      "userClassification": "우선 연습",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=8rwEC7KQE90"
+    }
+  },
+  {
+    "group": "downswing-tempo",
+    "club": "driver",
+    "video": {
+      "id": "Stoo7RRQa9U",
+      "title": "드라이버 볼스피드를 높이는 원리",
+      "originalTitle": "비거리는 자세가 아닙니다. 이 원리 입니다. 드라이버 볼스피드 올리는 단 한가지 원리",
+      "channel": "한섭프로(H.S pro)",
+      "duration": "12:48",
+      "durationSeconds": 768,
+      "presentation": "original",
+      "category": "드라이버",
+      "topics": [],
+      "tags": [],
+      "summary": "드라이버 비거리를 볼스피드와 연결해 살펴봅니다.",
+      "points": [
+        "드라이버 비거리를 볼스피드와 연결해 살펴봅니다.",
+        "스윙 자세를 맞추는 데 집중할 때와 속도를 내는 원리를 생각할 때를 비교합니다.",
+        "같은 드라이버로 쳤을 때 볼스피드가 어떻게 달라지는지 기록합니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "드라이버 볼스피드를 높이는 원리 · 시작"
+        }
+      ],
+      "question": "같은 드라이버로 쳤을 때 볼스피드가 어떻게 달라지는지 기록합니다.",
+      "observationPractice": {
+        "action": "드라이버 비거리를 볼스피드와 연결해 살펴봅니다.",
+        "feel": "스윙 자세를 맞추는 데 집중할 때와 속도를 내는 원리를 생각할 때를 비교합니다."
+      },
+      "practicalSummary": {
+        "action": "드라이버 비거리를 볼스피드와 연결해 살펴봅니다.",
+        "feel": "스윙 자세를 맞추는 데 집중할 때와 속도를 내는 원리를 생각할 때를 비교합니다.",
+        "check": "같은 드라이버로 쳤을 때 볼스피드가 어떻게 달라지는지 기록합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 제목 기준 · 시작점만 확인",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-12-22",
+      "userClassification": "드라이버",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=Stoo7RRQa9U"
+    }
+  },
+  {
+    "group": "common",
+    "club": "iron",
+    "video": {
+      "id": "HbISd0N4w8I",
+      "title": "아이언 스윙의 세 가지 차이",
+      "originalTitle": "아마추어와 프로의 3가지 차이점",
+      "channel": "달콤골프",
+      "duration": "0:14",
+      "durationSeconds": 14,
+      "presentation": "original",
+      "category": "아이언",
+      "topics": [],
+      "tags": [],
+      "summary": "테이크어웨이에서 손을 몸 안쪽으로 당기지 않습니다.",
+      "points": [
+        "테이크어웨이에서 손을 몸 안쪽으로 당기지 않습니다.",
+        "다운스윙 때 오른발 안쪽으로 발을 굴립니다.",
+        "임팩트 뒤 오른팔을 가슴 가까이 두고 회전합니다."
+      ],
+      "moments": [
+        {
+          "s": 2,
+          "label": "손의 경로"
+        },
+        {
+          "s": 6,
+          "label": "오른발 움직임"
+        },
+        {
+          "s": 9,
+          "label": "임팩트 뒤 오른팔"
+        }
+      ],
+      "question": "임팩트 뒤 오른팔을 가슴 가까이 두고 회전합니다.",
+      "observationPractice": {
+        "action": "테이크어웨이에서 손을 몸 안쪽으로 당기지 않습니다.",
+        "feel": "다운스윙 때 오른발 안쪽으로 발을 굴립니다."
+      },
+      "practicalSummary": {
+        "action": "테이크어웨이에서 손을 몸 안쪽으로 당기지 않습니다.",
+        "feel": "다운스윙 때 오른발 안쪽으로 발을 굴립니다.",
+        "check": "임팩트 뒤 오른팔을 가슴 가까이 두고 회전합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 제목과 한국어 자막",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-12-25",
+      "userClassification": "아이언",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=HbISd0N4w8I"
+    }
+  },
+  {
+    "group": "downswing-tempo",
+    "club": "unknown",
+    "video": {
+      "id": "edr7AOwu5J0",
+      "title": "볼스피드 70m/s를 목표로 보는 스윙",
+      "originalTitle": "✅이렇게 돼야 볼스피드 70m/s 넘겨요✅",
+      "channel": "성빈프로",
+      "duration": "0:08",
+      "durationSeconds": 8,
+      "presentation": "original",
+      "category": "스윙 일반",
+      "topics": [],
+      "tags": [],
+      "summary": "볼스피드 70m/s를 주제로 한 짧은 영상입니다.",
+      "points": [
+        "볼스피드 70m/s를 주제로 한 짧은 영상입니다.",
+        "백스윙에서 다운스윙으로 넘어갈 때의 리듬을 먼저 살펴봅니다.",
+        "다시 볼 때는 공을 맞히기 전후의 속도 변화에 집중합니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "볼스피드 70m/s를 목표로 보는 스윙 · 시작"
+        }
+      ],
+      "question": "다시 볼 때는 공을 맞히기 전후의 속도 변화에 집중합니다.",
+      "observationPractice": {
+        "action": "볼스피드 70m/s를 주제로 한 짧은 영상입니다.",
+        "feel": "백스윙에서 다운스윙으로 넘어갈 때의 리듬을 먼저 살펴봅니다."
+      },
+      "practicalSummary": {
+        "action": "볼스피드 70m/s를 주제로 한 짧은 영상입니다.",
+        "feel": "백스윙에서 다운스윙으로 넘어갈 때의 리듬을 먼저 살펴봅니다.",
+        "check": "다시 볼 때는 공을 맞히기 전후의 속도 변화에 집중합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 제목 기준 · 시작점만 확인",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-12-23",
+      "userClassification": "스윙 일반",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=edr7AOwu5J0"
+    }
+  },
+  {
+    "group": "downswing-shift",
+    "club": "both",
+    "video": {
+      "id": "fj7Gkv3rlyc",
+      "title": "드라이버와 아이언의 체중 이동 비교",
+      "originalTitle": "드라이버와 아이언 체중이동 차이는? #golf #golfswing #golflesson #golftips #골프 #골프스윙 #골프레슨 #골프팁",
+      "channel": "툭스장인 정용훈",
+      "duration": "0:11",
+      "durationSeconds": 11,
+      "presentation": "original",
+      "category": "스윙 일반",
+      "topics": [],
+      "tags": [],
+      "summary": "드라이버와 아이언에서 체중 이동이 어떻게 다른지 비교합니다.",
+      "points": [
+        "드라이버와 아이언에서 체중 이동이 어떻게 다른지 비교합니다.",
+        "먼저 각 클럽의 준비 자세에서 어느 발에 무게가 실리는지 봅니다.",
+        "다운스윙부터 공을 맞힐 때까지 이동 시점을 비교합니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "드라이버와 아이언의 체중 이동 비교 · 시작"
+        }
+      ],
+      "question": "다운스윙부터 공을 맞힐 때까지 이동 시점을 비교합니다.",
+      "observationPractice": {
+        "action": "드라이버와 아이언에서 체중 이동이 어떻게 다른지 비교합니다.",
+        "feel": "먼저 각 클럽의 준비 자세에서 어느 발에 무게가 실리는지 봅니다."
+      },
+      "practicalSummary": {
+        "action": "드라이버와 아이언에서 체중 이동이 어떻게 다른지 비교합니다.",
+        "feel": "먼저 각 클럽의 준비 자세에서 어느 발에 무게가 실리는지 봅니다.",
+        "check": "다운스윙부터 공을 맞힐 때까지 이동 시점을 비교합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 제목 기준 · 시작점만 확인",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-12-26",
+      "userClassification": "스윙 일반",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=fj7Gkv3rlyc"
+    }
+  },
+  {
+    "group": "downswing-shift",
+    "club": "driver",
+    "video": {
+      "id": "-FgZq1vJ774",
+      "title": "드라이버 하체를 어드레스 위치로",
+      "originalTitle": "5타 줄이는 드라이버 ‘하체 어드레스로 돌아온다’👍🏻 #골프레슨 #드라이버스윙 #골프 #드라이버레슨",
+      "channel": "진근커플 jingeuncouple",
+      "duration": "0:55",
+      "durationSeconds": 55,
+      "presentation": "original",
+      "category": "드라이버",
+      "topics": [],
+      "tags": [],
+      "summary": "드라이버 스윙 중 하체가 어드레스 위치로 돌아오는 감각을 익힙니다.",
+      "points": [
+        "드라이버 스윙 중 하체가 어드레스 위치로 돌아오는 감각을 익힙니다.",
+        "준비 자세에서 골반과 무릎의 위치를 기준으로 잡습니다.",
+        "스윙을 시작한 뒤 하체가 처음 위치를 다시 지나는 순간을 확인합니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "드라이버 하체를 어드레스 위치로 · 시작"
+        }
+      ],
+      "question": "스윙을 시작한 뒤 하체가 처음 위치를 다시 지나는 순간을 확인합니다.",
+      "observationPractice": {
+        "action": "드라이버 스윙 중 하체가 어드레스 위치로 돌아오는 감각을 익힙니다.",
+        "feel": "준비 자세에서 골반과 무릎의 위치를 기준으로 잡습니다."
+      },
+      "practicalSummary": {
+        "action": "드라이버 스윙 중 하체가 어드레스 위치로 돌아오는 감각을 익힙니다.",
+        "feel": "준비 자세에서 골반과 무릎의 위치를 기준으로 잡습니다.",
+        "check": "스윙을 시작한 뒤 하체가 처음 위치를 다시 지나는 순간을 확인합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 제목 기준 · 시작점만 확인",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-12-26",
+      "userClassification": "우선 연습",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=-FgZq1vJ774"
+    }
+  },
+  {
+    "group": "impact-release",
+    "club": "unknown",
+    "video": {
+      "id": "Jr9SRAzO-FE",
+      "title": "왼손으로 이끌고 오른손은 가볍게",
+      "originalTitle": "레슨 필요 없습니다. 이것만 죽어라 하세요.",
+      "channel": "이지골프easy-golf",
+      "duration": "2:21",
+      "durationSeconds": 141,
+      "presentation": "original",
+      "category": "스윙 일반",
+      "topics": [],
+      "tags": [],
+      "summary": "왼손과 왼팔로 클럽을 휘두르는 연습부터 합니다.",
+      "points": [
+        "왼손과 왼팔로 클럽을 휘두르는 연습부터 합니다.",
+        "오른손은 옆에 살짝 대고 클럽을 뿌리는 동작만 보조합니다.",
+        "공을 친 뒤 왼팔이 펴지고 피니시까지 한 번에 이어지는지 확인합니다."
+      ],
+      "moments": [
+        {
+          "s": 10,
+          "label": "왼손 주도"
+        },
+        {
+          "s": 52,
+          "label": "오른손의 힘 조절"
+        },
+        {
+          "s": 94,
+          "label": "팔이 접히는 원인"
+        },
+        {
+          "s": 121,
+          "label": "피니시 연결"
+        }
+      ],
+      "question": "공을 친 뒤 왼팔이 펴지고 피니시까지 한 번에 이어지는지 확인합니다.",
+      "observationPractice": {
+        "action": "왼손과 왼팔로 클럽을 휘두르는 연습부터 합니다.",
+        "feel": "오른손은 옆에 살짝 대고 클럽을 뿌리는 동작만 보조합니다."
+      },
+      "practicalSummary": {
+        "action": "왼손과 왼팔로 클럽을 휘두르는 연습부터 합니다.",
+        "feel": "오른손은 옆에 살짝 대고 클럽을 뿌리는 동작만 보조합니다.",
+        "check": "공을 친 뒤 왼팔이 펴지고 피니시까지 한 번에 이어지는지 확인합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 제목과 한국어 자막",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-07-03",
+      "userClassification": "우선 연습",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=Jr9SRAzO-FE"
+    }
+  },
+  {
+    "group": "backswing-takeaway",
+    "club": "unknown",
+    "video": {
+      "id": "pM8pzNKxy4w",
+      "title": "백스윙 출발과 테이크어웨이 리듬",
+      "originalTitle": "#백스윙스타트 #골프레슨",
+      "channel": "타미드골프TV",
+      "duration": "3:00",
+      "durationSeconds": 180,
+      "presentation": "original",
+      "category": "백스윙",
+      "topics": [],
+      "tags": [],
+      "summary": "테이크어웨이는 클럽이 처음 움직이는 구간입니다.",
+      "points": [
+        "테이크어웨이는 클럽이 처음 움직이는 구간입니다.",
+        "처음 출발하는 동작이 스윙의 정확성과 리듬에 미치는 영향을 살펴봅니다.",
+        "반복할 때마다 클럽을 빼는 방향과 속도가 일정한지 비교합니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "백스윙 출발과 테이크어웨이 리듬 · 시작"
+        }
+      ],
+      "question": "반복할 때마다 클럽을 빼는 방향과 속도가 일정한지 비교합니다.",
+      "observationPractice": {
+        "action": "테이크어웨이는 클럽이 처음 움직이는 구간입니다.",
+        "feel": "처음 출발하는 동작이 스윙의 정확성과 리듬에 미치는 영향을 살펴봅니다."
+      },
+      "practicalSummary": {
+        "action": "테이크어웨이는 클럽이 처음 움직이는 구간입니다.",
+        "feel": "처음 출발하는 동작이 스윙의 정확성과 리듬에 미치는 영향을 살펴봅니다.",
+        "check": "반복할 때마다 클럽을 빼는 방향과 속도가 일정한지 비교합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 제목 기준 · 시작점만 확인",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-01-26",
+      "userClassification": "우선 연습",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=pM8pzNKxy4w"
+    }
+  },
+  {
+    "group": "downswing-tempo",
+    "club": "unknown",
+    "video": {
+      "id": "9LqPGvRhugY",
+      "title": "다운스윙에서 가속하는 두 구간",
+      "originalTitle": "가속하는 2가지 구간을 알면 그냥 던져집니다",
+      "channel": "남프로TV & 브릿지골프",
+      "duration": "9:48",
+      "durationSeconds": 588,
+      "presentation": "original",
+      "category": "다운스윙",
+      "topics": [],
+      "tags": [],
+      "summary": "다운스윙 중 클럽에 속도를 붙이는 두 구간을 구분합니다.",
+      "points": [
+        "다운스윙 중 클럽에 속도를 붙이는 두 구간을 구분합니다.",
+        "각 구간에서 클럽을 휘두르는 타이밍에 집중합니다.",
+        "두 구간을 연결했을 때 클럽이 자연스럽게 던져지는지 확인합니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "다운스윙에서 가속하는 두 구간 · 시작"
+        }
+      ],
+      "question": "두 구간을 연결했을 때 클럽이 자연스럽게 던져지는지 확인합니다.",
+      "observationPractice": {
+        "action": "다운스윙 중 클럽에 속도를 붙이는 두 구간을 구분합니다.",
+        "feel": "각 구간에서 클럽을 휘두르는 타이밍에 집중합니다."
+      },
+      "practicalSummary": {
+        "action": "다운스윙 중 클럽에 속도를 붙이는 두 구간을 구분합니다.",
+        "feel": "각 구간에서 클럽을 휘두르는 타이밍에 집중합니다.",
+        "check": "두 구간을 연결했을 때 클럽이 자연스럽게 던져지는지 확인합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 제목 기준 · 시작점만 확인",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-07-18",
+      "userClassification": "다운스윙",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=9LqPGvRhugY"
+    }
+  },
+  {
+    "group": "impact-release",
+    "club": "driver",
+    "video": {
+      "id": "E0_e94MpOlc",
+      "title": "드라이버 비거리와 양팔을 밀어내는 힘",
+      "originalTitle": "드라이버 아무리 세게 쳐도 비거리가 늘지 않는다면 꼭 보세요",
+      "channel": "박주찬프로",
+      "duration": "0:52",
+      "durationSeconds": 52,
+      "presentation": "original",
+      "category": "드라이버",
+      "topics": [],
+      "tags": [],
+      "summary": "양팔을 잡아당기지 말고 털어내듯 움직입니다.",
+      "points": [
+        "양팔을 잡아당기지 말고 털어내듯 움직입니다.",
+        "하체로 지면을 차면서 팔과 반대 방향으로 힘이 작용하는 감각을 찾습니다.",
+        "몸 앞에서 멈추지 않고 목표 쪽으로 회전하며 팔이 어깨 높이까지 뻗는지 봅니다."
+      ],
+      "moments": [
+        {
+          "s": 3,
+          "label": "밀어내는 힘"
+        },
+        {
+          "s": 15,
+          "label": "팔 털기와 하체"
+        },
+        {
+          "s": 26,
+          "label": "목표 쪽 회전"
+        }
+      ],
+      "question": "몸 앞에서 멈추지 않고 목표 쪽으로 회전하며 팔이 어깨 높이까지 뻗는지 봅니다.",
+      "observationPractice": {
+        "action": "양팔을 잡아당기지 말고 털어내듯 움직입니다.",
+        "feel": "하체로 지면을 차면서 팔과 반대 방향으로 힘이 작용하는 감각을 찾습니다."
+      },
+      "practicalSummary": {
+        "action": "양팔을 잡아당기지 말고 털어내듯 움직입니다.",
+        "feel": "하체로 지면을 차면서 팔과 반대 방향으로 힘이 작용하는 감각을 찾습니다.",
+        "check": "몸 앞에서 멈추지 않고 목표 쪽으로 회전하며 팔이 어깨 높이까지 뻗는지 봅니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 제목과 한국어 자막",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-11-14",
+      "userClassification": "드라이버",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=E0_e94MpOlc"
+    }
+  },
+  {
+    "group": "backswing-setup",
+    "club": "driver",
+    "video": {
+      "id": "Vf43oHKXjpg",
+      "title": "드라이버 정타를 위한 여섯 가지 점검",
+      "originalTitle": "드라이버 정타를 위한 6가지 동작",
+      "channel": "달콤골프",
+      "duration": "0:25",
+      "durationSeconds": 25,
+      "presentation": "original",
+      "category": "드라이버",
+      "topics": [],
+      "tags": [],
+      "summary": "손은 왼쪽 허벅지 앞에 두고 샤프트를 세운 뒤 왼발 끝을 엽니다.",
+      "points": [
+        "손은 왼쪽 허벅지 앞에 두고 샤프트를 세운 뒤 왼발 끝을 엽니다.",
+        "오른어깨를 뒤로 빼고 헤드가 돌지 않도록 클럽을 낮게 뺍니다.",
+        "탑에서 오른팔을 펴는 느낌을 잡고 상체를 공 뒤에 둔 채 회전합니다."
+      ],
+      "moments": [
+        {
+          "s": 2,
+          "label": "손과 샤프트"
+        },
+        {
+          "s": 7,
+          "label": "발과 어깨"
+        },
+        {
+          "s": 12,
+          "label": "테이크어웨이"
+        },
+        {
+          "s": 16,
+          "label": "오른팔과 상체"
+        }
+      ],
+      "question": "탑에서 오른팔을 펴는 느낌을 잡고 상체를 공 뒤에 둔 채 회전합니다.",
+      "observationPractice": {
+        "action": "손은 왼쪽 허벅지 앞에 두고 샤프트를 세운 뒤 왼발 끝을 엽니다.",
+        "feel": "오른어깨를 뒤로 빼고 헤드가 돌지 않도록 클럽을 낮게 뺍니다."
+      },
+      "practicalSummary": {
+        "action": "손은 왼쪽 허벅지 앞에 두고 샤프트를 세운 뒤 왼발 끝을 엽니다.",
+        "feel": "오른어깨를 뒤로 빼고 헤드가 돌지 않도록 클럽을 낮게 뺍니다.",
+        "check": "탑에서 오른팔을 펴는 느낌을 잡고 상체를 공 뒤에 둔 채 회전합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 제목과 한국어 자막",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-12-10",
+      "userClassification": "우선 연습",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=Vf43oHKXjpg"
+    }
+  }
+]);

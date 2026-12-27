@@ -4724,6 +4724,240 @@
           "label": "탑에서 기다리며 임팩트에 힘 싣기"
         }
       ]
+    },
+    {
+      "id": "Stoo7RRQa9U",
+      "source": "https://www.youtube.com/watch?v=Stoo7RRQa9U",
+      "message": "드라이버 비거리를 볼스피드와 연결해 살펴봅니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "드라이버 볼스피드를 높이는 원리 · 시작"
+        }
+      ]
+    },
+    {
+      "id": "HbISd0N4w8I",
+      "source": "https://www.youtube.com/watch?v=HbISd0N4w8I",
+      "message": "테이크어웨이에서 손을 몸 안쪽으로 당기지 않습니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 2,
+          "label": "손의 경로"
+        },
+        {
+          "s": 6,
+          "label": "오른발 움직임"
+        },
+        {
+          "s": 9,
+          "label": "임팩트 뒤 오른팔"
+        }
+      ]
+    },
+    {
+      "id": "edr7AOwu5J0",
+      "source": "https://www.youtube.com/watch?v=edr7AOwu5J0",
+      "message": "볼스피드 70m/s를 주제로 한 짧은 영상입니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "볼스피드 70m/s를 목표로 보는 스윙 · 시작"
+        }
+      ]
+    },
+    {
+      "id": "fj7Gkv3rlyc",
+      "source": "https://www.youtube.com/watch?v=fj7Gkv3rlyc",
+      "message": "드라이버와 아이언에서 체중 이동이 어떻게 다른지 비교합니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "드라이버와 아이언의 체중 이동 비교 · 시작"
+        }
+      ]
+    },
+    {
+      "id": "-FgZq1vJ774",
+      "source": "https://www.youtube.com/watch?v=-FgZq1vJ774",
+      "message": "드라이버 스윙 중 하체가 어드레스 위치로 돌아오는 감각을 익힙니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "드라이버 하체를 어드레스 위치로 · 시작"
+        }
+      ]
+    },
+    {
+      "id": "Jr9SRAzO-FE",
+      "source": "https://www.youtube.com/watch?v=Jr9SRAzO-FE",
+      "message": "왼손과 왼팔로 클럽을 휘두르는 연습부터 합니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 10,
+          "label": "왼손 주도"
+        },
+        {
+          "s": 52,
+          "label": "오른손의 힘 조절"
+        },
+        {
+          "s": 94,
+          "label": "팔이 접히는 원인"
+        },
+        {
+          "s": 121,
+          "label": "피니시 연결"
+        }
+      ]
+    },
+    {
+      "id": "pM8pzNKxy4w",
+      "source": "https://www.youtube.com/watch?v=pM8pzNKxy4w",
+      "message": "테이크어웨이는 클럽이 처음 움직이는 구간입니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "백스윙 출발과 테이크어웨이 리듬 · 시작"
+        }
+      ]
+    },
+    {
+      "id": "9LqPGvRhugY",
+      "source": "https://www.youtube.com/watch?v=9LqPGvRhugY",
+      "message": "다운스윙 중 클럽에 속도를 붙이는 두 구간을 구분합니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "다운스윙에서 가속하는 두 구간 · 시작"
+        }
+      ]
+    },
+    {
+      "id": "E0_e94MpOlc",
+      "source": "https://www.youtube.com/watch?v=E0_e94MpOlc",
+      "message": "양팔을 잡아당기지 말고 털어내듯 움직입니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 3,
+          "label": "밀어내는 힘"
+        },
+        {
+          "s": 15,
+          "label": "팔 털기와 하체"
+        },
+        {
+          "s": 26,
+          "label": "목표 쪽 회전"
+        }
+      ]
+    },
+    {
+      "id": "Vf43oHKXjpg",
+      "source": "https://www.youtube.com/watch?v=Vf43oHKXjpg",
+      "message": "손은 왼쪽 허벅지 앞에 두고 샤프트를 세운 뒤 왼발 끝을 엽니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 2,
+          "label": "손과 샤프트"
+        },
+        {
+          "s": 7,
+          "label": "발과 어깨"
+        },
+        {
+          "s": 12,
+          "label": "테이크어웨이"
+        },
+        {
+          "s": 16,
+          "label": "오른팔과 상체"
+        }
+      ]
+    },
+    {
+      "id": "-c33FKxnXxc",
+      "source": "https://www.youtube.com/watch?v=-c33FKxnXxc",
+      "message": "드라이버를 칠 때 상체가 공 쪽으로 쏠리는지 봅니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "상체가 덤비는 동작"
+        },
+        {
+          "s": 5,
+          "label": "상체를 남기고 헤드 던지기"
+        }
+      ]
+    },
+    {
+      "id": "7InJ1DBTRTY",
+      "source": "https://www.youtube.com/watch?v=7InJ1DBTRTY",
+      "message": "내려올 때 왼어깨가 일찍 뒤로 빠지는지 확인합니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "오른손 스윙 연습 · 시작"
+        }
+      ]
+    },
+    {
+      "id": "VjKyeO_edfI",
+      "source": "https://www.youtube.com/watch?v=VjKyeO_edfI",
+      "message": "양쪽 팔꿈치를 갈비뼈에 가볍게 붙입니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "팔꿈치와 손 동작 · 시작"
+        }
+      ]
+    },
+    {
+      "id": "8rwEC7KQE90",
+      "source": "https://www.youtube.com/watch?v=8rwEC7KQE90",
+      "message": "왼어깨를 먼저 열면 몸이 일어나 헤드를 내리기 어려워집니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "왼어깨를 먼저 열 때"
+        },
+        {
+          "s": 10,
+          "label": "어깨가 기다리는 동작"
+        },
+        {
+          "s": 18,
+          "label": "헤드가 내려온 뒤 회전"
+        }
+      ]
     }
   ],
   "updatedAt": "2026-11-05"

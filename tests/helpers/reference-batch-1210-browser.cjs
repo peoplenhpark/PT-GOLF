@@ -1,6 +1,13 @@
 const assert=require('assert/strict'),a=require('../../docs/PT_GOLF_REVIEW_20261210.json'),snapshot=require('./personal-snapshot.cjs');module.exports=async(browser,base)=>{const c=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,serviceWorkers:'block'}),p=await c.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));await c.route('https://www.youtube.com/**',r=>r.fulfill({contentType:'text/html',body:'Source fixture'}));try{
 await p.goto(base+'#golf/videos?golfSeen=all');await p.locator('.g-summary-list').waitFor();const before=await snapshot(p);await p.goto(base+'#home');await p.locator('.home-simple>.new-video-entry').click();
 await p.locator('#batch-title').waitFor();
+const batchIds=["-c33FKxnXxc","7InJ1DBTRTY","VjKyeO_edfI","8rwEC7KQE90","Stoo7RRQa9U","HbISd0N4w8I","edr7AOwu5J0","fj7Gkv3rlyc","-FgZq1vJ774","Jr9SRAzO-FE","pM8pzNKxy4w","9LqPGvRhugY","E0_e94MpOlc","Vf43oHKXjpg"],latest=["-c33FKxnXxc","7InJ1DBTRTY","VjKyeO_edfI","8rwEC7KQE90","-FgZq1vJ774","Jr9SRAzO-FE","pM8pzNKxy4w","Vf43oHKXjpg"];
+assert.deepEqual(await p.locator('.batch-video').evaluateAll(es=>es.map(e=>e.dataset.summaryId)),batchIds);
+await p.selectOption('#batch-category','priority');
+await p.waitForFunction(()=>location.hash.includes('cat=priority'));
+assert.deepEqual(await p.locator('.batch-video').evaluateAll(es=>es.map(e=>e.dataset.summaryId)),latest);
+await p.goto(base+'#golf/added?sourceId=20261226');
+await p.waitForFunction(()=>document.querySelectorAll('.batch-video').length===4);
 const four=["v1gU_5Tvxs0","VUg8-fgI_3c","FZUWehwKMDU","QxJMRlQmJlI"];
 assert.deepEqual(await p.locator('.batch-video').evaluateAll(es=>es.map(e=>e.dataset.summaryId)),four);
 await p.selectOption('#batch-category','priority');
@@ -25,14 +32,14 @@ const priorityLink=p.locator('.g-category-extra a[href*="/recommended"] + a[href
 assert.equal(await priorityLink.innerText(),'우선 연습');
 await priorityLink.tap();
 await p.locator('.g-priority').waitFor();
-assert.deepEqual(await p.locator('.g-priority .g-summary-row').evaluateAll(es=>es.map(e=>e.dataset.summaryId)), [...four,'A4oAsIukUng',...priorityIds]);
+assert.deepEqual(await p.locator('.g-priority .g-summary-row').evaluateAll(es=>es.map(e=>e.dataset.summaryId)), [...latest,...four,'A4oAsIukUng',...priorityIds]);
 assert.equal(await p.locator('.g-priority img').count(),0);
 assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
 await p.locator('[data-g-seen=unseen]').tap();
 await p.reload();
 await p.locator('.g-priority').waitFor();
 assert.equal(await priorityLink.getAttribute('aria-current'),'page');
-assert.deepEqual(await p.locator('.g-priority .g-summary-row').evaluateAll(es=>es.slice(0,4).map(e=>e.dataset.summaryId)),four);
+assert.deepEqual(await p.locator('.g-priority .g-summary-row').evaluateAll(es=>es.slice(0,8).map(e=>e.dataset.summaryId)),latest);
 const firstLink=p.locator('.g-category-extra a[href*="/priority"] + a[href*="/first"]');
 assert.equal(await firstLink.innerText(),'우선 노출');
 for(const width of [320,390,430]){
@@ -63,7 +70,7 @@ await p.goto(base+'#golf/videos?golfSeen=all');
 await p.locator('.g-summary-page').waitFor();
 assert.deepEqual(await p.locator('.g-summary-row').evaluateAll(es=>es.slice(0,3).map(e=>e.dataset.summaryId)),order);
 await p.evaluate(date=>{const i=GolfContent.videos.findIndex(v=>v.id==='hd9RdzHcJTA');GolfContent.videos[i]={...GolfContent.videos[i],addedAt:date};},savedDate);
-await p.goto(base+'#golf/group/recommended?golfSeen=all');await p.locator('.g-recommended').waitFor();assert.equal(await p.locator('.g-summary-row').count(),50);const guide=p.locator('.g-recommendation-guide');assert.equal(await guide.getAttribute('open'),null);assert(await guide.evaluate(e=>!!(e.compareDocumentPosition(e.parentElement.querySelector('.g-summary-list'))&Node.DOCUMENT_POSITION_FOLLOWING)));for(const width of [320,390,430])for(const theme of ['light','dark']){await p.setViewportSize({width,height:667});await p.evaluate(t=>{document.documentElement.dataset.theme=t;scrollTo(0,0);},theme);const bounds=await guide.locator('summary').boundingBox();assert(bounds.y>=0&&bounds.y+bounds.height<667,JSON.stringify({width,theme,bounds,scroll:await p.evaluate(()=>scrollY)}));assert(bounds.height>=44);await guide.locator('summary').tap();assert.equal(await guide.getAttribute('open'),'');assert.equal(await guide.locator('a:visible').count(),7);assert(await guide.locator('a').evaluateAll(es=>es.every(e=>e.getBoundingClientRect().height>=44)));assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await guide.locator('summary').tap();assert.equal(await guide.getAttribute('open'),null);}
+await p.goto(base+'#golf/group/recommended?golfSeen=all');await p.locator('.g-recommended').waitFor();assert.equal(await p.locator('.g-summary-row').count(),54);const guide=p.locator('.g-recommendation-guide');assert.equal(await guide.getAttribute('open'),null);assert(await guide.evaluate(e=>!!(e.compareDocumentPosition(e.parentElement.querySelector('.g-summary-list'))&Node.DOCUMENT_POSITION_FOLLOWING)));for(const width of [320,390,430])for(const theme of ['light','dark']){await p.setViewportSize({width,height:667});await p.evaluate(t=>{document.documentElement.dataset.theme=t;scrollTo(0,0);},theme);const bounds=await guide.locator('summary').boundingBox();assert(bounds.y>=0&&bounds.y+bounds.height<667,JSON.stringify({width,theme,bounds,scroll:await p.evaluate(()=>scrollY)}));assert(bounds.height>=44);await guide.locator('summary').tap();assert.equal(await guide.getAttribute('open'),'');assert.equal(await guide.locator('a:visible').count(),8);assert(await guide.locator('a').evaluateAll(es=>es.every(e=>e.getBoundingClientRect().height>=44)));assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await guide.locator('summary').tap();assert.equal(await guide.getAttribute('open'),null);}
 await p.setViewportSize({width:320,height:667});
 const channels=p.locator('.g-channel-filter a');
 const assertNewestRecommendations=async()=>{
@@ -79,7 +86,7 @@ await p.locator('[data-g-seen=unseen][aria-current]').waitFor();
 await assertNewestRecommendations();
 await p.locator('[data-g-seen=all]').tap();
 await p.locator('[data-g-seen=all][aria-current]').waitFor();
-for(const [i,count] of [[1,20],[2,15],[3,1],[4,6],[5,2],[6,5],[0,50]]){
+for(const [i,count] of [[1,20],[2,16],[3,3],[4,6],[5,2],[6,5],[7,1],[0,54]]){
   await channels.nth(i).tap();
   await p.waitForFunction(n=>document.querySelectorAll('.g-recommended .g-summary-row').length===n,count);
   assert.equal(await channels.nth(i).getAttribute('aria-current'),'page');
@@ -89,11 +96,11 @@ for(const [i,count] of [[1,20],[2,15],[3,1],[4,6],[5,2],[6,5],[0,50]]){
     await p.locator('[data-g-seen=unseen]').tap();
     await p.reload();
     await p.locator('[data-summary-id="soxwGJ-z5HI"]').waitFor();
-    assert.equal(await p.locator('.g-summary-row').count(),1);
+    assert.equal(await p.locator('.g-summary-row').count(),3);
     await p.locator('[data-g-seen=all]').tap();
   }
 }
-for(const id of ['soxwGJ-z5HI','oFFUu--xxSQ','mo88R8n-gj0'])assert.equal(await p.locator('[data-summary-id="'+id+'"]').count(),1);await p.locator('.g-category-guide>summary').click();assert.equal(await p.locator('.g-recommended-sources a[href="https://mzgolf.wellife.info"]').count(),1);assert.equal(await p.locator('.g-recommended-sources a').count(),7);
+for(const id of ['soxwGJ-z5HI','oFFUu--xxSQ','mo88R8n-gj0'])assert.equal(await p.locator('[data-summary-id="'+id+'"]').count(),1);await p.locator('.g-category-guide>summary').click();assert.equal(await p.locator('.g-recommended-sources a[href="https://mzgolf.wellife.info"]').count(),1);assert.equal(await p.locator('.g-recommended-sources a').count(),8);
 for(const entry of a.entries){await p.goto(base+'#golf/videos/'+entry.id);await p.locator('#g-video-memo').waitFor();assert.equal(await p.locator('.g-frame img').count(),0);assert.equal(await p.locator('.g-moments a').count(),entry.moments.length);for(const [i,m]of entry.moments.entries())assert((await p.locator('.g-moments a').nth(i).getAttribute('href')).includes('t='+m.s+'s'));}
 await p.goto(base+'#golf/added?sourceId=20261210');await p.locator('#batch-title').waitFor();for(const width of [320,390,430])for(const theme of ['light','dark']){await p.setViewportSize({width,height:667});await p.evaluate(t=>document.documentElement.dataset.theme=t,theme);assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));assert((await p.locator('.g-summary-title').first().boundingBox()).y+44<667);}
-const first=p.locator('[data-summary-id="fUOnV-K-i_M"]'),[pop]=await Promise.all([p.waitForEvent('popup'),first.locator('.g-summary-title').click()]);await pop.waitForLoadState();await pop.close();await p.bringToFront();await p.evaluate(()=>dispatchEvent(new Event('focus')));await p.waitForFunction(()=>!document.querySelector('[data-summary-id="fUOnV-K-i_M"]'));await p.locator('[data-g-seen=all]').click();assert.equal(await p.locator('.batch-video').count(),18);assert.equal(await p.locator('[data-summary-id="fUOnV-K-i_M"] .g-seen-control').getAttribute('aria-pressed'),'true');assert.deepEqual(await snapshot(p),before);assert.deepEqual(errors,[]);console.log('PASS: latest18 automatic categories,50 recommendations/channel/site links,18 frameless details/24 moments,unseen/all return, mobile themes and private records.');}finally{await c.close();}};
+const first=p.locator('[data-summary-id="fUOnV-K-i_M"]'),[pop]=await Promise.all([p.waitForEvent('popup'),first.locator('.g-summary-title').click()]);await pop.waitForLoadState();await pop.close();await p.bringToFront();await p.evaluate(()=>dispatchEvent(new Event('focus')));await p.waitForFunction(()=>!document.querySelector('[data-summary-id="fUOnV-K-i_M"]'));await p.locator('[data-g-seen=all]').click();assert.equal(await p.locator('.batch-video').count(),18);assert.equal(await p.locator('[data-summary-id="fUOnV-K-i_M"] .g-seen-control').getAttribute('aria-pressed'),'true');assert.deepEqual(await snapshot(p),before);assert.deepEqual(errors,[]);console.log('PASS: latest18 automatic categories,54 recommendations/channel/site links,18 frameless details/24 moments,unseen/all return, mobile themes and private records.');}finally{await c.close();}};
