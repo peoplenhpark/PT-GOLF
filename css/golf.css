@@ -510,3 +510,6 @@
 .g-summary-heading{display:flex;flex-direction:row-reverse;justify-content:space-between}
 .g-summary-heading>.g-summary-title{min-width:0;overflow-wrap:anywhere;flex:1}
 .g-summary-heading>.g-video-meta{flex-shrink:0}
+
+.g-hub .g-category-tabs .g-video-groups:has(a[href*="/demo"]){grid-template-columns:repeat(4,minmax(0,1fr)) minmax(44px,.75fr)}
+@media(max-width:480px){.g-hub .g-category-tabs .g-video-groups>a{padding-inline:1px}.g-category-tabs .g-video-groups strong{font-size:12px}}

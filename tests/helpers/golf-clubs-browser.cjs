@@ -5,7 +5,7 @@ module.exports=async(browser,base,screenshot)=>{
  const openTools=async()=>{const tools=p.locator('.g-category-tools');await tools.waitFor({state:'attached'});if(await tools.count()&&await tools.getAttribute('open')===null)await tools.locator(':scope>summary').click();};
  try{
   await p.goto(base+'#golf/group/all?golfSeen=all');await openTools();await p.locator('.g-club-filters').waitFor();
-  assert.equal(await p.locator('.g-video-groups>a').count(),4);
+  assert.equal(await p.locator('.g-video-groups>a>strong').count(),4);
   assert.equal(await p.locator('.g-club-filters a').count(),6);
   const counts=await p.evaluate(()=>GolfContent.videos.reduce((o,v)=>{const k=GolfContent.clubFor(v).value;o[k]=(o[k]||0)+1;return o;},{}));
   for(const club of ['iron','driver','both','unknown','putter']){

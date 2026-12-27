@@ -23,7 +23,12 @@ module.exports=async(browser,base)=>{
   assert.deepEqual(await p.locator('.g-summary-row').evaluateAll(es=>es.map(e=>e.dataset.summaryId)),expected);
   await p.goto(base+'#golf/videos?golfSeen=all');
   await p.locator('.g-summary-page').waitFor();
-  const routes=await p.evaluate(()=>[...new Set(['all','recent',...GolfContent.videoSections.map(s=>s.id),...GolfContent.videoGroups.map(g=>g.id),...Object.keys(GolfContent.videoCollections),...Object.keys(GolfContent.groupAliases)])]);
+  await p.locator('.g-category-tabs a[href*="/demo"]').click();
+  await p.locator('.g-demo').waitFor();
+  const demos=await p.evaluate(()=>GolfContent.videos.filter(v=>v.tags?.some(t=>t.includes('시범'))).sort((a,b)=>Date.parse(b.addedAt)-Date.parse(a.addedAt)).map(v=>v.id));
+  for(const id of ['TjIeRoSb5_Y','45IvkKPhRdY','jVUltlOFhiU','uBev0tEuXBE'])assert(demos.includes(id));
+  assert.deepEqual(await p.locator('.g-demo .g-summary-row').evaluateAll(es=>es.map(e=>e.dataset.summaryId)),demos);
+  const routes=await p.evaluate(()=>[...new Set(['all','recent','demo',...GolfContent.videoSections.map(s=>s.id),...GolfContent.videoGroups.map(g=>g.id),...Object.keys(GolfContent.videoCollections),...Object.keys(GolfContent.groupAliases)])]);
   for(const id of routes){
    await p.goto(base+'#golf/group/'+id);await p.locator('.g-hub').waitFor();
    const rows=await p.locator('.g-summary-row').evaluateAll(es=>es.map(el=>{const a=el.querySelector('.g-summary-title'),v=GolfContent.videos.find(v=>v.id===el.dataset.summaryId);return {id:v.id,lines:el.querySelectorAll('dl>div').length,href:a.getAttribute('href'),target:a.target,expected:v.platform==='tiktok'&&v.localSource?'media/golf-videos/player.html?video='+encodeURIComponent(v.id):(v.sourceUrl||'https://www.youtube.com/watch?v='+GolfContent.sourceIdFor(v)),detail:!!el.querySelector('.g-summary-detail'),text:[...el.querySelectorAll('dd')].every(e=>e.textContent.trim())};}));
