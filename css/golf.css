@@ -496,3 +496,11 @@
 .g-video-meta a.g-video-channel::before{content:"";position:absolute;inset:-12px 0 -12px -4px;min-height:44px}
 .g-channel-page h2{font-size:17px;line-height:1.45;overflow-wrap:anywhere;margin:12px 0 0}
 .g-channel-page small{font-size:13px;color:var(--sub);white-space:nowrap}
+
+.g-channel-directory h2{font-size:18px;margin:14px 0 10px}
+.g-channel-directory small{font-size:13px;font-weight:500}
+.g-channel-directory>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr));gap:6px}
+.g-channel-directory a{display:flex;align-items:center;justify-content:space-between;gap:5px;min-height:46px;padding:6px 8px;border:1px solid #82978c66;border-radius:10px;text-decoration:none;color:inherit;font-size:13px;line-height:1.4}
+.g-channel-directory bdi{overflow-wrap:anywhere}
+.g-channel-directory strong{white-space:nowrap;font-size:12px;padding:3px 5px;border-radius:8px;background:#def4e9;color:#145a42}
+@media(max-width:480px){.g-channel-directory>div{grid-template-columns:repeat(2,minmax(0,1fr))}}

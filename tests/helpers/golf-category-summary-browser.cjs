@@ -9,6 +9,14 @@ module.exports=async(browser,base)=>{
   await source.locator('.g-video-channel').click();
   await p.locator('.g-channel-page').waitFor();
   assert.deepEqual(await p.locator('.g-summary-row').evaluateAll(es=>es.map(e=>e.dataset.summaryId)),expected);
+  await p.locator('.g-category-extra a[href^="#golf/group/channel"]').click();
+  const directory=p.locator('.g-channel-directory');
+  await directory.waitFor();
+  const counts=await p.evaluate(()=>GolfContent.videos.reduce((obj,v)=>{obj[v.channel]=(obj[v.channel]||0)+1;return obj},{}));
+  assert.deepEqual(await directory.locator('a').evaluateAll(es=>Object.fromEntries(es.map(a=>[a.firstChild.textContent,parseInt(a.lastChild.textContent,10)]))),counts);
+  await directory.getByText(channel,{exact:true}).click();
+  await p.locator('.g-channel-page').waitFor();
+  assert.deepEqual(await p.locator('.g-summary-row').evaluateAll(es=>es.map(e=>e.dataset.summaryId)),expected);
   await p.locator('[data-g-seen=unseen]').click();
   await p.reload();
   await p.locator('.g-channel-page').waitFor();
