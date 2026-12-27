@@ -3,6 +3,18 @@ module.exports=async(browser,base)=>{
  const context=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'}),p=await context.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));
  try{
   await p.goto(base+'#golf/videos?golfSeen=all');await p.locator('.g-summary-row').first().waitFor();
+  const source=p.locator('[data-summary-id="5DhV3U7TdBM"]');
+  const channel=await source.locator('.g-video-channel').innerText();
+  const expected=await p.evaluate(name=>GolfContent.videos.filter(v=>v.channel===name).sort((a,b)=>Date.parse(b.addedAt)-Date.parse(a.addedAt)).map(v=>v.id),channel);
+  await source.locator('.g-video-channel').click();
+  await p.locator('.g-channel-page').waitFor();
+  assert.deepEqual(await p.locator('.g-summary-row').evaluateAll(es=>es.map(e=>e.dataset.summaryId)),expected);
+  await p.locator('[data-g-seen=unseen]').click();
+  await p.reload();
+  await p.locator('.g-channel-page').waitFor();
+  assert.deepEqual(await p.locator('.g-summary-row').evaluateAll(es=>es.map(e=>e.dataset.summaryId)),expected);
+  await p.goto(base+'#golf/videos?golfSeen=all');
+  await p.locator('.g-summary-page').waitFor();
   const routes=await p.evaluate(()=>[...new Set(['all','recent',...GolfContent.videoSections.map(s=>s.id),...GolfContent.videoGroups.map(g=>g.id),...Object.keys(GolfContent.videoCollections),...Object.keys(GolfContent.groupAliases)])]);
   for(const id of routes){
    await p.goto(base+'#golf/group/'+id);await p.locator('.g-hub').waitFor();

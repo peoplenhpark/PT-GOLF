@@ -491,3 +491,8 @@
 .g-summary-related li,.g-key-row-head>div{display:flow-root;min-width:0}
 .g-key-row-head>div>a,.g-summary-related .g-video-meta+a{display:block;overflow:hidden;overflow-wrap:anywhere}
 .g-archive-only .g-video-meta{max-width:52%}
+
+.g-video-meta a.g-video-channel{display:block;position:relative;color:var(--golf);font-size:12px;line-height:1.5;text-decoration:underline;text-underline-offset:3px}
+.g-video-meta a.g-video-channel::before{content:"";position:absolute;inset:-12px 0 -12px -4px;min-height:44px}
+.g-channel-page h2{font-size:17px;line-height:1.45;overflow-wrap:anywhere;margin:12px 0 0}
+.g-channel-page small{font-size:13px;color:var(--sub);white-space:nowrap}

@@ -15,7 +15,7 @@ module.exports=async(browser,base,screenshot)=>{
   await p.goto(base+'#golf/key-messages');await p.locator('.g-key-row').first().waitFor();assert.equal(await p.locator('.g-key-row').count(),total-1);assert.equal(await p.locator('[data-video-id="TYq-Fge2LSA"]').count(),0);
   await p.locator('[data-g=archive-filter]').click();assert(p.url().includes('golfArchive=only'));assert.equal(await p.locator('.g-key-row').count(),1);assert.equal(await p.locator('[data-video-id="TYq-Fge2LSA"] .g-archive-badge').innerText(),'보관');
   await p.locator('[data-g-club=both]').click();assert(p.url().includes('golfArchive=only'));await p.reload();await p.locator('[data-video-id="TYq-Fge2LSA"]').waitFor();
-  await p.locator('[data-video-id="TYq-Fge2LSA"] .g-key-row-head a').click();await p.locator('#g-video-memo').waitFor();assert(p.url().includes('golfArchive=only'));await p.locator('[data-g=archive-video]').click();assert.equal(await p.locator('[data-g=archive-video]').getAttribute('aria-pressed'),'false');
+  await p.locator('[data-video-id="TYq-Fge2LSA"] .g-key-row-head a[href^="#golf/videos/"]').click();await p.locator('#g-video-memo').waitFor();assert(p.url().includes('golfArchive=only'));await p.locator('[data-g=archive-video]').click();assert.equal(await p.locator('[data-g=archive-video]').getAttribute('aria-pressed'),'false');
   await p.goto(base+'#golf/video-favorites');await p.locator('.g-summary-row').waitFor();assert.equal(await p.locator('.g-summary-row').count(),1);
   // A second tab can save a draft without undoing a concurrently changed archive flag.
   const second=await context.newPage();await second.goto(base+'#golf/videos/TYq-Fge2LSA');await second.locator('#g-video-memo').fill('다른 탭의 메모');await second.waitForTimeout(250);
