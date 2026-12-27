@@ -16214,6 +16214,194 @@ window.GolfContent.removedVideoIds=["zT6zJCJ59js","JhE2A-kCaLI","0HjpF1MOwAw","2
   c.recommendedChannels.push({name:"행님의 팁",url:"https://www.youtube.com/channel/UC0lrtNgL5v8Hwl9TiGHKjaw"});
 })(window.GolfContent,[
   {
+    "group": "downswing-tempo",
+    "club": "unknown",
+    "video": {
+      "id": "65E3JIXeFJc",
+      "title": "볼스피드 변화 사례 살펴보기",
+      "originalTitle": "볼 스피드 55에서 98로 늘린 꿀팁",
+      "channel": "Toptool",
+      "duration": "0:33",
+      "durationSeconds": 33,
+      "presentation": "original",
+      "category": "스윙 일반",
+      "topics": [],
+      "tags": [],
+      "summary": "볼스피드가 55에서 98로 올랐다는 사례를 소개한 영상입니다.",
+      "points": [
+        "볼스피드가 55에서 98로 올랐다는 사례를 소개한 영상입니다.",
+        "제목만으로는 속도 단위와 측정 조건을 확인할 수 없습니다.",
+        "변화 전후의 측정 조건과 스윙 동작을 구분해서 살펴봅니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "볼스피드 변화 사례 · 시작"
+        }
+      ],
+      "question": "변화 전후의 측정 조건과 스윙 동작을 구분해서 살펴봅니다.",
+      "observationPractice": {
+        "action": "볼스피드가 55에서 98로 올랐다는 사례를 소개한 영상입니다.",
+        "feel": "제목만으로는 속도 단위와 측정 조건을 확인할 수 없습니다."
+      },
+      "practicalSummary": {
+        "action": "볼스피드가 55에서 98로 올랐다는 사례를 소개한 영상입니다.",
+        "feel": "제목만으로는 속도 단위와 측정 조건을 확인할 수 없습니다.",
+        "check": "변화 전후의 측정 조건과 스윙 동작을 구분해서 살펴봅니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 제목 기준",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-12-17",
+      "userClassification": "스윙 일반",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=65E3JIXeFJc"
+    }
+  },
+  {
+    "group": "downswing-tempo",
+    "club": "unknown",
+    "video": {
+      "id": "VxjTr1FgWpY",
+      "title": "스윙 템포를 익히는 짧은 연습",
+      "originalTitle": "템포가 좋아진다",
+      "channel": "swing rhythm",
+      "duration": "0:05",
+      "durationSeconds": 5,
+      "presentation": "original",
+      "category": "스윙 일반",
+      "topics": [],
+      "tags": [],
+      "summary": "스윙 전체의 템포를 살펴보는 짧은 영상입니다.",
+      "points": [
+        "스윙 전체의 템포를 살펴보는 짧은 영상입니다.",
+        "클럽을 올릴 때와 내릴 때의 박자를 따로 짚어 봅니다.",
+        "반복 재생하면서 방향을 전환하는 순간의 리듬을 비교합니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "스윙 템포 · 시작"
+        }
+      ],
+      "question": "반복 재생하면서 방향을 전환하는 순간의 리듬을 비교합니다.",
+      "observationPractice": {
+        "action": "스윙 전체의 템포를 살펴보는 짧은 영상입니다.",
+        "feel": "클럽을 올릴 때와 내릴 때의 박자를 따로 짚어 봅니다."
+      },
+      "practicalSummary": {
+        "action": "스윙 전체의 템포를 살펴보는 짧은 영상입니다.",
+        "feel": "클럽을 올릴 때와 내릴 때의 박자를 따로 짚어 봅니다.",
+        "check": "반복 재생하면서 방향을 전환하는 순간의 리듬을 비교합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 제목 기준",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-12-20",
+      "userClassification": "스윙 일반",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=VxjTr1FgWpY"
+    }
+  },
+  {
+    "group": "common",
+    "club": "unknown",
+    "video": {
+      "id": "ZhiT40H7Jm0",
+      "title": "아마추어 골퍼의 실수 점검",
+      "originalTitle": "아마추어가 하는 최악의 실수",
+      "channel": "골프의발견",
+      "duration": "0:28",
+      "durationSeconds": 28,
+      "presentation": "original",
+      "category": "스윙 일반",
+      "topics": [],
+      "tags": [],
+      "summary": "아마추어 골퍼가 하는 실수를 다룬 영상입니다.",
+      "points": [
+        "아마추어 골퍼가 하는 실수를 다룬 영상입니다.",
+        "제목과 설명에는 구체적인 실수 동작이 명시되지 않았습니다.",
+        "영상에서 지적하는 실수가 어느 구간에 나오는지 먼저 확인합니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "아마추어 실수 점검 · 시작"
+        }
+      ],
+      "question": "영상에서 지적하는 실수가 어느 구간에 나오는지 먼저 확인합니다.",
+      "observationPractice": {
+        "action": "아마추어 골퍼가 하는 실수를 다룬 영상입니다.",
+        "feel": "제목과 설명에는 구체적인 실수 동작이 명시되지 않았습니다."
+      },
+      "practicalSummary": {
+        "action": "아마추어 골퍼가 하는 실수를 다룬 영상입니다.",
+        "feel": "제목과 설명에는 구체적인 실수 동작이 명시되지 않았습니다.",
+        "check": "영상에서 지적하는 실수가 어느 구간에 나오는지 먼저 확인합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 제목과 설명 기준 · 세부 동작 미확인",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-12-17",
+      "userClassification": "스윙 일반",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=ZhiT40H7Jm0"
+    }
+  },
+  {
+    "group": "backswing-takeaway",
+    "club": "unknown",
+    "video": {
+      "id": "S0NjRBD-3vM",
+      "title": "백스윙에서 클럽을 올리는 시소 원리",
+      "originalTitle": "클럽을  올리고 싶다면 반대로 눌러보세요. 백스윙의 시소 원리Want a Better Backswing? Think of Your Club as a Seesaw.",
+      "channel": "김현우프로 [ BT swing ]",
+      "duration": "0:46",
+      "durationSeconds": 46,
+      "presentation": "original",
+      "category": "백스윙",
+      "topics": [],
+      "tags": [],
+      "summary": "클럽을 올리기 위해 반대쪽을 누르는 시소 원리를 살펴봅니다.",
+      "points": [
+        "클럽을 올리기 위해 반대쪽을 누르는 시소 원리를 살펴봅니다.",
+        "누르는 쪽과 올라가는 쪽의 움직임을 짝지어 봅니다.",
+        "클럽을 직접 들어 올리는 동작과 반대쪽을 누르는 동작을 비교합니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "백스윙 시소 원리 · 시작"
+        }
+      ],
+      "question": "클럽을 직접 들어 올리는 동작과 반대쪽을 누르는 동작을 비교합니다.",
+      "observationPractice": {
+        "action": "클럽을 올리기 위해 반대쪽을 누르는 시소 원리를 살펴봅니다.",
+        "feel": "누르는 쪽과 올라가는 쪽의 움직임을 짝지어 봅니다."
+      },
+      "practicalSummary": {
+        "action": "클럽을 올리기 위해 반대쪽을 누르는 시소 원리를 살펴봅니다.",
+        "feel": "누르는 쪽과 올라가는 쪽의 움직임을 짝지어 봅니다.",
+        "check": "클럽을 직접 들어 올리는 동작과 반대쪽을 누르는 동작을 비교합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 제목 기준",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-12-19",
+      "userClassification": "백스윙",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=S0NjRBD-3vM"
+    }
+  },
+  {
     "group": "impact-release",
     "club": "unknown",
     "video": {

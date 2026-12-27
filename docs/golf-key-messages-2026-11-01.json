@@ -5088,6 +5088,58 @@
           "label": "드라이버 헤드 가속 · 시작"
         }
       ]
+    },
+    {
+      "id": "65E3JIXeFJc",
+      "source": "https://www.youtube.com/watch?v=65E3JIXeFJc",
+      "message": "볼스피드가 55에서 98로 올랐다는 사례를 소개한 영상입니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "볼스피드 변화 사례 · 시작"
+        }
+      ]
+    },
+    {
+      "id": "VxjTr1FgWpY",
+      "source": "https://www.youtube.com/watch?v=VxjTr1FgWpY",
+      "message": "스윙 전체의 템포를 살펴보는 짧은 영상입니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "스윙 템포 · 시작"
+        }
+      ]
+    },
+    {
+      "id": "ZhiT40H7Jm0",
+      "source": "https://www.youtube.com/watch?v=ZhiT40H7Jm0",
+      "message": "아마추어 골퍼가 하는 실수를 다룬 영상입니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "아마추어 실수 점검 · 시작"
+        }
+      ]
+    },
+    {
+      "id": "S0NjRBD-3vM",
+      "source": "https://www.youtube.com/watch?v=S0NjRBD-3vM",
+      "message": "클럽을 올리기 위해 반대쪽을 누르는 시소 원리를 살펴봅니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "백스윙 시소 원리 · 시작"
+        }
+      ]
     }
   ],
   "updatedAt": "2026-11-05"
