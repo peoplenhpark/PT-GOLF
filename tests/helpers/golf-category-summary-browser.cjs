@@ -15,14 +15,15 @@ module.exports=async(browser,base)=>{
      return es.every(el=>{
        const v=dates.get(el.dataset.summaryId),time=el.querySelector('time.g-registration');
        const day=fmt.format(new Date(v.addedAt));
-       return time?.dateTime===day&&time.innerText===(v.originalAddedAt?'재등록 ':'등록 ')+day.slice(2).replaceAll('-','.');
+       return el.querySelector(".g-video-channel")?.textContent===v.channel&&time?.dateTime===day&&time.innerText===(v.originalAddedAt?'재등록 ':'등록 ')+day.slice(2).replaceAll('-','.');
      });
    }),id+' app registration date');
    for(const row of rows){assert.equal(row.lines,3,id);assert.equal(row.href,row.expected,id+' direct source');assert.equal(row.target,'_blank');assert(row.detail&&row.text,id+' summary + separate notes');}
    for(const theme of ['light','dark'])for(const width of [320,390,768]){await p.setViewportSize({width,height:844});await p.evaluate(t=>document.documentElement.dataset.theme=t,theme);assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),id+' '+width+' '+theme);await p.evaluate(()=>scrollTo(0,0));if(rows.length){const first=await p.locator('.g-summary-row').first().boundingBox();assert(await p.locator('.g-summary-row').evaluateAll(es=>es.every(el=>{
      const date=el.querySelector('.g-registration').getBoundingClientRect(),title=el.querySelector('.g-summary-title').getBoundingClientRect();
-     return date.width>0&&date.right<=innerWidth&&title.right<=date.left+1&&date.top<title.bottom;
-   })),id+' dates beside titles');
+     const channel=el.querySelector('.g-video-channel').getBoundingClientRect(),summary=el.querySelector('.summary-disclosure').getBoundingClientRect();
+     return channel.width>0&&channel.right<=innerWidth&&title.right<=channel.left+1&&channel.bottom<=date.top+1&&date.bottom<=summary.top+1&&date.width>0&&date.right<=innerWidth&&title.right<=date.left+1&&date.top<title.bottom;
+   })),id+' channel and date beside titles');
    assert(first.y<844-72,id+' first item above fold');}}
   }
   await p.goto(base+'#golf/group/wood');assert.equal(await p.locator('.g-category-tools').getAttribute('open'),null);await p.locator('.g-category-tools>summary').click();assert.match(await p.locator('.g-breadcrumb').innerText(),/우드/);
