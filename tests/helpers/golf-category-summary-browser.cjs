@@ -31,18 +31,26 @@ module.exports=async(browser,base)=>{
   const demos=await p.evaluate(()=>GolfContent.videos.filter(v=>v.tags?.some(t=>t.includes('시범'))).sort((a,b)=>Date.parse(b.addedAt)-Date.parse(a.addedAt)).map(v=>v.id));
   for(const id of ['TjIeRoSb5_Y','45IvkKPhRdY','jVUltlOFhiU','uBev0tEuXBE'])assert(demos.includes(id));
   assert.deepEqual(await p.locator('.g-demo .g-summary-row').evaluateAll(es=>es.map(e=>e.dataset.summaryId)),demos);
-  const clubs=p.locator('.g-demo-clubs');
+  const clubs=p.locator('.g-quick-clubs');
   await p.setViewportSize({width:320,height:740});
-  for(const club of ['driver','iron','both','unknown','']){
-    const link=clubs.locator('[data-g-club="'+club+'"]');
-    assert(await link.isVisible());
-    const expectedIds=await p.evaluate(({demos,club})=>demos.filter(id=>!club||GolfContent.clubFor(GolfContent.videos.find(v=>v.id===id)).value===club),{demos,club});
-    assert.equal(await link.locator('small').innerText(),String(expectedIds.length));
-    await link.click();
-    if(club==='driver')await p.reload();
-    await clubs.locator('[aria-current="page"][data-g-club="'+club+'"]').waitFor();
-    assert.deepEqual(await p.locator('.g-demo .g-summary-row').evaluateAll(es=>es.map(e=>e.dataset.summaryId)),expectedIds);
-    assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  for(const group of ['demo','priority','first']){
+    await p.goto(base+'#golf/group/'+group+'?golfSeen=all');
+    const section=p.locator('.g-'+group);
+    await section.waitFor();
+    const rows=section.locator('.g-summary-row');
+    const all=await rows.evaluateAll(es=>es.map(e=>e.dataset.summaryId));
+    const byClub=await p.evaluate(ids=>Object.fromEntries(Object.keys(GolfContent.clubLabels).map(key=>[key,ids.filter(id=>GolfContent.clubFor(GolfContent.videos.find(v=>v.id===id)).value===key)])),all);
+    for(const [club,expectedIds] of Object.entries({...byClub,'':all})){
+      const link=clubs.locator('[data-g-club="'+club+'"]');
+      if(!expectedIds.length){assert.equal(await link.count(),0);continue;}
+      assert(await link.isVisible());
+      assert.equal(await link.locator('small').innerText(),String(expectedIds.length));
+      await link.click();
+      if(club==='driver')await p.reload();
+      await clubs.locator('[aria-current="page"][data-g-club="'+club+'"]').waitFor();
+      assert.deepEqual(await rows.evaluateAll(es=>es.map(e=>e.dataset.summaryId)),expectedIds);
+      assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    }
   }
   const routes=await p.evaluate(()=>[...new Set(['all','recent','demo',...GolfContent.videoSections.map(s=>s.id),...GolfContent.videoGroups.map(g=>g.id),...Object.keys(GolfContent.videoCollections),...Object.keys(GolfContent.groupAliases)])]);
   for(const id of routes){

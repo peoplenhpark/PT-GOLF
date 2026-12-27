@@ -44,7 +44,7 @@ window.GolfHub = (() => {
   function clubLinks(view,list,pathOverride,compact=false) {
     const path=pathOverride||(view.golfTab==='key-messages'?'#golf/key-messages':view.golfTab==='video-favorites'?'#golf/video-favorites':view.golfTab==='screen'?'#golf/screen':view.golfGroup?groupHref(view.golfGroup):'#golf/group/all');
     const options=[['','전체'],...Object.entries(content.clubLabels)];
-    return `<nav class="g-club-filters${compact?" g-demo-clubs":""}" aria-label="클럽 적용 필터">${options.map(([value,label])=>{
+    return `<nav class="g-club-filters${compact?" g-quick-clubs":""}" aria-label="클럽 적용 필터">${options.map(([value,label])=>{
       const params=[['golfQuery',view.golfQuery],['golfTopic',view.golfTopic],['golfClub',value],['golfArchive',view.golfArchive],['cat',view.golfTab==='key-messages'?view.cat:null]].filter(([,v])=>v).map(([k,v])=>k+'='+encodeURIComponent(v)).join('&');
       const count=value?list.filter(v=>content.clubFor(v).value===value).length:list.length;
       if(compact&&value&&count===0&&selectedClub()!==value)return '';
@@ -624,9 +624,10 @@ window.GolfHub = (() => {
     if(tab==='videos'||favoriteOnly){
       const scope=listedVideos().filter(v=>(selectedGroup!=='recent'||recent.some(r=>r.id===v.id))&&(!favoriteOnly||videoNote(v.id).favorite)&&matches({...v,...state.videoNotes[v.id]},view)).filter(v=>!selectedGroup||['all','recent'].includes(selectedGroup)||(collectionFor(selectedGroup)||[]).includes(v.id)||groupIdsFor(selectedGroup).includes(content.videoGroupFor(v)?.id)||(content.videoGroupFor(v)?.id==='common'&&[...(v.sharedSections||[]),...(v.sharedGroups||[])].includes(selectedGroup)));
       if(isAllVideos)body+=leftArmFocusLink();
-      if(selectedGroup==='demo'&&!favoriteOnly){
-        const demos=scope.filter(v=>demoIds.includes(v.id));
-        body+=clubLinks(view,demos,groupHref('demo'),true)+videoGroupNav('demo',clubExtras(view));
+      if(!favoriteOnly&&['demo','priority','first'].includes(selectedGroup)){
+        const ids=new Set(collectionFor(selectedGroup));
+        const items=scope.filter(v=>ids.has(v.id));
+        body+=clubLinks(view,items,groupHref(selectedGroup),true)+videoGroupNav(selectedGroup,clubExtras(view));
       }else body+=videoGroupNav(favoriteOnly?'favorites':selectedGroup,clubFilters(view,scope));
       if(isAllVideos)body+=ironRelaxPracticePin()+rightArmPracticePin()+window.GolfPractice.lessonBridge(state,'videos');
       body+=recentSection+(featured.length?`<section class="g-featured-video" aria-labelledby="g-featured-title"><h2 id="g-featured-title">기본영상</h2><p class="g-meta">${featured.length}편${featured[0]?.id===content.featuredVideoId?' · 첫 영상 상단 고정':''}</p><div class="g-video-grid">${featured.map(compactCard).join('')}</div></section>`:'');

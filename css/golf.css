@@ -514,7 +514,7 @@
 .g-hub .g-category-tabs .g-video-groups:has(a[href*="/demo"]){grid-template-columns:repeat(4,minmax(0,1fr)) minmax(44px,.75fr)}
 @media(max-width:480px){.g-hub .g-category-tabs .g-video-groups>a{padding-inline:1px}.g-category-tabs .g-video-groups strong{font-size:12px}}
 
-.g-demo-clubs{gap:4px;margin:8px 0}
-.g-demo-clubs a{flex:1 0 auto;flex-direction:column;justify-content:center;gap:1px;padding:4px;font-size:13px;line-height:1.35;min-height:48px}
-.g-demo-clubs small{font-variant-numeric:tabular-nums}
-@media(max-width:370px){.g-demo-clubs a{font-size:12px;padding-inline:2px}}
+.g-quick-clubs{gap:4px;margin:8px 0}
+.g-quick-clubs a{flex:1 0 auto;flex-direction:column;justify-content:center;gap:1px;padding:4px;font-size:13px;line-height:1.35;min-height:48px}
+.g-quick-clubs small{font-variant-numeric:tabular-nums}
+@media(max-width:370px){.g-quick-clubs a{font-size:12px;padding-inline:2px}}
