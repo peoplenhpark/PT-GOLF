@@ -220,7 +220,14 @@ window.GolfHub = (() => {
   const newestFirst=(a,b)=>(Date.parse(b.addedAt)||0)-(Date.parse(a.addedAt)||0);
   const batchIds=key=>[...new Set((content.referenceCollections||[]).flatMap(batch=>batch[key]||[]))];
   const priorityIds=batchIds('practice'),firstIds=batchIds('first');
-  const demoIds=content.videos.filter(v=>v.tags?.some(tag=>tag.includes('시범'))).map(v=>v.id);
+  // 원본 등록 자료는 유지하고 앱에서 등록 제목을 기준으로 누락된 시범 태그를 보완한다.
+  const hasDemoTag=v=>v.tags?.some(tag=>tag.includes('시범'));
+  for(const video of content.videos){
+    if(video.title?.includes('시범')&&!hasDemoTag(video)){
+      video.tags=[...(video.tags||[]),'시범'];
+    }
+  }
+  const demoIds=content.videos.filter(hasDemoTag).map(v=>v.id);
   const collectionFor=id=>id==='demo'?demoIds:id==='first'?firstIds:id==='priority'?priorityIds:id==='recommended'?recommendedVideoIds:content.videoCollections[id];
   const canonicalGroup = id => content.groupAliases[id] || id;
   const sectionFor = id => librarySections.find(section=>section.id===id||section.groups.includes(id));

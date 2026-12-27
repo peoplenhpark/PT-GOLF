@@ -25,6 +25,9 @@ module.exports=async(browser,base)=>{
   await p.locator('.g-summary-page').waitFor();
   await p.locator('.g-category-tabs a[href*="/demo"]').click();
   await p.locator('.g-demo').waitFor();
+  const tagged=await p.evaluate(()=>GolfContent.videos.filter(v=>v.title.includes('시범')).map(v=>[v.id,v.tags||[]]));
+  for(const [id,tags] of tagged)assert.equal(tags.filter(t=>t.includes('시범')).length,1,id);
+  assert(tagged.find(([id])=>id==='8nCtBMNf9Fs')[1].includes('백스윙'));
   const demos=await p.evaluate(()=>GolfContent.videos.filter(v=>v.tags?.some(t=>t.includes('시범'))).sort((a,b)=>Date.parse(b.addedAt)-Date.parse(a.addedAt)).map(v=>v.id));
   for(const id of ['TjIeRoSb5_Y','45IvkKPhRdY','jVUltlOFhiU','uBev0tEuXBE'])assert(demos.includes(id));
   assert.deepEqual(await p.locator('.g-demo .g-summary-row').evaluateAll(es=>es.map(e=>e.dataset.summaryId)),demos);
