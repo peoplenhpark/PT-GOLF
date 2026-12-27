@@ -142,9 +142,17 @@ window.AppNavigation = (() => {
     window.addEventListener('pageshow',resumeExternal);
     window.addEventListener('focus',resumeExternal);
     document.addEventListener('visibilitychange',()=>{if(document.hidden)saveScroll();else resumeExternal();});
+    // Resizing reflows title/channel lines and can trigger browser scroll anchoring.
+    // Keep the outgoing video checkpoint through that layout pass.
+    let resizeFrame=0;
+    window.addEventListener('resize',()=>{
+      if(!externalReturn)return;
+      cancelAnimationFrame(resizeFrame);
+      resizeFrame=requestAnimationFrame(()=>{resizeFrame=0;});
+    });
     document.addEventListener('scroll',()=>{
       if(restoring)return;
-      if(externalReturn&&!document.hidden&&document.hasFocus?.()&&Math.abs((window.scrollY||0)-externalReturn.position.scrollY)>1)externalReturn=null;
+      if(externalReturn&&!resizeFrame&&!document.hidden&&document.hasFocus?.()&&Math.abs((window.scrollY||0)-externalReturn.position.scrollY)>1)externalReturn=null;
       saveScroll();
     },{capture:true,passive:true});
     if('scrollRestoration' in history)history.scrollRestoration='manual';
