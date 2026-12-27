@@ -16208,11 +16208,199 @@ window.GolfContent.removedVideoIds=["zT6zJCJ59js","JhE2A-kCaLI","0HjpF1MOwAw","2
     c.referenceCategories[id]=v.category;
   }
   const golfIds=rows.map(r=>r.video.id);
-  const batch={id:'20261227',title:'이번 추가 영상',requestedAt:'2026-12-27',golfIds,exerciseIds:[],practice:[0,1,2,3,8,9,10,13].map(i=>golfIds[i]),first:[]};
+  const batch={id:'20261227',title:'이번 추가 영상',requestedAt:'2026-12-27',golfIds,exerciseIds:[],practice:[1,3,4,5,6,7,12,13,14,17].map(i=>golfIds[i]),first:[]};
   c.referenceCollections.push(batch);
   c.referenceCollection=batch;
   c.recommendedChannels.push({name:"행님의 팁",url:"https://www.youtube.com/channel/UC0lrtNgL5v8Hwl9TiGHKjaw"});
 })(window.GolfContent,[
+  {
+    "group": "downswing-shift",
+    "club": "iron",
+    "video": {
+      "id": "ZhI0Bc0_9ec",
+      "title": "아이언 스윙에서 왼발을 축으로 삼기",
+      "originalTitle": "후회없는 아이언 왼발축~ 최덕규프로",
+      "channel": "Golf & People",
+      "duration": "0:24",
+      "durationSeconds": 24,
+      "presentation": "original",
+      "category": "아이언",
+      "topics": [],
+      "tags": [],
+      "summary": "아이언을 칠 때 왼발을 축으로 삼는 동작을 살펴봅니다.",
+      "points": [
+        "아이언을 칠 때 왼발을 축으로 삼는 동작을 살펴봅니다.",
+        "왼발을 기준으로 골반이 돌아가는 방향에 집중합니다.",
+        "임팩트 전후에 왼발 쪽 균형이 어떻게 달라지는지 비교합니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "아이언 왼발 축 · 시작"
+        }
+      ],
+      "question": "임팩트 전후에 왼발 쪽 균형이 어떻게 달라지는지 비교합니다.",
+      "observationPractice": {
+        "action": "아이언을 칠 때 왼발을 축으로 삼는 동작을 살펴봅니다.",
+        "feel": "왼발을 기준으로 골반이 돌아가는 방향에 집중합니다."
+      },
+      "practicalSummary": {
+        "action": "아이언을 칠 때 왼발을 축으로 삼는 동작을 살펴봅니다.",
+        "feel": "왼발을 기준으로 골반이 돌아가는 방향에 집중합니다.",
+        "check": "임팩트 전후에 왼발 쪽 균형이 어떻게 달라지는지 비교합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 제목 기준",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-12-12",
+      "userClassification": "아이언",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=ZhI0Bc0_9ec"
+    }
+  },
+  {
+    "group": "impact-release",
+    "club": "unknown",
+    "video": {
+      "id": "CYtNuYe__Ew",
+      "title": "오른손으로 던지고 왼손으로 보내기",
+      "originalTitle": "던지고 놔줘야 헤드가 튀어나갑니다! #골프 #골프스윙 #골프레슨 #골프팁 #golf #golfswing #golflesson #golftips",
+      "channel": "툭스장인 정용훈",
+      "duration": "0:08",
+      "durationSeconds": 8,
+      "presentation": "original",
+      "category": "스윙 일반",
+      "topics": [],
+      "tags": [],
+      "summary": "오른손으로 클럽 헤드를 던지는 감각을 먼저 익힙니다.",
+      "points": [
+        "오른손으로 클럽 헤드를 던지는 감각을 먼저 익힙니다.",
+        "왼손은 헤드가 속도를 유지하며 지나가도록 보내 줍니다.",
+        "던진 뒤 동작을 멈출 때와 그대로 이어 갈 때의 헤드 속도를 비교합니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "양손의 역할과 헤드 가속"
+        }
+      ],
+      "question": "던진 뒤 동작을 멈출 때와 그대로 이어 갈 때의 헤드 속도를 비교합니다.",
+      "observationPractice": {
+        "action": "오른손으로 클럽 헤드를 던지는 감각을 먼저 익힙니다.",
+        "feel": "왼손은 헤드가 속도를 유지하며 지나가도록 보내 줍니다."
+      },
+      "practicalSummary": {
+        "action": "오른손으로 클럽 헤드를 던지는 감각을 먼저 익힙니다.",
+        "feel": "왼손은 헤드가 속도를 유지하며 지나가도록 보내 줍니다.",
+        "check": "던진 뒤 동작을 멈출 때와 그대로 이어 갈 때의 헤드 속도를 비교합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 설명",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-12-03",
+      "userClassification": "우선 연습",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=CYtNuYe__Ew"
+    }
+  },
+  {
+    "group": "downswing-path",
+    "club": "unknown",
+    "video": {
+      "id": "M9j2js1Gh5I",
+      "title": "뒤땅과 캐스팅을 줄이는 팔 내리기",
+      "originalTitle": "“뒷땅·캐스팅 100% 교정” 다운스윙 때 채 말고 ‘팔’을 내리세요 #골프레슨 #golf#shorts",
+      "channel": "The First Golf (Lee Kyu-hwan, the professional)",
+      "duration": "1:12",
+      "durationSeconds": 72,
+      "presentation": "original",
+      "category": "다운스윙",
+      "topics": [],
+      "tags": [],
+      "summary": "다운스윙에서 클럽보다 팔을 먼저 내리는 동작을 살펴봅니다.",
+      "points": [
+        "다운스윙에서 클럽보다 팔을 먼저 내리는 동작을 살펴봅니다.",
+        "클럽을 일찍 풀어 버릴 때와 팔이 내려올 때의 차이에 집중합니다.",
+        "팔을 내리는 순서에 따라 클럽이 지면에 닿는 위치가 달라지는지 봅니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "팔을 내리는 다운스윙 · 시작"
+        }
+      ],
+      "question": "팔을 내리는 순서에 따라 클럽이 지면에 닿는 위치가 달라지는지 봅니다.",
+      "observationPractice": {
+        "action": "다운스윙에서 클럽보다 팔을 먼저 내리는 동작을 살펴봅니다.",
+        "feel": "클럽을 일찍 풀어 버릴 때와 팔이 내려올 때의 차이에 집중합니다."
+      },
+      "practicalSummary": {
+        "action": "다운스윙에서 클럽보다 팔을 먼저 내리는 동작을 살펴봅니다.",
+        "feel": "클럽을 일찍 풀어 버릴 때와 팔이 내려올 때의 차이에 집중합니다.",
+        "check": "팔을 내리는 순서에 따라 클럽이 지면에 닿는 위치가 달라지는지 봅니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 제목과 설명 기준",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-12-11",
+      "userClassification": "다운스윙",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=M9j2js1Gh5I"
+    }
+  },
+  {
+    "group": "downswing-path",
+    "club": "unknown",
+    "video": {
+      "id": "lgkox06ECoQ",
+      "title": "다운스윙 레깅 연습",
+      "originalTitle": "다운스윙을 만들어준 좋은 연습법 #골프 #다운스윙#레깅#연습법#레슨",
+      "channel": "골아이",
+      "duration": "0:13",
+      "durationSeconds": 13,
+      "presentation": "original",
+      "category": "다운스윙",
+      "topics": [],
+      "tags": [],
+      "summary": "다운스윙에서 클럽 헤드가 손을 뒤따르는 레깅 연습입니다.",
+      "points": [
+        "다운스윙에서 클럽 헤드가 손을 뒤따르는 레깅 연습입니다.",
+        "방향을 전환할 때 손과 헤드가 움직이는 순서에 집중합니다.",
+        "반복해서 보며 팔과 샤프트 사이 각도가 언제 풀리는지 비교합니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "다운스윙 레깅 · 시작"
+        }
+      ],
+      "question": "반복해서 보며 팔과 샤프트 사이 각도가 언제 풀리는지 비교합니다.",
+      "observationPractice": {
+        "action": "다운스윙에서 클럽 헤드가 손을 뒤따르는 레깅 연습입니다.",
+        "feel": "방향을 전환할 때 손과 헤드가 움직이는 순서에 집중합니다."
+      },
+      "practicalSummary": {
+        "action": "다운스윙에서 클럽 헤드가 손을 뒤따르는 레깅 연습입니다.",
+        "feel": "방향을 전환할 때 손과 헤드가 움직이는 순서에 집중합니다.",
+        "check": "반복해서 보며 팔과 샤프트 사이 각도가 언제 풀리는지 비교합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 제목과 태그 기준",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-12-15",
+      "userClassification": "우선 연습",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=lgkox06ECoQ"
+    }
+  },
   {
     "group": "impact-release",
     "club": "driver",

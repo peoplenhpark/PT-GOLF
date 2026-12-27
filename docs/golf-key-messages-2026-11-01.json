@@ -4958,6 +4958,58 @@
           "label": "헤드가 내려온 뒤 회전"
         }
       ]
+    },
+    {
+      "id": "ZhI0Bc0_9ec",
+      "source": "https://www.youtube.com/watch?v=ZhI0Bc0_9ec",
+      "message": "아이언을 칠 때 왼발을 축으로 삼는 동작을 살펴봅니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "아이언 왼발 축 · 시작"
+        }
+      ]
+    },
+    {
+      "id": "CYtNuYe__Ew",
+      "source": "https://www.youtube.com/watch?v=CYtNuYe__Ew",
+      "message": "오른손으로 클럽 헤드를 던지는 감각을 먼저 익힙니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "양손의 역할과 헤드 가속"
+        }
+      ]
+    },
+    {
+      "id": "M9j2js1Gh5I",
+      "source": "https://www.youtube.com/watch?v=M9j2js1Gh5I",
+      "message": "다운스윙에서 클럽보다 팔을 먼저 내리는 동작을 살펴봅니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "팔을 내리는 다운스윙 · 시작"
+        }
+      ]
+    },
+    {
+      "id": "lgkox06ECoQ",
+      "source": "https://www.youtube.com/watch?v=lgkox06ECoQ",
+      "message": "다운스윙에서 클럽 헤드가 손을 뒤따르는 레깅 연습입니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "다운스윙 레깅 · 시작"
+        }
+      ]
     }
   ],
   "updatedAt": "2026-11-05"
