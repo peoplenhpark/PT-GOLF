@@ -17923,3 +17923,108 @@ Object.assign(window.GolfContent.clubReviews, {
     "reviewedAt": "2026-12-28"
   }
 });
+
+// 원본 재생 화면에서 확인한 시범 클럽과 연습도구. 적용 범위를 다른 클럽으로 확대하지 않는다.
+window.GolfContent.clubLabels.trainer="연습도구";
+Object.assign(window.GolfContent.clubReviews, {
+  "Brf6plIsBW8": {
+    "value": "driver",
+    "reason": "0:00.3 티 위의 공 뒤에 놓인 큰 헤드와 0:02.5 피니시에서 드라이버를 확인했습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "5DhV3U7TdBM": {
+    "value": "driver",
+    "reason": "0:02 백스윙 탑의 둥근 대형 헤드와 티 위의 공이 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "K_jN_ZGSAv8": {
+    "value": "iron",
+    "reason": "0:00.1 잔디 위의 공에 얇은 아이언 헤드를 대고 어드레스합니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "CgmQh1i-SNM": {
+    "value": "iron",
+    "reason": "0:03.7 매트에서 흔드는 얇은 헤드와 0:05.6 백스윙 탑의 금속 헤드를 확인했습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "3z1o3SN6SGE": {
+    "value": "driver",
+    "reason": "0:18 높은 티 위에 공을 두고 0:36 피니시에서 큰 드라이버 헤드가 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "FdQaiagtmKA": {
+    "value": "driver",
+    "reason": "0:25 스크린 타석의 티 옆에 긴 샤프트와 큰 검은 드라이버 헤드가 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "lBfvLFQ_aNM": {
+    "value": "driver",
+    "reason": "0:13 높은 티 앞에서 시범을 보이고 0:47 허리 높이에서 큰 드라이버 헤드를 확인했습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "wL5CAJXkRaM": {
+    "value": "iron",
+    "reason": "0:02 탑과 0:06 페이스 방향 비교에서 얇고 평평한 아이언 헤드가 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "ooQ2yshhqSA": {
+    "value": "trainer",
+    "reason": "0:06.2와 0:08.7에 노란 추가 달린 유연한 연습도구로 반동을 보여 줍니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "hd9RdzHcJTA": {
+    "value": "driver",
+    "reason": "0:00.2 티 옆의 큰 헤드와 0:02 피니시에서 드라이버를 확인했습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "A4oAsIukUng": {
+    "value": "iron",
+    "reason": "0:08 어깨에 댄 클럽과 0:45 몸통 회전 시범에서 아이언의 금속 헤드가 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "v1gU_5Tvxs0": {
+    "value": "iron",
+    "reason": "0:04 애니메이션에서 원으로 강조된 헤드가 아이언 형태입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "45IvkKPhRdY": {
+    "value": "driver",
+    "reason": "0:02와 0:05.85 탑에서 긴 샤프트 끝의 큰 검은 드라이버 헤드가 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "SFWqpRG9odU": {
+    "value": "driver",
+    "reason": "0:05와 0:19 어드레스에서 높은 티와 검은 드라이버 헤드가 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "CYtNuYe__Ew": {
+    "value": "driver",
+    "reason": "0:05.3 백스윙 탑에서 둥근 대형 헤드와 티에 올려 둔 공을 확인했습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "lgkox06ECoQ": {
+    "value": "iron",
+    "reason": "0:10.5 레깅 연습 뒤 실제 스윙에서 왼쪽에 보이는 작은 금속 헤드와 0:12.6 피니시를 기준으로 분류했습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "7InJ1DBTRTY": {
+    "value": "iron",
+    "reason": "0:03.8과 0:06 애니메이션 피니시에서 아이언 헤드가 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "8rwEC7KQE90": {
+    "value": "iron",
+    "reason": "0:01 어드레스와 0:11 탑에서 납작한 금속 아이언 헤드를 확인했습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "Jr9SRAzO-FE": {
+    "value": "driver",
+    "reason": "0:02 피니시와 0:12 한 손으로 들어 보이는 큰 드라이버 헤드를 확인했습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "pM8pzNKxy4w": {
+    "value": "iron",
+    "reason": "0:01 양손으로 가로로 든 클럽과 0:35 테이크어웨이 시범에서 아이언 헤드를 확인했습니다.",
+    "reviewedAt": "2026-12-28"
+  }
+});

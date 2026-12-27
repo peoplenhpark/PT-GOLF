@@ -2,7 +2,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('nod
 const ctx={window:{},URLSearchParams};vm.createContext(ctx);
 for(const file of ['js/golf-data.js','js/navigation.js'])vm.runInContext(fs.readFileSync(path.join(__dirname,'..',file),'utf8'),ctx);
 const c=ctx.window.GolfContent,n=ctx.window.AppNavigation;
-assert.deepEqual(Object.keys(c.clubLabels),['iron','driver','both','unknown','putter']);
+assert.deepEqual(Object.keys(c.clubLabels),['iron','driver','both','unknown','putter','trainer']);
 for(const [id,review] of Object.entries(c.clubReviews)){assert(c.videos.some(v=>v.id===id));assert(Object.hasOwn(c.clubLabels,review.value));assert(review.reason&&review.reviewedAt);}
 assert.equal(c.clubFor({id:'JoUx0gIzdng',title:'아이언으로 개인 제목 수정'}).value,'driver');
 assert.equal(c.clubFor({id:'CAZ9oUoGRIg'}).value,'iron','reviewed iron demonstration does not imply both clubs');
@@ -13,6 +13,39 @@ for(const id of ['te5CN12g0Mc','Fk_3CjorpVA','Aj1UEMYPxBg','v3CFS-0sO_I'])assert
 const audit=JSON.parse(fs.readFileSync(path.join(__dirname,'../docs/golf-club-review-2026-10-19.json'),'utf8'));
 assert.equal(audit.entries.length,94);assert.equal(new Set(audit.entries.map(e=>e.id)).size,94);
 // Historical review evidence is retained when an unavailable video is retired.
+const playbackClubs={
+  "driver": [
+    "Brf6plIsBW8",
+    "5DhV3U7TdBM",
+    "3z1o3SN6SGE",
+    "FdQaiagtmKA",
+    "lBfvLFQ_aNM",
+    "hd9RdzHcJTA",
+    "45IvkKPhRdY",
+    "SFWqpRG9odU",
+    "CYtNuYe__Ew",
+    "Jr9SRAzO-FE"
+  ],
+  "iron": [
+    "K_jN_ZGSAv8",
+    "CgmQh1i-SNM",
+    "wL5CAJXkRaM",
+    "A4oAsIukUng",
+    "v1gU_5Tvxs0",
+    "lgkox06ECoQ",
+    "7InJ1DBTRTY",
+    "8rwEC7KQE90",
+    "pM8pzNKxy4w"
+  ],
+  "trainer": [
+    "ooQ2yshhqSA"
+  ]
+};
+for(const [club,ids] of Object.entries(playbackClubs))for(const id of ids){
+ const review=c.clubFor({id});
+ assert.equal(review.value,club,id);
+ assert.match(review.reason,/\d+:\d{2}/,id);
+}
 const revised={"xys5zZWka6M":"iron","aVTjDb-XawM":"iron","DoMEbBovZLw":"driver","9UPqqJtoPxk":"iron","uvREHQpq-Nc":"driver","VjKyeO_edfI":"driver","NR34HF28IUs":"both"};
 for(const [id,value] of Object.entries(revised)){
   const review=c.clubFor({id});

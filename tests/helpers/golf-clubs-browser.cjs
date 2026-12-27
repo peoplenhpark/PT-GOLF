@@ -6,9 +6,9 @@ module.exports=async(browser,base,screenshot)=>{
  try{
   await p.goto(base+'#golf/group/all?golfSeen=all');await openTools();await p.locator('.g-club-filters').waitFor();
   assert.equal(await p.locator('.g-video-groups>a>strong').count(),4);
-  assert.equal(await p.locator('.g-club-filters a').count(),6);
+  assert.equal(await p.locator('.g-club-filters a').count(),7);
   const counts=await p.evaluate(()=>GolfContent.videos.reduce((o,v)=>{const k=GolfContent.clubFor(v).value;o[k]=(o[k]||0)+1;return o;},{}));
-  for(const club of ['iron','driver','both','unknown','putter']){
+  for(const club of ['iron','driver','both','unknown','putter','trainer']){
    await openTools();await p.locator('[data-g-club="'+club+'"]').click();assert(p.url().includes('golfClub='+club));
    await openTools();await p.locator('.g-club-filters [aria-current=page]').waitFor();
    assert.equal(await p.locator('.g-summary-row').count(),counts[club]);
