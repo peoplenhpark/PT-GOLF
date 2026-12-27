@@ -16208,11 +16208,105 @@ window.GolfContent.removedVideoIds=["zT6zJCJ59js","JhE2A-kCaLI","0HjpF1MOwAw","2
     c.referenceCategories[id]=v.category;
   }
   const golfIds=rows.map(r=>r.video.id);
-  const batch={id:'20261227',title:'이번 추가 영상',requestedAt:'2026-12-27',golfIds,exerciseIds:[],practice:[1,3,4,5,6,7,12,13,14,17].map(i=>golfIds[i]),first:[]};
+  const batch={id:'20261227',title:'이번 추가 영상',requestedAt:'2026-12-27',golfIds,exerciseIds:[],practice:["0IDr_eRewqw","CYtNuYe__Ew","lgkox06ECoQ","-c33FKxnXxc","7InJ1DBTRTY","VjKyeO_edfI","8rwEC7KQE90","-FgZq1vJ774","Jr9SRAzO-FE","pM8pzNKxy4w","Vf43oHKXjpg"],first:[]};
   c.referenceCollections.push(batch);
   c.referenceCollection=batch;
   c.recommendedChannels.push({name:"행님의 팁",url:"https://www.youtube.com/channel/UC0lrtNgL5v8Hwl9TiGHKjaw"});
 })(window.GolfContent,[
+  {
+    "group": "impact-release",
+    "club": "iron",
+    "video": {
+      "id": "uSzQzKFibBk",
+      "title": "아이언 로테이션에서 양손의 역할",
+      "originalTitle": "5타 줄이는 로테이션 ‘왼손 잡아주고 오른손 민다’👍🏻 #골프레슨 #골프 #아이언스윙 #아이언레슨",
+      "channel": "진근커플 jingeuncouple",
+      "duration": "0:41",
+      "durationSeconds": 41,
+      "presentation": "original",
+      "category": "아이언",
+      "topics": [],
+      "tags": [],
+      "summary": "아이언 스윙에서 왼손으로 잡아 주는 동작을 살펴봅니다.",
+      "points": [
+        "아이언 스윙에서 왼손으로 잡아 주는 동작을 살펴봅니다.",
+        "오른손으로 밀어 주면서 양손이 함께 돌아가는 감각을 익힙니다.",
+        "공을 맞히기 전후 왼손이 잡아 주는 시점과 오른손이 미는 시점을 비교합니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "아이언 로테이션 · 시작"
+        }
+      ],
+      "question": "공을 맞히기 전후 왼손이 잡아 주는 시점과 오른손이 미는 시점을 비교합니다.",
+      "observationPractice": {
+        "action": "아이언 스윙에서 왼손으로 잡아 주는 동작을 살펴봅니다.",
+        "feel": "오른손으로 밀어 주면서 양손이 함께 돌아가는 감각을 익힙니다."
+      },
+      "practicalSummary": {
+        "action": "아이언 스윙에서 왼손으로 잡아 주는 동작을 살펴봅니다.",
+        "feel": "오른손으로 밀어 주면서 양손이 함께 돌아가는 감각을 익힙니다.",
+        "check": "공을 맞히기 전후 왼손이 잡아 주는 시점과 오른손이 미는 시점을 비교합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 제목 기준",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-12-10",
+      "userClassification": "아이언",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=uSzQzKFibBk"
+    }
+  },
+  {
+    "group": "downswing-shift",
+    "club": "driver",
+    "video": {
+      "id": "0IDr_eRewqw",
+      "title": "하체가 이끌고 클럽은 빠르게 던지는 드라이버",
+      "originalTitle": "부드러운 드라이버 스윙을 깨달았습니다  하체 리드로 몸통 회전은 천천히 가져가고, 클럽만 빠르게 던졌더니",
+      "channel": "파워스윙",
+      "duration": "0:05",
+      "durationSeconds": 5,
+      "presentation": "original",
+      "category": "드라이버",
+      "topics": [],
+      "tags": [],
+      "summary": "하체가 먼저 움직이며 드라이버 다운스윙을 이끕니다.",
+      "points": [
+        "하체가 먼저 움직이며 드라이버 다운스윙을 이끕니다.",
+        "몸통 회전은 천천히 가져가고 클럽만 빠르게 던집니다.",
+        "몸통과 클럽의 속도 차이를 두었을 때 스윙이 부드러워지는지 확인합니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "하체 리드와 클럽 속도"
+        }
+      ],
+      "question": "몸통과 클럽의 속도 차이를 두었을 때 스윙이 부드러워지는지 확인합니다.",
+      "observationPractice": {
+        "action": "하체가 먼저 움직이며 드라이버 다운스윙을 이끕니다.",
+        "feel": "몸통 회전은 천천히 가져가고 클럽만 빠르게 던집니다."
+      },
+      "practicalSummary": {
+        "action": "하체가 먼저 움직이며 드라이버 다운스윙을 이끕니다.",
+        "feel": "몸통 회전은 천천히 가져가고 클럽만 빠르게 던집니다.",
+        "check": "몸통과 클럽의 속도 차이를 두었을 때 스윙이 부드러워지는지 확인합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 제목 기준",
+      "addedAt": "2026-12-27",
+      "publishedAt": "2026-12-20",
+      "userClassification": "우선 연습",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=0IDr_eRewqw"
+    }
+  },
   {
     "group": "downswing-shift",
     "club": "iron",

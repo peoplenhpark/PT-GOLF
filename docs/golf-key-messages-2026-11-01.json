@@ -5010,6 +5010,32 @@
           "label": "다운스윙 레깅 · 시작"
         }
       ]
+    },
+    {
+      "id": "uSzQzKFibBk",
+      "source": "https://www.youtube.com/watch?v=uSzQzKFibBk",
+      "message": "아이언 스윙에서 왼손으로 잡아 주는 동작을 살펴봅니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "아이언 로테이션 · 시작"
+        }
+      ]
+    },
+    {
+      "id": "0IDr_eRewqw",
+      "source": "https://www.youtube.com/watch?v=0IDr_eRewqw",
+      "message": "하체가 먼저 움직이며 드라이버 다운스윙을 이끕니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-27",
+      "moments": [
+        {
+          "s": 0,
+          "label": "하체 리드와 클럽 속도"
+        }
+      ]
     }
   ],
   "updatedAt": "2026-11-05"
