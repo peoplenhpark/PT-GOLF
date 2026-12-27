@@ -1,6 +1,13 @@
 const assert=require('assert/strict'),a=require('../../docs/PT_GOLF_REVIEW_20261210.json'),snapshot=require('./personal-snapshot.cjs');module.exports=async(browser,base)=>{const c=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,serviceWorkers:'block'}),p=await c.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));await c.route('https://www.youtube.com/**',r=>r.fulfill({contentType:'text/html',body:'Source fixture'}));try{
 await p.goto(base+'#golf/videos?golfSeen=all');await p.locator('.g-summary-list').waitFor();const before=await snapshot(p);await p.goto(base+'#home');await p.locator('.home-simple>.new-video-entry').click();
 await p.locator('#batch-title').waitFor();
+const dual='SCxVWwSGZ4M';
+for(const filter of ['','priority','first']){
+ if(filter)await p.selectOption('#batch-category',filter);
+ assert.deepEqual(await p.locator('.batch-video').evaluateAll(es=>es.map(e=>e.dataset.summaryId)),[dual]);
+}
+await p.goto(base+'#golf/added?sourceId=20261227');
+await p.waitForFunction(()=>document.querySelectorAll('.batch-video').length===33);
 const batchIds=["TjIeRoSb5_Y","45IvkKPhRdY","cFllM5g1hwU","gik3rLW4pak","SFWqpRG9odU","65E3JIXeFJc","VxjTr1FgWpY","ZhiT40H7Jm0","S0NjRBD-3vM","uvREHQpq-Nc","tmM_mi7G0QA","zH4U_ojPDVw","sKk_WXbsP4c","uSzQzKFibBk","0IDr_eRewqw","ZhI0Bc0_9ec","CYtNuYe__Ew","M9j2js1Gh5I","lgkox06ECoQ","-c33FKxnXxc","7InJ1DBTRTY","VjKyeO_edfI","8rwEC7KQE90","Stoo7RRQa9U","HbISd0N4w8I","edr7AOwu5J0","fj7Gkv3rlyc","-FgZq1vJ774","Jr9SRAzO-FE","pM8pzNKxy4w","9LqPGvRhugY","E0_e94MpOlc","Vf43oHKXjpg"],latest=["SFWqpRG9odU","uvREHQpq-Nc","0IDr_eRewqw","CYtNuYe__Ew","lgkox06ECoQ","-c33FKxnXxc","7InJ1DBTRTY","VjKyeO_edfI","8rwEC7KQE90","-FgZq1vJ774","Jr9SRAzO-FE","pM8pzNKxy4w","Vf43oHKXjpg"];
 assert.deepEqual(await p.locator('.batch-video').evaluateAll(es=>es.map(e=>e.dataset.summaryId)),batchIds);
 await p.selectOption('#batch-category','priority');
@@ -32,14 +39,14 @@ const priorityLink=p.locator('.g-category-extra a[href*="/recommended"] + a[href
 assert.equal(await priorityLink.innerText(),'우선 연습');
 await priorityLink.tap();
 await p.locator('.g-priority').waitFor();
-assert.deepEqual(await p.locator('.g-priority .g-summary-row').evaluateAll(es=>es.map(e=>e.dataset.summaryId)), [...latest,...four,'A4oAsIukUng',...priorityIds]);
+assert.deepEqual(await p.locator('.g-priority .g-summary-row').evaluateAll(es=>es.map(e=>e.dataset.summaryId)), [dual,...latest,...four,'A4oAsIukUng',...priorityIds]);
 assert.equal(await p.locator('.g-priority img').count(),0);
 assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
 await p.locator('[data-g-seen=unseen]').tap();
 await p.reload();
 await p.locator('.g-priority').waitFor();
 assert.equal(await priorityLink.getAttribute('aria-current'),'page');
-assert.deepEqual(await p.locator('.g-priority .g-summary-row').evaluateAll(es=>es.slice(0,13).map(e=>e.dataset.summaryId)),latest);
+assert.deepEqual(await p.locator('.g-priority .g-summary-row').evaluateAll(es=>es.slice(0,14).map(e=>e.dataset.summaryId)),[dual,...latest]);
 const firstLink=p.locator('.g-category-extra a[href*="/priority"] + a[href*="/first"]');
 assert.equal(await firstLink.innerText(),'우선 노출');
 for(const width of [320,390,430]){
@@ -54,21 +61,21 @@ await p.locator('[data-g-seen=all]').tap();
 await p.reload();
 await p.locator('.g-first').waitFor();
 assert.equal(await firstLink.getAttribute('aria-current'),'page');
-assert.deepEqual(await p.locator('.g-first .g-summary-row').evaluateAll(es=>es.map(e=>e.dataset.summaryId)),['NR34HF28IUs','5DhV3U7TdBM','hd9RdzHcJTA']);
-assert.equal(await p.locator('.g-first .g-summary-title').count(),3);
+assert.deepEqual(await p.locator('.g-first .g-summary-row').evaluateAll(es=>es.map(e=>e.dataset.summaryId)),[dual,'NR34HF28IUs','5DhV3U7TdBM','hd9RdzHcJTA']);
+assert.equal(await p.locator('.g-first .g-summary-title').count(),4);
 assert.equal(await p.locator('.g-first img').count(),0);
-// The three live entries share a date. Simulate a newer registration only in this page.
+// Simulate a newer registration only in this page.
 const savedDate=await p.evaluate(()=>{
   const item=GolfContent.videos.find(v=>v.id==='hd9RdzHcJTA'),old=item.addedAt;
-  GolfContent.videos[GolfContent.videos.indexOf(item)]={...item,addedAt:'2026-12-27'};
+  GolfContent.videos[GolfContent.videos.indexOf(item)]={...item,addedAt:'2026-12-29'};
   return old;
 });
 await p.locator('[data-g-seen=unseen]').tap();
-const order=['hd9RdzHcJTA','NR34HF28IUs','5DhV3U7TdBM'];
+const order=['hd9RdzHcJTA',dual,'NR34HF28IUs','5DhV3U7TdBM'];
 assert.deepEqual(await p.locator('.g-first .g-summary-row').evaluateAll(es=>es.map(e=>e.dataset.summaryId)),order);
 await p.goto(base+'#golf/videos?golfSeen=all');
 await p.locator('.g-summary-page').waitFor();
-assert.deepEqual(await p.locator('.g-summary-row').evaluateAll(es=>es.slice(0,3).map(e=>e.dataset.summaryId)),order);
+assert.deepEqual(await p.locator('.g-summary-row').evaluateAll(es=>es.slice(0,4).map(e=>e.dataset.summaryId)),order);
 await p.evaluate(date=>{const i=GolfContent.videos.findIndex(v=>v.id==='hd9RdzHcJTA');GolfContent.videos[i]={...GolfContent.videos[i],addedAt:date};},savedDate);
 await p.goto(base+'#golf/group/recommended?golfSeen=all');await p.locator('.g-recommended').waitFor();assert.equal(await p.locator('.g-summary-row').count(),61);const guide=p.locator('.g-recommendation-guide');assert.equal(await guide.getAttribute('open'),null);assert(await guide.evaluate(e=>!!(e.compareDocumentPosition(e.parentElement.querySelector('.g-summary-list'))&Node.DOCUMENT_POSITION_FOLLOWING)));for(const width of [320,390,430])for(const theme of ['light','dark']){await p.setViewportSize({width,height:667});await p.evaluate(t=>{document.documentElement.dataset.theme=t;scrollTo(0,0);},theme);const bounds=await guide.locator('summary').boundingBox();assert(bounds.y>=0&&bounds.y+bounds.height<667,JSON.stringify({width,theme,bounds,scroll:await p.evaluate(()=>scrollY)}));assert(bounds.height>=44);await guide.locator('summary').tap();assert.equal(await guide.getAttribute('open'),'');assert.equal(await guide.locator('a:visible').count(),8);assert(await guide.locator('a').evaluateAll(es=>es.every(e=>e.getBoundingClientRect().height>=44)));assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await guide.locator('summary').tap();assert.equal(await guide.getAttribute('open'),null);}
 await p.setViewportSize({width:320,height:667});

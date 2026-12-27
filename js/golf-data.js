@@ -17821,3 +17821,66 @@ window.GolfContent.removedVideoIds=["zT6zJCJ59js","JhE2A-kCaLI","0HjpF1MOwAw","2
     }
   }
 ]);
+
+;((c,rows)=>{
+  for(const {group,club,video:v} of rows){
+    const {id,addedAt:reviewedAt}=v;
+    c.videos.push(v);
+    c.videoGroups.find(g=>g.id===group).videoIds.push(id);
+    c.clubReviews[id]={value:club,reason:club==='unknown'?'특정 클럽을 지정하지 않은 양손 역할 설명입니다.':'원본 제목 또는 설명의 클럽 표기를 확인했습니다.',reviewedAt};
+    c.keyMessages[id]={text:v.summary,kind:'observation',moments:v.moments,reviewedAt};
+    c.referenceCategories[id]=v.category;
+  }
+  const golfIds=rows.map(r=>r.video.id);
+  const batch={id:'20261228',title:'이번 추가 영상',requestedAt:'2026-12-28',golfIds,exerciseIds:[],practice:[...golfIds],first:[...golfIds]};
+  c.referenceCollections.push(batch);
+  c.referenceCollection=batch;
+})(window.GolfContent,[
+  {
+    "group": "downswing-tempo",
+    "club": "driver",
+    "video": {
+      "id": "SCxVWwSGZ4M",
+      "title": "드라이버 스윙이 급해질 때 템포 연습",
+      "originalTitle": "급해지는 드라이버스윙 이 연습 하나로 끝!",
+      "channel": "박주찬프로",
+      "duration": "0:50",
+      "durationSeconds": 50,
+      "presentation": "original",
+      "category": "드라이버",
+      "topics": [],
+      "tags": [],
+      "summary": "박주찬 프로가 드라이버 스윙이 급해질 때 하는 연습을 소개합니다.",
+      "points": [
+        "박주찬 프로가 드라이버 스윙이 급해질 때 하는 연습을 소개합니다.",
+        "백스윙에서 다운스윙으로 전환할 때의 박자에 집중해 봅니다.",
+        "연습 전후에 스윙이 급해지는 구간과 전체 리듬을 비교합니다."
+      ],
+      "moments": [
+        {
+          "s": 0,
+          "label": "드라이버 템포 연습 · 시작"
+        }
+      ],
+      "question": "연습 전후에 스윙이 급해지는 구간과 전체 리듬을 비교합니다.",
+      "observationPractice": {
+        "action": "박주찬 프로가 드라이버 스윙이 급해질 때 하는 연습을 소개합니다.",
+        "feel": "백스윙에서 다운스윙으로 전환할 때의 박자에 집중해 봅니다."
+      },
+      "practicalSummary": {
+        "action": "박주찬 프로가 드라이버 스윙이 급해질 때 하는 연습을 소개합니다.",
+        "feel": "백스윙에서 다운스윙으로 전환할 때의 박자에 집중해 봅니다.",
+        "check": "연습 전후에 스윙이 급해지는 구간과 전체 리듬을 비교합니다.",
+        "caution": ""
+      },
+      "practiceCaution": "",
+      "connection": "",
+      "evidence": "원본 제목 기준 · 세부 동작 미확인",
+      "addedAt": "2026-12-28",
+      "publishedAt": "2026-12-27",
+      "userClassification": "우선 연습 · 우선 노출",
+      "platform": "youtube",
+      "sourceUrl": "https://www.youtube.com/watch?v=SCxVWwSGZ4M"
+    }
+  }
+]);

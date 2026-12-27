@@ -5205,6 +5205,19 @@
           "label": "리듬을 이용한 힘 빼기"
         }
       ]
+    },
+    {
+      "id": "SCxVWwSGZ4M",
+      "source": "https://www.youtube.com/watch?v=SCxVWwSGZ4M",
+      "message": "박주찬 프로가 드라이버 스윙이 급해질 때 하는 연습을 소개합니다.",
+      "kind": "observation",
+      "reviewedAt": "2026-12-28",
+      "moments": [
+        {
+          "s": 0,
+          "label": "드라이버 템포 연습 · 시작"
+        }
+      ]
     }
   ],
   "updatedAt": "2026-11-05"
