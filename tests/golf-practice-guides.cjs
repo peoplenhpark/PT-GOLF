@@ -21,5 +21,15 @@ for(const v of c.videos){
  assert(times.length&&times.every(t=>Number.isFinite(t)&&t>=0&&t<c.durationSeconds(v)),v.id);
  assert(!previousReview);
 }
+// Catch reused drill and self-check paragraphs while allowing short shared cues.
+for(const field of ['feel','check']){
+ const seen=new Map();
+ for(const [id,guide] of Object.entries(g)){
+  const closing=guide[field].trim().split(/(?<=[.!?])\s+/).at(-1);
+  if(closing.length<25)continue;
+  assert(!seen.has(closing),field+' repeated in '+seen.get(closing)+' and '+id);
+  seen.set(closing,id);
+ }
+}
 assert.match(g.fj7Gkv3rlyc.feel,/50:50.*20:80.*70:30.*90:10/);
 console.log('PASS: practice content, source times and ID coverage',Object.keys(g).length);
