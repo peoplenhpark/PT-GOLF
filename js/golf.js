@@ -500,7 +500,7 @@ window.GolfHub = (() => {
   function layout(body, selected='videos') {
     if(current?.golfTab==='added'){api.app.innerHTML='<div class="scr g-hub batch-screen"><a class="back" href="#home">‹ 오늘 운동</a>'+preserveSeenLinks(body)+'</div>'+api.tabbar('golf');return;}
 
-    api.app.innerHTML = `<div class="scr g-hub" data-part="golf">${current?.golfId?'<button class="back" data-nav="home">‹ 홈</button>':''}<div class="hd"><h1>골프</h1></div>${preserveSeenLinks(tabs(selected))}${current?.golfTab==='videos'&&!current.golfId&&current.golfGroup==='recommended'?recommendedGuide()+channelFilters():''}${(!current?.golfId||current?.golfTab==='topic')&&['videos','video-favorites','field','screen','topic','key-messages'].includes(current?.golfTab)&&!(current.golfGroup==='channel'&&!current.cat)?seenFilter():''}${loadError?'<p role="alert">이 기기의 골프 기록을 불러오지 못했습니다. 새로고침해 다시 확인해 주세요.</p>':''}${preserveSeenLinks(preserveClubLinks(body))}</div>${api.tabbar('golf')}`;
+    api.app.innerHTML = `<div class="scr g-hub" data-part="golf">${current?.golfId?'<button class="back" data-nav="home">‹ 홈</button>':''}<div class="hd"><h1>골프</h1></div>${preserveSeenLinks(tabs(selected))}${(!current?.golfId||current?.golfTab==='topic')&&['videos','video-favorites','field','screen','topic','key-messages'].includes(current?.golfTab)&&!(current.golfGroup==='channel'&&!current.cat)?seenFilter():''}${loadError?'<p role="alert">이 기기의 골프 기록을 불러오지 못했습니다. 새로고침해 다시 확인해 주세요.</p>':''}${preserveSeenLinks(preserveClubLinks(body))}</div>${api.tabbar('golf')}`;
     window.AppDrafts?.bind(api.app);
   }
   function visibleFields(x) {
@@ -635,7 +635,10 @@ window.GolfHub = (() => {
         return groupIdsFor(selectedGroup).includes(group)||(sectionFor(selectedGroup)&&group==='common'&&[...(v.sharedSections||[]),...(v.sharedGroups||[])].includes(selectedGroup));
       });
       if(isAllVideos)body+=leftArmFocusLink();
-      body+=clubLinks(view,scope,undefined,true)+videoGroupNav(favoriteOnly?'favorites':selectedGroup,clubExtras(view));
+      if(selectedGroup==='recommended')body+=recommendedGuide();
+      body+=clubLinks(view,scope,undefined,true);
+      if(selectedGroup==='recommended')body+=channelFilters();
+      body+=videoGroupNav(favoriteOnly?'favorites':selectedGroup,clubExtras(view));
       if(isAllVideos)body+=ironRelaxPracticePin()+rightArmPracticePin()+window.GolfPractice.lessonBridge(state,'videos');
       body+=recentSection+(featured.length?`<section class="g-featured-video" aria-labelledby="g-featured-title"><h2 id="g-featured-title">기본영상</h2><p class="g-meta">${featured.length}편${featured[0]?.id===content.featuredVideoId?' · 첫 영상 상단 고정':''}</p><div class="g-video-grid">${featured.map(compactCard).join('')}</div></section>`:'');
     }else {
