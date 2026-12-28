@@ -3,11 +3,16 @@ const ctx={window:{}};
 vm.runInNewContext(fs.readFileSync(require.resolve('../js/golf-data.js'),'utf8'),ctx);
 const c=ctx.window.GolfContent,g=c.practiceGuides;
 assert.deepEqual(Object.keys(g).sort(),Array.from(c.videos,v=>v.id).sort());
-const deletedId='w2or6cJpubk';
+vm.runInNewContext(fs.readFileSync(require.resolve('../js/golf-frames.js'),'utf8'),ctx);
 const {removedVideoIds,...active}=c;
+for(const deletedId of ['w2or6cJpubk','A_fu4ajV-_I','ZffDcybdQt0','bQ3uI8dJZXM']){
 assert(removedVideoIds.includes(deletedId));
+assert(!ctx.window.GolfFrames[deletedId]);
+for(const relative of ['golf-videos/'+deletedId+'.mp4','golf-frames/'+deletedId+'-1.webp','golf-frames/'+deletedId+'-2.webp'])
+ assert(!fs.existsSync(require('path').join(__dirname,'../media',relative)));
 assert(require('../data/seed.json').removedSourceVideoIds.includes(deletedId));
 assert(!JSON.stringify(active).includes(deletedId));
+}
 for(const v of c.videos){
  const {action,feel,check,times,previousReview}=g[v.id];
  assert(action.trim()&&feel.length>=30&&check.length>=30,v.id);
