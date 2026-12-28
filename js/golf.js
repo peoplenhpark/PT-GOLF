@@ -182,7 +182,7 @@ window.GolfHub = (() => {
     const custom=videoNote(v.id);
     const pinned=v.id===content.practicePin?.id||!!v.soloPractice;
     const guide=content.practiceGuides?.[v.id];
-    const scope=guide?(guide.previousReview?'이전 검토 기록':'원본 구간 확인'):content.evidenceFor(v).label;
+    const scope=guide?'원본 구간 확인':content.evidenceFor(v).label;
     const caution=practicePriority(v.id)||v.backswingGuide?.caution||(!guide||p.kind!=='metadata'?p.caution:'');
     const rows=!pinned&&guide?practiceLines(v):(v.soloPractice||pinned)?
       [...['action','feel'].filter(key=>typeof custom[key]==='string'&&custom[key].trim()).map(key=>[key==='action'?'내가 수정한 방법':'내가 수정한 확인점',p[key]]),['레슨에서 확인',p.check]]:
