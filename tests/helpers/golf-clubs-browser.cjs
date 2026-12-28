@@ -8,9 +8,20 @@ module.exports=async(browser,base,screenshot)=>{
   assert.equal(await p.locator('.g-video-groups>a>strong').count(),4);
   assert.equal(await p.locator('.g-club-filters a').count(),10);
   const counts=await p.evaluate(()=>GolfContent.videos.reduce((o,v)=>{const k=GolfContent.clubFor(v).value;o[k]=(o[k]||0)+1;return o;},{}));
+  const strip=p.locator('.g-quick-clubs');
+  for(const width of [320,390,430]){
+   await p.setViewportSize({width,height:844});
+   assert(await strip.evaluate(el=>el.scrollWidth>el.clientWidth&&el.clientHeight<=48&&
+     [...el.children].every(a=>a.offsetTop===el.firstElementChild.offsetTop&&a.offsetHeight>=44)&&
+     document.documentElement.scrollWidth<=innerWidth));
+  }
   for(const club of Object.keys(counts)){
    await openTools();await p.locator('[data-g-club="'+club+'"]').click();assert(p.url().includes('golfClub='+club));
    await openTools();await p.locator('.g-club-filters [aria-current=page]').waitFor();
+   assert(await strip.evaluate(el=>{
+    const r=el.querySelector('[aria-current="page"]').getBoundingClientRect(),b=el.getBoundingClientRect();
+    return r.left>=b.left-1&&r.right<=b.right+1;
+   }),club);
    assert.equal(await p.locator('.g-summary-row').count(),counts[club]);
    assert(await p.locator('.g-summary-row').evaluateAll((es,k)=>es.every(e=>GolfContent.clubFor(GolfContent.videos.find(v=>v.id===e.dataset.summaryId)).value===k),club));
    await p.reload();await openTools();await p.locator('.g-club-filters').waitFor();assert.equal(await p.locator('[data-g-club="'+club+'"]').getAttribute('aria-current'),'page');

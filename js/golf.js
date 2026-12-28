@@ -497,10 +497,20 @@ window.GolfHub = (() => {
     const archive=current?.golfArchive==='only',activeTab=selected==='field'?'videos':selected;
     return `<nav class="coach-tabs" aria-label="골프 활용"><a href="#golf/now">지금 할 것</a></nav><div class="g-category-header"><nav class="g-tabs" aria-label="골프 자료">${[['lessons','레슨'],['notes','감각 노트'],['videos',archive?'보관영상':'영상'],['screen','스크린']].map(([id,label]) => `<a href="${id==='videos'&&archive?'#golf/key-messages?golfArchive=only':'#golf/'+id}" ${activeTab===id?'aria-current="page"':''}>${label}</a>`).join('')}</nav>${categoryTabs(selected)}</div>`;
   }
+  function revealClub(){
+    const active=api.app.querySelector('.g-club-filters a[aria-current="page"]');
+    if(!active)return;
+    const strip=active.parentElement;
+    if(strip.scrollWidth<=strip.clientWidth)return;
+    // Move only the horizontal strip so list restoration keeps its vertical position.
+    const left=active.getBoundingClientRect().left-strip.getBoundingClientRect().left;
+    strip.scrollLeft+=left+(active.offsetWidth-strip.clientWidth)/2;
+  }
   function layout(body, selected='videos') {
-    if(current?.golfTab==='added'){api.app.innerHTML='<div class="scr g-hub batch-screen"><a class="back" href="#home">‹ 오늘 운동</a>'+preserveSeenLinks(body)+'</div>'+api.tabbar('golf');return;}
+    if(current?.golfTab==='added'){api.app.innerHTML='<div class="scr g-hub batch-screen"><a class="back" href="#home">‹ 오늘 운동</a>'+preserveSeenLinks(body)+'</div>'+api.tabbar('golf');revealClub();return;}
 
     api.app.innerHTML = `<div class="scr g-hub" data-part="golf">${current?.golfId?'<button class="back" data-nav="home">‹ 홈</button>':''}<div class="hd"><h1>골프</h1></div>${preserveSeenLinks(tabs(selected))}${(!current?.golfId||current?.golfTab==='topic')&&['videos','video-favorites','field','screen','topic','key-messages'].includes(current?.golfTab)&&!(current.golfGroup==='channel'&&!current.cat)?seenFilter():''}${loadError?'<p role="alert">이 기기의 골프 기록을 불러오지 못했습니다. 새로고침해 다시 확인해 주세요.</p>':''}${preserveSeenLinks(preserveClubLinks(body))}</div>${api.tabbar('golf')}`;
+    revealClub();
     window.AppDrafts?.bind(api.app);
   }
   function visibleFields(x) {
