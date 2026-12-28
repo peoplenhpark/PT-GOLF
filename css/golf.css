@@ -548,3 +548,7 @@
   .g-hub :is(.g-video-categories,.g-subsections) a:focus-visible{outline-offset:-3px}
   .g-category-header:has(.g-video-categories){margin-bottom:8px}
 }
+
+[data-practice-guide] .summary-disclosure dl>div:first-child dd{white-space:normal;overflow-wrap:anywhere;word-break:keep-all;font-weight:650}
+[data-practice-guide] .summary-disclosure[aria-expanded=true] dd{white-space:normal;line-height:1.75}
+[data-practice-guide] .summary-disclosure[aria-expanded=true] dl>div+div{margin-top:8px}
