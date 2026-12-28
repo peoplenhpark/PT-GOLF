@@ -476,7 +476,7 @@ window.GolfHub = (() => {
   }
   function categoryTabs(selected) {
     const v=current||{},link=(url,label,on,attrs='')=>'<a href="'+e(url)+'" '+(on?'aria-current="page"':'')+' '+attrs+'>'+e(label)+'</a>';
-    let body='';
+    let body='',categoryClass='g-category-tabs';
     if(selected==='lessons') {
       const all=lessons(),present=new Set(all.flatMap(l=>l.topics||[])),values=[...new Set([...content.topics,...present])].filter(t=>present.has(t));
       body=link('#golf/lessons','전체',!v.golfTopic)+values.map(t=>link('#golf/lessons?golfTopic='+encodeURIComponent(t),t,v.golfTopic===t)).join('');
@@ -486,31 +486,34 @@ window.GolfHub = (() => {
       const ids=content.videoGroups.find(g=>g.id==='screen')?.videoIds||[],scope=listedVideos().filter(x=>ids.includes(x.id));
       body='<div class="g-club-filters">'+[['','전체'],...Object.entries(content.clubLabels).filter(([id])=>scope.some(x=>content.clubFor(x).value===id))].map(([id,label])=>link('#golf/screen'+(id?'?golfClub='+id:''),id==='unknown'?'종합·기타':label,selectedClub()===id,'data-g-club="'+id+'"')).join('')+'</div>';
     } else {
+      categoryClass+=' g-video-categories';
       const core=v.golfTab==='key-messages',chosen=canonicalGroup(core?v.cat:v.golfGroup||(v.golfTab==='field'?'field':null)),parent=sectionFor(chosen);
       const route=id=>core?'#golf/key-messages'+(id?'?cat='+id:''):id?groupHref(id):'#golf/videos';
       body='<div class="g-category-extra">'+link(route(''),'전체',core?!v.cat:!chosen||chosen==='all')+link(groupHref('recommended'),'추천',chosen==='recommended')+link(groupHref('priority'),'우선 연습',chosen==='priority')+link(groupHref('first'),'우선 노출',chosen==='first')+link(groupHref('channel'),'채널',chosen==='channel')+link(route('field'),'실전',v.golfTab==='field'||chosen==='field')+link(route('common'),'여러 구간',chosen==='common')+(groupCount(['review'])?link(groupHref('review'),'미분류',chosen==='review'):'')+'</div>';
       body+='<div class="g-video-groups '+(!chosen?'g-library-cards':'g-library-compact')+'">'+librarySections.map(sec=>'<a href="'+e(route(sec.id))+'" '+((core?v.cat===sec.id:parent?.id===sec.id)?'aria-current="'+(!core&&chosen!==sec.id?'location':'page')+'"':'')+'><strong>'+e(sec.title)+'</strong></a>').join('')+link(groupHref('demo'),'시범',chosen==='demo')+'</div>';
     }
-    return '<nav class="g-category-tabs" aria-label="'+({lessons:'레슨',notes:'감각 노트',screen:'스크린',videos:'영상'}[selected]||'영상')+' 카테고리">'+preserveClubLinks(body)+'</nav>';
+    return '<nav class="'+categoryClass+'" aria-label="'+({lessons:'레슨',notes:'감각 노트',screen:'스크린',videos:'영상'}[selected]||'영상')+' 카테고리">'+preserveClubLinks(body)+'</nav>';
   }
   function tabs(selected) {
     const archive=current?.golfArchive==='only',activeTab=selected==='field'?'videos':selected;
     return `<nav class="coach-tabs" aria-label="골프 활용"><a href="#golf/now">지금 할 것</a></nav><div class="g-category-header"><nav class="g-tabs" aria-label="골프 자료">${[['lessons','레슨'],['notes','감각 노트'],['videos',archive?'보관영상':'영상'],['screen','스크린']].map(([id,label]) => `<a href="${id==='videos'&&archive?'#golf/key-messages?golfArchive=only':'#golf/'+id}" ${activeTab===id?'aria-current="page"':''}>${label}</a>`).join('')}</nav>${categoryTabs(selected)}</div>`;
   }
-  function revealClub(){
-    const active=api.app.querySelector('.g-club-filters a[aria-current="page"]');
-    if(!active)return;
-    const strip=active.parentElement;
-    if(strip.scrollWidth<=strip.clientWidth)return;
-    // Move only the horizontal strip so list restoration keeps its vertical position.
-    const left=active.getBoundingClientRect().left-strip.getBoundingClientRect().left;
-    strip.scrollLeft+=left+(active.offsetWidth-strip.clientWidth)/2;
+  function revealSelectedFilters(){
+    // Move each strip independently without changing the list's vertical position.
+    for(const selector of ['.g-video-categories','.g-subsections','.g-club-filters']){
+      const strip=api.app.querySelector(selector);
+      if(!strip||strip.scrollWidth<=strip.clientWidth)continue;
+      const active=strip.querySelector('a[aria-current]');
+      if(!active)continue;
+      const left=active.getBoundingClientRect().left-strip.getBoundingClientRect().left;
+      strip.scrollLeft+=left+(active.offsetWidth-strip.clientWidth)/2;
+    }
   }
   function layout(body, selected='videos') {
-    if(current?.golfTab==='added'){api.app.innerHTML='<div class="scr g-hub batch-screen"><a class="back" href="#home">‹ 오늘 운동</a>'+preserveSeenLinks(body)+'</div>'+api.tabbar('golf');revealClub();return;}
+    if(current?.golfTab==='added'){api.app.innerHTML='<div class="scr g-hub batch-screen"><a class="back" href="#home">‹ 오늘 운동</a>'+preserveSeenLinks(body)+'</div>'+api.tabbar('golf');revealSelectedFilters();return;}
 
     api.app.innerHTML = `<div class="scr g-hub" data-part="golf">${current?.golfId?'<button class="back" data-nav="home">‹ 홈</button>':''}<div class="hd"><h1>골프</h1></div>${preserveSeenLinks(tabs(selected))}${(!current?.golfId||current?.golfTab==='topic')&&['videos','video-favorites','field','screen','topic','key-messages'].includes(current?.golfTab)&&!(current.golfGroup==='channel'&&!current.cat)?seenFilter():''}${loadError?'<p role="alert">이 기기의 골프 기록을 불러오지 못했습니다. 새로고침해 다시 확인해 주세요.</p>':''}${preserveSeenLinks(preserveClubLinks(body))}</div>${api.tabbar('golf')}`;
-    revealClub();
+    revealSelectedFilters();
     window.AppDrafts?.bind(api.app);
   }
   function visibleFields(x) {

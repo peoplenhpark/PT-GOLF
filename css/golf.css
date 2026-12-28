@@ -532,3 +532,19 @@
   .g-hub .g-club-filters>a:focus-visible{outline-offset:-3px}
   .g-hub .g-quick-clubs{margin:4px 0}
 }
+
+@media(max-width:768px){
+  .g-hub :is(.g-video-categories,.g-subsections){
+    display:flex;flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;
+    min-width:0;max-width:100%;gap:5px;padding:4px 0;scrollbar-width:none;
+  }
+  .g-hub :is(.g-video-categories,.g-subsections)::-webkit-scrollbar{display:none}
+  .g-hub .g-category-tabs.g-video-categories :is(.g-category-extra,.g-video-groups){display:contents}
+  .g-hub .g-category-tabs.g-video-categories a,.g-hub .g-subsections>a{
+    flex:0 0 auto;white-space:nowrap;min-height:44px;padding:6px 10px;font-size:13px;
+  }
+  .g-hub .g-video-categories .g-video-groups strong{font-size:inherit}
+  .g-hub .g-subsections{margin:0}
+  .g-hub :is(.g-video-categories,.g-subsections) a:focus-visible{outline-offset:-3px}
+  .g-category-header:has(.g-video-categories){margin-bottom:8px}
+}
