@@ -6,9 +6,9 @@ module.exports=async(browser,base,screenshot)=>{
  try{
   await p.goto(base+'#golf/group/all?golfSeen=all');await openTools();await p.locator('.g-club-filters').waitFor();
   assert.equal(await p.locator('.g-video-groups>a>strong').count(),4);
-  assert.equal(await p.locator('.g-club-filters a').count(),7);
+  assert.equal(await p.locator('.g-club-filters a').count(),10);
   const counts=await p.evaluate(()=>GolfContent.videos.reduce((o,v)=>{const k=GolfContent.clubFor(v).value;o[k]=(o[k]||0)+1;return o;},{}));
-  for(const club of ['iron','driver','both','unknown','putter','trainer']){
+  for(const club of Object.keys(counts)){
    await openTools();await p.locator('[data-g-club="'+club+'"]').click();assert(p.url().includes('golfClub='+club));
    await openTools();await p.locator('.g-club-filters [aria-current=page]').waitFor();
    assert.equal(await p.locator('.g-summary-row').count(),counts[club]);
@@ -32,7 +32,7 @@ module.exports=async(browser,base,screenshot)=>{
   for(const theme of ['light','dark'])for(const width of [320,390,768]){
    await p.setViewportSize({width,height:844});await p.evaluate(t=>document.documentElement.setAttribute('data-theme',t),theme);assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
   }
-  await p.goto(base+'#golf/group/all?golfClub=unknown');await openTools();await p.locator('.g-club-filters').waitFor();assert.equal(await p.locator('.g-summary-detail').count(),counts.unknown);
+  await p.goto(base+'#golf/group/all?golfClub=unknown');await openTools();await p.locator('.g-club-filters').waitFor();assert.equal(await p.locator('.g-summary-detail').count(),counts.unknown??0);
   assert.equal(await p.locator('.g-summary-detail[href*="2tam4sbJQtM"]').count(),0);
   await p.goto(base+'#golf/group/all?golfClub=iron');await openTools();await p.locator('.g-club-filters').waitFor();assert.equal(await p.locator('.g-summary-detail').count(),counts.iron);
   {await require('./check-video-order.cjs')(p);assert.equal(await p.locator('.g-summary-detail[href="#golf/videos/2tam4sbJQtM?golfClub=iron"]').count(),1);}

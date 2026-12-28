@@ -18028,3 +18028,438 @@ Object.assign(window.GolfContent.clubReviews, {
     "reviewedAt": "2026-12-28"
   }
 });
+
+// Original playback review, 2026-12-28. Only timestamps and observations retained.
+Object.assign(window.GolfContent.clubLabels,{wood:"우드",short:"웨지·어프로치",mixed:"여러 클럽",general:"동작 중심"});
+Object.assign(window.GolfContent.clubReviews, {
+  "bfMsJtV61hM": {
+    "value": "iron",
+    "reason": "0:18 측면 시범에서 매트 위 공 뒤에 작은 금속 헤드를 놓습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "Aj1UEMYPxBg": {
+    "value": "trainer",
+    "reason": "0:05 파란 막대 끝에 둥근 추가 달린 연습도구를 씁니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "4uQe-J5qM2c": {
+    "value": "driver",
+    "reason": "0:03 피니시와 0:29 하강 때 부피가 큰 검은 헤드가 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "Wlbi1o9fb2Q": {
+    "value": "mixed",
+    "reason": "0:38 아이언을 든 레슨과 보조 클럽 시범을 함께 보여 줍니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "XvPYFd-seNw": {
+    "value": "trainer",
+    "reason": "0:17 짧은 연습도구로 손목과 헤드의 움직임을 설명합니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "0lbtJgkzqWM": {
+    "value": "driver",
+    "reason": "0:30 타석과 0:53 하강 구간에서 검은 대형 헤드를 사용합니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "lb2CrZl0FrA": {
+    "value": "iron",
+    "reason": "0:06.7 어깨 옆으로 얇은 아이언 헤드가 내려옵니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "2UR4UFtx1R0": {
+    "value": "iron",
+    "reason": "0:35와 0:40 그립 시범 후 매트에 작은 은색 헤드를 놓습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "ZBYKvzsKbyU": {
+    "value": "mixed",
+    "reason": "0:02 드라이버 티샷과 0:29 매트 위 공을 치는 다른 클럽을 비교합니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "5vL6-Dwahsw": {
+    "value": "mixed",
+    "reason": "0:02 거리 시범과 0:40 아이언을 든 오른발 지지 설명을 함께 보여 줍니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "te5CN12g0Mc": {
+    "value": "wood",
+    "reason": "0:03 화면에 우드샷을 명시하고 0:19 헤드를 놓는 위치를 보여 줍니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "eRSTJTcMFjE": {
+    "value": "mixed",
+    "reason": "0:01 야외 드라이버 하강과 0:04 이후 다른 실내 스윙을 비교합니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "eOxiYC684K0": {
+    "value": "general",
+    "reason": "0:01.6과 0:03.9 상체 회전 방향을 비교하며 헤드는 잘려 있습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "-8gKh-1h6Hs": {
+    "value": "trainer",
+    "reason": "0:11 밴드를 이용해 골반의 움직임을 연습합니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "MIx8BbSocFI": {
+    "value": "iron",
+    "reason": "0:11 바닥의 공 옆에 놓은 얇은 헤드로 셋업합니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "WQbV4r6m2Ww": {
+    "value": "mixed",
+    "reason": "0:23 잔디 위의 큰 검은 드라이버 헤드와 1:00 작은 은색 헤드를 확인했습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "v3CFS-0sO_I": {
+    "value": "driver",
+    "reason": "0:05 피니시에서 큰 둥근 헤드를 확인했습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "j1USTUwFnRI": {
+    "value": "mixed",
+    "reason": "0:02 드라이버 드릴과 0:16 다른 클럽을 든 시범이 이어집니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "4Eof_tmI0Ag": {
+    "value": "mixed",
+    "reason": "0:01 드라이버와 0:04 아이언 표기를 나눠 릴리스 차이를 설명합니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "bgI9M3DIuX4": {
+    "value": "mixed",
+    "reason": "0:30 드라이버부터 아이언·우드·웨지의 타격 차이를 설명합니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "HGzIDHi2e84": {
+    "value": "short",
+    "reason": "0:48에 20~30m 칩샷을 설명하고 2:39 웨지 동작을 보여 줍니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "hjWtaLgNEO0": {
+    "value": "short",
+    "reason": "0:03 어프로치 거리 조절과 0:21 체중 배분을 설명합니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "HkpYH7RoWxw": {
+    "value": "mixed",
+    "reason": "0:05 화면에서 샌드웨지와 7번 아이언의 백스윙을 직접 비교합니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "LO9ASFC3I78": {
+    "value": "iron",
+    "reason": "0:00.1과 0:07.2 매트 위 공 뒤에 작은 금속 헤드를 놓습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "6K7-nA-JHyU": {
+    "value": "mixed",
+    "reason": "0:22 필드 샷과 2:30 클럽 도해 등 여러 클럽을 예시로 씁니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "YwtokOzigZM": {
+    "value": "trainer",
+    "reason": "0:03과 0:13 케틀벨을 들고 전환 자세를 비교합니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "tHJTXiEVpzM": {
+    "value": "general",
+    "reason": "0:00.2와 0:07.8 어깨 회전과 릴리스 순서를 몸 중심으로 설명합니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "ktADlkpNn_E": {
+    "value": "trainer",
+    "reason": "0:03 임팩트 백으로 오른어깨의 움직임을 시범 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "lGgedAC0KCA": {
+    "value": "iron",
+    "reason": "0:17 백스윙 탑에서 아이언 헤드가 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "kuRoseAIbtw": {
+    "value": "iron",
+    "reason": "0:03과 0:38 사이에 진행하는 레슨에서 매트 위 공에 아이언을 대는 시범이 나옵니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "gWcMsUxtyFU": {
+    "value": "iron",
+    "reason": "0:01 L자 백스윙에서 얇은 금속 헤드가 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "-04WtoVgVhY": {
+    "value": "driver",
+    "reason": "0:00.2 티 위 공 뒤에 대형 드라이버 헤드를 놓습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "yRQ85tpYjWY": {
+    "value": "iron",
+    "reason": "0:00.3 손 아래 얇은 금속 헤드와 0:10 다운블로 시범을 확인했습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "V3Qngex6xSo": {
+    "value": "iron",
+    "reason": "0:05 왼어깨 옆에 세운 아이언 헤드가 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "P4tx1-B5XDA": {
+    "value": "iron",
+    "reason": "0:00.3 매트의 공을 겨냥하고 0:03 피니시에서 아이언이 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "apeli0ui9PA": {
+    "value": "mixed",
+    "reason": "0:45 스크린 레슨 도입부터 9:44 퍼팅 거리 계산까지 아이언·웨지·퍼팅을 함께 다룹니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "R3dwUXhxNWw": {
+    "value": "iron",
+    "reason": "0:13 매트 위 공 옆에 얇은 헤드를 정렬합니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "EwCnfWFyh6A": {
+    "value": "iron",
+    "reason": "0:03과 0:22 잔디 위 공에 아이언을 대고 왼팔 공간을 설명합니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "we4dVlrvmHs": {
+    "value": "driver",
+    "reason": "0:00.3 티샷 준비 자세에서 검은 대형 헤드가 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "UeuD7pMJ8E4": {
+    "value": "iron",
+    "reason": "0:02와 0:16 잔디에 아이언을 대고 테이크어웨이를 설명합니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "w6sc7EW4tf0": {
+    "value": "iron",
+    "reason": "0:00.05 매트 위 공 뒤로 은색 아이언 헤드가 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "SBBqns3SpY8": {
+    "value": "driver",
+    "reason": "0:01.6 오른발 옆과 0:03.5 스윙 중에 큰 드라이버 헤드가 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "qvUeIiYjRJY": {
+    "value": "wood",
+    "reason": "0:01 원본 자막에 우드라고 명시합니다. 사용자 지정 유틸리티 참고 분류는 유지합니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "O52PKt0CPTk": {
+    "value": "short",
+    "reason": "0:01 벙커 가장자리와 0:05 그린 주변의 짧은 어프로치를 비교합니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "tv4oZhlxqeM": {
+    "value": "iron",
+    "reason": "0:01 피니시와 0:05 하프스윙에서 아이언이 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "R28aOGiIFBo": {
+    "value": "short",
+    "reason": "0:02 피칭 자막과 0:09 그린 주변 짧은 샷을 확인했습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "aYmxQCC2aXE": {
+    "value": "general",
+    "reason": "0:01.5와 0:04.5 왼팔을 가슴에 붙이고 회전하는 동작 중심입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "h_f83jIIMyo": {
+    "value": "iron",
+    "reason": "0:02 피니시와 0:19 앞에 놓은 작은 금속 헤드를 확인했습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "jdQH9uAMsTg": {
+    "value": "iron",
+    "reason": "4:15와 4:21 가로로 든 클럽 끝에 얇은 아이언 헤드가 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "j16qRQQCIa8": {
+    "value": "iron",
+    "reason": "0:14 매트 위 공 옆에 은색 아이언 헤드를 놓습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "pm0ABNRNDvw": {
+    "value": "driver",
+    "reason": "0:05 티샷을 준비할 때 큰 검은 헤드가 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "3GNOxszYqLE": {
+    "value": "iron",
+    "reason": "0:00.1 내리막 잔디의 공에 아이언을 정렬합니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "B3N7wt_ZOz8": {
+    "value": "driver",
+    "reason": "0:03 골반 이동 비교 중 큰 드라이버 헤드가 지면에 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "kAoCh9704j8": {
+    "value": "driver",
+    "reason": "0:04 타석에서 검은 대형 헤드가 달린 클럽을 받치고 설명합니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "xnAHLk_e70c": {
+    "value": "iron",
+    "reason": "0:06.6 피니시에서 얇은 금속 헤드가 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "lFMCMnKkleo": {
+    "value": "general",
+    "reason": "0:02.5 한 손을 올리고 0:05.2 힘을 쓰는 방향을 설명합니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "FHkvaAvPvc8": {
+    "value": "driver",
+    "reason": "0:03.55 높은 티 위 공과 0:04.3 피니시 때 큰 검은 헤드가 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "DvP1-Gp5kt8": {
+    "value": "driver",
+    "reason": "0:16 흰 샤프트 끝의 큰 드라이버 헤드와 높은 티가 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "bi497i7aP0k": {
+    "value": "iron",
+    "reason": "0:01 매트 위 노란 공 옆에 작은 금속 헤드를 놓습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "hn2TPNRi63Q": {
+    "value": "driver",
+    "reason": "0:03 높은 티의 공과 0:15 검은 대형 헤드를 확인했습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "QBQhga--HiQ": {
+    "value": "iron",
+    "reason": "0:04 팔을 뻗었을 때 작은 금속 헤드와 0:16 연습 자세를 확인했습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "onj2r42XXlg": {
+    "value": "iron",
+    "reason": "0:05.2 왼팔을 붙이고 움직일 때 잔디 가까이 작은 헤드가 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "sNrfcezqWEc": {
+    "value": "general",
+    "reason": "0:00.2와 0:05 가슴 앞에 샤프트를 대고 회전 속도를 비교합니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "YsEoW-Xznyc": {
+    "value": "iron",
+    "reason": "0:03 잔디 위에서 아이언을 들고 헤드가 지나는 방향을 설명합니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "dX4HpAAhS0E": {
+    "value": "iron",
+    "reason": "0:02 가속 연습에서 얇은 금속 헤드가 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "QQD73f7SiOk": {
+    "value": "iron",
+    "reason": "0:00.2 매트 위 공에 아이언을 정렬합니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "tiktok-7713422263621537044": {
+    "value": "mixed",
+    "reason": "0:36 드라이버 시범과 0:52 잔디 위 아이언 동작을 함께 보여 줍니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "d3X_U3shoh0": {
+    "value": "iron",
+    "reason": "0:02 타석 옆에서 받친 얇은 금속 헤드와 0:15 동작을 확인했습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "bOLPELc8VH4": {
+    "value": "mixed",
+    "reason": "0:01 티샷과 0:13 잔디 위 스윙 등 여러 시범이 섞인 영상입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "hWR3uQxyuD8": {
+    "value": "iron",
+    "reason": "0:25 잔디 위에서 아이언을 들고 그립과 어깨를 설명합니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "gkMc7gCA_eI": {
+    "value": "iron",
+    "reason": "0:01 팔꿈치 아래로 늘어뜨린 아이언 헤드가 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "nnN6cry9yA8": {
+    "value": "driver",
+    "reason": "0:12 티 앞 검은 드라이버 헤드와 함께 자세를 설명합니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "Vygvbux6EmI": {
+    "value": "driver",
+    "reason": "0:01 애니메이션 탑에서 둥근 헤드를 확인했습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "soxwGJ-z5HI": {
+    "value": "driver",
+    "reason": "0:04.5와 0:14 애니메이션에서 긴 샤프트 끝의 큰 헤드가 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "NfBTjYQ7npE": {
+    "value": "mixed",
+    "reason": "0:25 두 사람이 드라이버와 아이언을 나란히 들어 보여 줍니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "pDM1rk9jsk0": {
+    "value": "driver",
+    "reason": "0:00.1 좌우 화면의 티와 대형 헤드를 확인했습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "HSPp4cYrTsc": {
+    "value": "iron",
+    "reason": "0:02 바닥에 세운 아이언 헤드와 0:21 피니시를 확인했습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "cFllM5g1hwU": {
+    "value": "driver",
+    "reason": "0:21 손에 든 큰 검은 헤드가 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "gik3rLW4pak": {
+    "value": "driver",
+    "reason": "0:18 양발 사이에 놓은 큰 드라이버 헤드가 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "65E3JIXeFJc": {
+    "value": "driver",
+    "reason": "0:11과 0:28 높은 티와 검은 대형 헤드가 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "VxjTr1FgWpY": {
+    "value": "iron",
+    "reason": "0:00.2 양쪽 어드레스와 0:03 백스윙에서 아이언이 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "ZhiT40H7Jm0": {
+    "value": "general",
+    "reason": "0:06과 0:13 어깨 기울기, 0:24 발 위치를 강조합니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "S0NjRBD-3vM": {
+    "value": "iron",
+    "reason": "0:01 어드레스와 0:19 탑의 아이언 헤드가 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "M9j2js1Gh5I": {
+    "value": "iron",
+    "reason": "0:04 바닥의 얇은 금속 헤드와 0:17 매트 위 공을 확인했습니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "edr7AOwu5J0": {
+    "value": "driver",
+    "reason": "0:00.1과 0:03.2 분할 화면의 백스윙 탑에서 큰 헤드가 보입니다.",
+    "reviewedAt": "2026-12-28"
+  },
+  "9LqPGvRhugY": {
+    "value": "driver",
+    "reason": "1:42 매트의 큰 헤드와 8:44 높은 티 앞 드라이버 시범을 확인했습니다.",
+    "reviewedAt": "2026-12-28"
+  }
+});

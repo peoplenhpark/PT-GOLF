@@ -36,7 +36,7 @@ window.AppNavigation = (() => {
       if(b==='group') Object.assign(v,{golfTab:'videos',golfId:null,golfGroup:c});
       for(const k of ['golfQuery','golfTopic','golfClub','golfArchive','golfSeen','cat','sourceKind','sourceId']) if(p.has(k))v[k]=p.get(k);
       if(!['all','unseen','seen'].includes(v.golfSeen))v.golfSeen=null;
-      if(!['iron','driver','both','putter','unknown','trainer'].includes(v.golfClub))v.golfClub=null;
+      if(!['iron','driver','both','putter','unknown','trainer','wood','short','mixed','general'].includes(v.golfClub))v.golfClub=null;
       if(['only','include'].includes(v.golfArchive))v.golfArchive='only';else delete v.golfArchive;
       return v;
     }

@@ -19,5 +19,5 @@ for(const [source,id] of Object.entries(a.replacementSources)){
 }
 ctx.window.GolfHub.render({golfTab:'videos',golfId:'jZHoqqHoL-0'},api);assert(app.innerHTML.includes('data-g-form="video" data-id="W__zH8-7nxc"'));
 for(const id of a.sameIdRenewals){const v=c.videos.find(v=>v.id===id),prior=a.previousRecords.find(v=>v.id===id);assert.equal(v.submissionCount,2);assert.equal(v.originalAddedAt,prior.addedAt);assert.deepEqual(JSON.parse(JSON.stringify(v.points)),prior.points);}
-assert.equal(c.clubReviews.tHJTXiEVpzM.value,'unknown');assert.equal(c.clubReviews.ktADlkpNn_E.value,'unknown');assert.equal(writes,0);
+assert.equal(c.clubReviews.tHJTXiEVpzM.value,'general');assert.equal(c.clubReviews.ktADlkpNn_E.value,'trainer');assert.equal(writes,0);
 console.log('PASS: 25 submissions resolve once; replacement playback, old/new routes, personal memo/favorite keys, hidden state, duplicate counts and uncertain club scope.');

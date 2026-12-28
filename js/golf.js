@@ -47,7 +47,7 @@ window.GolfHub = (() => {
     return `<nav class="g-club-filters${compact?" g-quick-clubs":""}" aria-label="클럽 적용 필터">${options.map(([value,label])=>{
       const params=[['golfQuery',view.golfQuery],['golfTopic',view.golfTopic],['golfClub',value],['golfArchive',view.golfArchive],['cat',view.golfTab==='key-messages'?view.cat:null]].filter(([,v])=>v).map(([k,v])=>k+'='+encodeURIComponent(v)).join('&');
       const count=value?list.filter(v=>content.clubFor(v).value===value).length:list.length;
-      if(compact&&value&&count===0&&selectedClub()!==value)return '';
+      if((compact||value==="unknown")&&value&&count===0&&selectedClub()!==value)return '';
       return `<a data-g-club="${value}" href="${e(path+(params?'?'+params:''))}" ${selectedClub()===value?'aria-current="page"':''}>${label} <small>${count}</small></a>`;
     }).join('')}</nav>`;
   }
@@ -55,7 +55,7 @@ window.GolfHub = (() => {
     return clubLinks(view,list,pathOverride)+clubExtras(view);
   }
   function clubExtras(view){
-    return `${archiveFilter(view)}<p class="g-club-help">아이언·드라이버는 확인한 설명·시범의 범위입니다. 공통 적용은 같은 핵심을 두 클럽에 설명한 경우입니다.</p>`;
+    return `${archiveFilter(view)}<p class="g-club-help">공통 적용은 아이언과 드라이버에 같은 동작을 적용하는 영상입니다. 여러 클럽은 종류별 비교나 복수 시범, 동작 중심은 클럽을 특정하기 어려운 자세·그립 설명입니다.</p>`;
   }
   function preserveClubLinks(html) {
     if(!selectedClub()&&current?.golfArchive!=='only')return html;
