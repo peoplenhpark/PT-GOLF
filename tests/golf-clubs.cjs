@@ -113,6 +113,8 @@ const remaining={
 };
 const reviewedIds=new Set(Object.values(remaining).flat());
 assert.equal(reviewedIds.size,86);
+assert.equal(Object.values(remaining).flat().length,reviewedIds.size,'each playback review has one classification');
+assert.equal(c.videos.filter(v=>reviewedIds.has(v.id)).length,86,'each revised video appears once');
 for(const [club,ids] of Object.entries(remaining))for(const id of ids){
  const r=c.clubFor({id});
  assert.equal(r.value,club,id);
