@@ -150,7 +150,8 @@ window.AppNavigation = (() => {
       cancelAnimationFrame(resizeFrame);
       resizeFrame=requestAnimationFrame(()=>{resizeFrame=0;});
     });
-    document.addEventListener('scroll',()=>{
+    document.addEventListener('scroll',event=>{
+      if(event?.target?.classList?.contains('g-club-filters'))return;
       if(restoring)return;
       if(externalReturn&&!resizeFrame&&!document.hidden&&document.hasFocus?.()&&Math.abs((window.scrollY||0)-externalReturn.position.scrollY)>1)externalReturn=null;
       saveScroll();

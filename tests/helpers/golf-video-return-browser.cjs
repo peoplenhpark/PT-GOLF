@@ -15,7 +15,13 @@ module.exports=async(browser,base)=>{
   saved=await scrollToRow(7);popup=await openSource(saved);await p.reload();await p.locator('.g-summary-row').first().waitFor();await returned(saved);await popup.close();await p.bringToFront();
   // Returning from a different viewport keeps the same video at its previous visual offset.
   saved=await scrollToRow(6);const top=await p.locator('[data-summary-id="'+saved.id+'"]').evaluate(el=>el.getBoundingClientRect().top);popup=await openSource(saved);await p.setViewportSize({width:320,height:844});await popup.close();await p.bringToFront();await p.evaluate(()=>window.dispatchEvent(new Event('focus')));await p.waitForFunction(({id,top})=>Math.abs(document.querySelector('[data-summary-id="'+id+'"]').getBoundingClientRect().top-top)<3,{id:saved.id,top});
-  await p.setViewportSize({width:390,height:844});saved=await scrollToRow(7);
+  await p.setViewportSize({width:390,height:844});
+  await p.waitForFunction(()=>innerWidth===390);
+  await p.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>resolve(true)))));
+  saved=await scrollToRow(7);
+  await p.locator('.g-quick-clubs').evaluate(el=>{el.scrollLeft=el.scrollWidth;});
+  await p.waitForFunction(()=>document.querySelector('.g-quick-clubs').scrollLeft>0);
+  assert.equal(await p.evaluate(()=>scrollY),saved.y);
   // Both browser Back and the detail's own list link return to the selected parent/filter/position.
   await p.locator('[data-summary-id="'+saved.id+'"] .g-summary-detail').click();await p.locator('#g-video-memo').waitFor();assert.deepEqual([...new URL(await p.locator('[data-video-list-back]').getAttribute('href'),base).searchParams].sort(),[...new URL(saved.hash,base).searchParams].sort());assert.equal((await p.locator('[data-video-list-back]').getAttribute('href')).split('?')[0],saved.hash.split('?')[0]);await p.goBack();await p.locator('.g-summary-row').first().waitFor();await returned(saved);
   await p.locator('[data-summary-id="'+saved.id+'"] .g-summary-detail').click();await p.locator('#g-video-memo').waitFor();await p.reload();await p.locator('#g-video-memo').waitFor();await p.locator('[data-video-list-back]').click();await p.locator('.g-summary-row').first().waitFor();await returned(saved);
