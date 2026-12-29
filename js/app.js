@@ -154,7 +154,7 @@ const Theme = (() => {
 
   function trainingMomentsHtml(moments,inline=false) {
     if (!moments?.length) return '';
-    const heading=inline?'<strong>핵심 시점</strong>':'';
+    const heading=inline?'<span class="moment-heading">핵심 시점</span>':'';
     return '<div class="pt-video-moments">'+heading+moments.map(m=>
       '<a class="btn primary pt-video-moment" href="'+esc(m.url)+'" target="_blank" rel="noopener noreferrer" data-start="'+m.s+'">'+
       trainingTime(m.s)+' '+esc(m.label)+' ↗</a>'
