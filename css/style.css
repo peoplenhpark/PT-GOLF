@@ -774,3 +774,22 @@ button.cal-cell{font:inherit;color:inherit;cursor:pointer;background:var(--card)
 .summary-disclosure:focus-visible{outline:2px solid var(--golf,var(--accent));outline-offset:3px}
 .summary-disclosure-hint{display:block;padding:5px 0;font-size:12px;line-height:1.5;color:var(--sub)}
 .summary-disclosure[aria-expanded=true] dd{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere;word-break:normal}
+
+/* Keep the exercise link and its inline guide independently tappable. */
+.exercise-tile{min-width:0;display:flex;flex-direction:column}
+.exercise-tile:has(.list-guide[open]){grid-column:1/-1}
+.exercise-tile>.ex{flex:1}
+.exercise-tile:has(.list-guide)>.ex{border-radius:15px 15px 0 0}
+.pt-exercise-grid .exercise-tile:has(details[open])>.ex{min-height:0;flex-direction:row;align-items:center}
+.list-guide{--accent-guide:var(--pt);background:var(--card);color:var(--txt);border:1px solid var(--line);border-radius:12px;margin:6px 0 0;overflow-wrap:anywhere}
+.exercise-tile>.list-guide{margin:0;border-radius:0 0 15px 15px;border-top:0}
+.ht-routine .list-guide,[data-part="ht"] .list-guide{--accent-guide:var(--ht)}
+.list-guide>summary{display:flex;justify-content:center;align-items:center;gap:6px;min-height:44px;color:var(--accent-guide);font-size:13px;font-weight:700;cursor:pointer;list-style:none}
+.list-guide>summary::-webkit-details-marker{display:none}
+.list-guide>summary:after{content:'펼치기 ⌄'}
+.list-guide[open]>summary:after{content:'접기 ⌃'}
+.list-guide h4{padding:10px 12px 0;border-top:1px solid var(--line);font-size:14px}
+.list-guide dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;margin:0;padding:10px 12px 16px;font-size:14px;line-height:1.65}
+.list-guide dt{color:var(--accent-guide);font-weight:700}
+.list-guide dd{margin:0}
+.list-guide dd:first-of-type{font-weight:700}

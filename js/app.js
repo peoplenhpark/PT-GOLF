@@ -146,6 +146,26 @@ const Theme = (() => {
     </nav>`;
   }
 
+  function listGuide(e) {
+    if (!e || !['pt','ht'].includes(e.part)) return '';
+    const guides=trainingVideos(e).map(v=>({title:v.title, ...window.TrainingVideoGuides?.[v.youtubeId]})).filter(g=>g.core);
+    if (!guides.length) {
+      const g=e.practiceGuide;
+      if(g) guides.push({core:g.core,method:g.steps.join(' '),check:[...g.checks,g.caution].filter(Boolean).join(' ')});
+      else if(e.reminders?.length) guides.push({core:e.spec||e.name,method:e.reminders[0],check:e.reminders[1]});
+    }
+    if(!guides.length)return '';
+    const body=guides.map((g,i)=>
+      (guides.length>1?'<h4>'+(i+1)+'. '+esc(g.title)+'</h4>':'')+
+      '<dl>'+[['핵심',g.core],['내용',g.method],['확인',g.check]].map(([k,v])=>'<dt>'+k+'</dt><dd>'+esc(v)+'</dd>').join('')+'</dl>'
+    ).join('');
+    return '<details class="list-guide"><summary aria-label="'+esc(e.name)+' 핵심·내용·확인">운동 요약</summary>'+body+'</details>';
+  }
+
+  function exerciseTile(e,i,showCat) {
+    return '<div class="exercise-tile">'+exRow(e,i,showCat)+listGuide(e)+'</div>';
+  }
+
   function exRow(e, idx, showCat, mark) {
     const star = e.favorite ? `<span class="star">★</span>` : `<span class="chev">›</span>`;
     const metas = [
@@ -368,7 +388,7 @@ const Theme = (() => {
   };
   function routineCueHtml(id,cue,caution) {
     const guide=Store.getById(id)?.practiceGuide;
-    return htRoutineCueHtml(guide?.core||cue,guide?.caution||caution);
+    return htRoutineCueHtml(guide?.core||cue,guide?.caution||caution)+listGuide(Store.getById(id));
   }
   function priorTrainingHtml(e,cues,reminders,c) {
     if(!e.practiceGuide)return '';
@@ -466,9 +486,9 @@ const Theme = (() => {
       inCat = [...selected, ...inCat.filter(exercise => !selectedIds.has(exercise.id))];
     }
     const rows = isPersonal
-      ? `<section class="personal-exercises"><h2>내 개인운동</h2><p class="personal-plan-note">지정한 종목 모음 · <a href="#ht">주 4회 HT 루틴 보기 ›</a></p><div class="chips"><button class="chip ${activeCat === 'personal' ? 'on' : ''}" data-cat="personal">전체 ${personalCount}</button>${personal.map(g=>`<button class="chip ${activeCat === 'personal:'+g.key ? 'on' : ''}" data-cat="personal:${g.key}">${g.label} ${g.exercises.length}</button>`).join('')}</div>${personal.filter(g=>activeCat==='personal'||activeCat==='personal:'+g.key).map(g=>`<section class="personal-exercise-group"><h3>${g.label} <small>${g.exercises.length}</small></h3>${g.exercises.length ? `<div class="pt-exercise-grid">${g.exercises.map((e,i)=>exRow(e,i)).join('')}</div>` : '<p class="personal-plan-note">현재 표시할 지정 종목이 없습니다. 전체 운동에서 다른 종목을 찾아보세요.</p>'}</section>`).join('')}</section>`
+      ? `<section class="personal-exercises"><h2>내 개인운동</h2><p class="personal-plan-note">지정한 종목 모음 · <a href="#ht">주 4회 HT 루틴 보기 ›</a></p><div class="chips"><button class="chip ${activeCat === 'personal' ? 'on' : ''}" data-cat="personal">전체 ${personalCount}</button>${personal.map(g=>`<button class="chip ${activeCat === 'personal:'+g.key ? 'on' : ''}" data-cat="personal:${g.key}">${g.label} ${g.exercises.length}</button>`).join('')}</div>${personal.filter(g=>activeCat==='personal'||activeCat==='personal:'+g.key).map(g=>`<section class="personal-exercise-group"><h3>${g.label} <small>${g.exercises.length}</small></h3>${g.exercises.length ? `<div class="pt-exercise-grid">${g.exercises.map((e,i)=>exerciseTile(e,i)).join('')}</div>` : '<p class="personal-plan-note">현재 표시할 지정 종목이 없습니다. 전체 운동에서 다른 종목을 찾아보세요.</p>'}</section>`).join('')}</section>`
       : inCat.length
-      ? `<div class="pt-exercise-grid">${inCat.map((e, i) => exRow(e, i, activeCat === 'all')).join('')}</div>`
+      ? `<div class="pt-exercise-grid">${inCat.map((e, i) => exerciseTile(e, i, activeCat === 'all')).join('')}</div>`
       : `<div class="empty">아직 표시할 동작이 없어요.<br>숨긴 동작은 홈의 삭제 요청에서 복원할 수 있어요.</div>`;
 
     app.innerHTML = `

@@ -29,6 +29,17 @@ module.exports=async(browser,base)=>{
   assert.equal(await p.locator('.personal-exercises .ex').count(),2);
   await p.locator('.personal-all-link').click();await p.locator('.pt-exercise-grid').waitFor();
   assert.equal(await p.locator('.pt-exercise-grid .ex').count(),63);
+  {
+   const guides=p.locator('.pt-exercise-grid .list-guide'),url=p.url();
+   assert.equal(await guides.count(),63);
+   const guide=guides.nth(1),summary=guide.locator('summary');
+   await summary.click();
+   assert.deepEqual((await guide.locator('dt').allTextContents()).slice(0,3),['핵심','내용','확인']);
+   assert(await guide.locator('dd').first().isVisible());
+   await summary.click();
+   assert(!await guide.locator('dd').first().isVisible());
+   assert.equal(p.url(),url);
+  }
   for(const theme of ['light','dark'])for(const width of [320,390,768]){
    await p.setViewportSize({width,height:844});await p.evaluate(t=>document.documentElement.setAttribute('data-theme',t),theme);
    await p.locator('.exercise-quicknav summary').click();
