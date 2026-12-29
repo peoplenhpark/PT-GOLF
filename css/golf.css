@@ -552,3 +552,42 @@
 [data-practice-guide] .summary-disclosure dl>div:first-child dd{white-space:normal;overflow-wrap:anywhere;word-break:keep-all;font-weight:650}
 [data-practice-guide] .summary-disclosure[aria-expanded=true] dd{white-space:normal;line-height:1.75}
 [data-practice-guide] .summary-disclosure[aria-expanded=true] dl>div+div{margin-top:8px}
+
+/* Personal practice and mobile library */
+.g-stage-overview .today-cue{margin:8px 0 12px;font-size:15px;line-height:1.6;word-break:keep-all}
+.today-tools{margin:8px 0 18px;border-bottom:1px solid var(--line);padding-bottom:12px}
+.today-links,.today-clubs,.today-heading,.today-save{display:flex;gap:5px;align-items:center;justify-content:space-between}
+.today-links a,.today-clubs button,.today-save button{flex:1;display:flex;justify-content:center;align-items:center;min-height:44px;background:var(--card);color:var(--txt);border:1px solid var(--line);border-radius:10px;font-size:13px;font-weight:650;text-decoration:none;padding:4px;cursor:pointer}
+.today-clubs{display:grid;grid-template-columns:repeat(5,1fr)}
+.today-clubs button{padding:2px;font-size:12px}
+.today-clubs button[aria-expanded=true],.today-save button{background:var(--golf-bg);color:var(--golf);border-color:var(--golf)}
+.today-heading{margin:12px 0 0}
+.today-heading h3,.today-tools h4{margin:0;font-size:15px;color:var(--txt)}
+.today-tools a,.today-picker summary,#today-club summary,.today-picker label{display:flex;align-items:center;min-height:44px;font-size:14px;line-height:1.45;overflow-wrap:anywhere;cursor:pointer}
+.today-tools a:not(.today-links a){color:var(--golf);text-decoration:underline;text-underline-offset:3px}
+.today-tools .today-source,.today-picker label{border-bottom:1px solid var(--line);padding:7px 0}
+.today-picker label{gap:12px}.today-picker input{width:20px;height:20px;flex-shrink:0;accent-color:var(--golf)}
+.today-save{position:sticky;bottom:88px;background:var(--card);padding:8px;border:1px solid var(--line);border-radius:12px}
+.today-save button{flex:0 0 90px}
+.today-tools summary:after{content:'⌄';margin-left:auto}
+.today-tools details[open]>summary:after{content:'⌃'}
+#today-club{border:1px solid var(--line);background:var(--card);margin-top:8px;border-radius:12px;padding:12px}
+#today-club .today-links{flex-wrap:wrap;margin-top:8px}
+#today-club h4{margin-top:10px}
+#today-club p{font-size:14px;line-height:1.6;margin:0}
+@media(max-width:480px){
+ .today-clubs{grid-template-columns:1.22fr 1fr 1.22fr .8fr .8fr;gap:3px}
+ .today-clubs button{padding-inline:0;word-break:keep-all}
+ .g-hub:has(.g-seen-filter)>.hd{display:none}
+ .g-hub:has(.g-seen-filter)>.coach-tabs{margin:0;position:sticky;top:var(--safe-top,0px);background:var(--bg);z-index:13}
+ .g-hub:has(.g-seen-filter)>.g-category-header{margin-bottom:3px}
+ .g-hub .g-seen-filter{margin:3px 0}
+ .g-hub .g-seen-help{margin:0;font-size:11px;line-height:16px}
+ .g-hub .g-library-heading{display:none}
+ .g-hub .g-category-tools:not([open]),.g-hub .g-video-section,.g-hub .g-summary-page{margin-block:3px;padding-block:0}
+ .g-hub .g-summary-page h2,.g-hub .g-video-section>h2{font-size:16px;margin:4px 0}
+ .g-hub .g-summary-row[data-practice-guide]{padding-block:8px}
+ .g-hub .g-summary-row[data-practice-guide] .summary-disclosure[aria-expanded=false] dl>div:not(:first-child){display:none}
+ .g-hub .g-summary-row[data-practice-guide] .g-seen-control{bottom:7px}
+ .g-hub .g-summary-row[data-practice-guide] .summary-disclosure{margin:0;padding-block:4px}
+}

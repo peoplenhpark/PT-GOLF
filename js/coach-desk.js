@@ -94,7 +94,6 @@ window.CoachDesk = (() => {
       if(part==='golf'){
         body+=window.GolfHub.finalLessonPracticeNow()+(combinedGolfReview()||recentGolf())+window.GolfHub.questionShortcut();
       }
-      if(part==='golf')body+='<nav class="coach-library" aria-label="골프 자료"><a href="#golf/lessons">레슨</a><a href="#golf/videos">영상</a><a href="#golf/notes">감각 노트</a></nav>';
       if(part==='pt')body+=personalPTLinks();
     }else if(tab==='questions'){
       body+=part==='pt'?window.TrainingQuestions.render(v.coachSource):window.TrainingQuestions.renderGolf();

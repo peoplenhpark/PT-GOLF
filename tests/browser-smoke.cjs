@@ -385,6 +385,7 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   await require('./helpers/reference-batch-1203-browser.cjs')(browser,base);
   await require('./helpers/reference-collection-browser.cjs')(browser,base);
   await require('./helpers/golf-taxonomy-browser.cjs')(browser,base);
+  await require('./helpers/golf-today-browser.cjs')(browser,base);
   await require('./helpers/golf-clubs-browser.cjs')(browser,base);
   await require('./helpers/today-simple-browser.cjs')(browser,base);
   await require('./helpers/golf-archive-browser.cjs')(browser,base);

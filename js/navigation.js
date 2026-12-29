@@ -100,11 +100,34 @@ window.AppNavigation = (() => {
         return {...v,golfSeen:v.golfSeen||'unseen'};
       }catch{return null;}
     }
-    function resolveLibrary(v){if(v?.name==='golf-hub'&&v.golfTab==='added'&&!v.golfSeen)return {...v,golfSeen:'unseen'};return isLibrary(v)&&!v.golfSeen?{...v,golfSeen:savedLibrary()?.golfSeen||'unseen'}:v;}
+    const filterKey=v=>v.golfGroup||v.golfTab;
+    function librarySettings(){
+      try{return JSON.parse(localStorage.getItem(libraryKey))||{};}catch{return {};}
+    }
+    const repeat=v=>['priority','first','demo','field'].includes(v.golfGroup||v.golfTab);
+    function resolveLibrary(v){
+      if(v?.name!=='golf-hub'||v.golfSeen||(!isLibrary(v)&&v.golfTab!=='added'))return v;
+      let choice;
+      choice=librarySettings().modes?.[filterKey(v)];
+      if(!['seen','unseen','all'].includes(choice)){
+        const prev=savedLibrary();
+        choice=repeat(v)?'all':v.golfTab==='added'||['recommended','videos'].includes(filterKey(v))||!prev?'unseen':prev.golfSeen;
+      }
+      return {...v,golfSeen:choice};
+    }
+    document.addEventListener('click',ev=>{
+      const link=ev.target.closest?.('a[data-g-seen]');
+      if(!link||ev.ctrlKey||ev.metaKey||ev.altKey||ev.shiftKey)return;
+      const v=fromHash(link.hash);
+      if(v.golfSeen)try{
+        const settings=librarySettings();
+        localStorage.setItem(libraryKey,JSON.stringify({...settings,modes:{...settings.modes,[filterKey(v)]:v.golfSeen}}));
+      }catch{}
+    },true);
     function saveLibrary(v){
       if(!isLibrary(v))return;
       const stored={...v,golfId:v.golfTab==='topic'?v.golfId:null};
-      try{const raw=JSON.stringify({hash:hashFor(stored)});if(localStorage.getItem(libraryKey)!==raw)localStorage.setItem(libraryKey,raw);}catch{}
+      try{const raw=JSON.stringify({hash:hashFor(stored),modes:librarySettings().modes});if(localStorage.getItem(libraryKey)!==raw)localStorage.setItem(libraryKey,raw);}catch{}
     }
     function initialView(){const v=read();return (!location.hash||location.hash==='#golf/videos')?(savedLibrary()||v):v;}
     const isVideoList=v=>v?.name==='golf-hub'&&(v.golfTab==='topic'||!v.golfId&&['videos','video-favorites','field','screen','key-messages','added','lessons','notes'].includes(v.golfTab));
@@ -185,7 +208,7 @@ window.AppNavigation = (() => {
         saveSession();
         return;
       }
-      if(!link||link.target!=='_blank'||!link.closest('.g-hub')||link.getAttribute('href')?.startsWith('#'))return;
+      if(!link||link.target!=='_blank'||!link.closest('.g-hub,.g-stage-overview')||link.getAttribute('href')?.startsWith('#'))return;
       rememberVideo(link);saveScroll();const row=link.closest('.g-summary-row'),anchor=row?{id:row.dataset.summaryId,top:row.getBoundingClientRect().top}:null;externalReturn={token,index,hash:location.hash,position:{scrollY:window.scrollY||0,scrollTop:document.querySelector('.scr')?.scrollTop||0,...(anchor?{anchor}:{})}};saveSession();
     },true);
     window.addEventListener('ptgolf-screen-rendered',applyLastVideo);
