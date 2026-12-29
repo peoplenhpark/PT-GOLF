@@ -306,7 +306,8 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   assert.equal(await page.locator('a[href="#exercise/ht_legpress_positions"]').count(),0);
   await page.goto(base+'#ht');await page.locator('#ht-routine').waitFor();
   assert.equal(await page.locator('a[href="#exercise/ht_legpress_positions"]').count(),0);
-  assert.deepEqual(await page.locator('.ht-routine-basic a').evaluateAll(es=>es.map(e=>e.getAttribute('href'))),['#exercise/pt_openbook','#exercise/pt_tailbone_raise','#exercise/pt_hip_openclose_stretch','#exercise/pt_wide_sidelunge_stretch','#exercise/pt_lunge_ball_rotation']);
+  assert.equal(await page.locator('.ht-routine-basic .list-video-title[href^="https://www.youtube.com/"]').count(),5);
+  assert.deepEqual(await page.locator('.ht-routine-basic a[href^="#exercise/"]').evaluateAll(es=>es.map(e=>e.getAttribute('href'))),['#exercise/pt_openbook','#exercise/pt_tailbone_raise','#exercise/pt_hip_openclose_stretch','#exercise/pt_wide_sidelunge_stretch','#exercise/pt_lunge_ball_rotation']);
   await page.locator('[data-ht-day="tue"]').click();assert.equal(await page.locator('#ht-routine-day a[href="#exercise/pt_legpress"]').count(),1);
   assert.deepEqual(errors,[]);
   // October PT session and expanded editing are verified only in this isolated context.
