@@ -701,7 +701,8 @@ const Theme = (() => {
       const ref=video.reference,url=ref?'https://www.youtube.com/watch?v='+video.youtubeId:'https://www.youtube.com/shorts/'+video.youtubeId;
       const time=s=>Math.floor(s/60)+':'+String(Math.floor(s)%60).padStart(2,'0');
       const points=video.points||[],guide=e.practiceGuide||{};
-      const rows=[['핵심',points[0]||guide.core||e.spec||video.title],['동작',points[1]||(video.moments||[]).map(m=>m.label).join(' · ')||e.spec||video.title],['확인',points[2]||guide.checks?.[0]||guide.caution||e.reminders?.[0]||'원본과 내 움직임의 차이를 확인합니다.']];
+      const practice=window.TrainingVideoGuides?.[video.youtubeId];
+      const rows=practice ? [['핵심',practice.core],['내용',practice.method],['확인',practice.check]] : [['핵심',points[0]||guide.core||e.spec||video.title],['내용',points[1]||(video.moments||[]).map(m=>m.label).join(' · ')||e.spec||video.title],['확인',points[2]||guide.checks?.[0]||guide.caution||e.reminders?.[0]||'원본과 내 움직임의 차이를 확인합니다.']];
       return '<section class="training-video'+(ref?' pt-reference-video':'')+'" data-source-video="'+video.youtubeId+'" data-reference-video="'+(ref?video.youtubeId:'')+'" aria-label="'+(ref?'PT 참고 영상':i?'보강 운동 영상':'원본 운동 영상')+'"><h3><a class="training-video-title" href="'+url+'" target="_blank" rel="noopener noreferrer">'+esc(video.title)+' ↗</a></h3>'+
         '<div class="summary-disclosure" role="button" tabindex="0" aria-expanded="false" aria-label="3줄 요약 전체 펼치기"><dl class="training-video-summary">'+rows.map(([label,text])=>'<div><dt>'+label+'</dt><dd title="'+esc(text)+'">'+esc(text)+'</dd></div>').join('')+'</dl><span class="summary-disclosure-hint" aria-hidden="true">요약 펼치기 ⌄</span></div>'+
         '<details class="training-video-details"><summary>핵심 시점·재생·출처</summary>'+

@@ -2,7 +2,7 @@
 globalThis.PTGolfRelease = {
   "version": "239",
   "displayVersion": "4.5",
-  "revision": "5fddfcbcf8e6b621",
+  "revision": "6342975ada378be6",
   "shell": [
     "css/coach.css",
     "css/golf.css",
@@ -33,6 +33,7 @@ globalThis.PTGolfRelease = {
     "js/source-reviews.js",
     "js/store.js",
     "js/training-questions.js",
+    "js/training-video-guides.js",
     "js/update.js",
     "manifest.webmanifest",
     "media/golf-videos/player.html",
