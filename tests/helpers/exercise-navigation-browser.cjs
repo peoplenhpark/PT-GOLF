@@ -41,6 +41,15 @@ module.exports=async(browser,base)=>{
    assert.equal(targets.length,61);
    assert(!targets.includes(null));
    assert.equal(new Set(targets).size,61);
+   const times=guides.locator('.pt-video-moment');
+   assert.equal(await times.count(),87);
+   assert(await times.evaluateAll(links=>links.every(a=>{
+    const title=a.parentElement.previousElementSibling.previousElementSibling.querySelector('.list-video-title');
+    const url=new URL(a.href),video=new URL(title.href);
+    return url.hostname==='www.youtube.com' && a.target==='_blank' &&
+      url.searchParams.get('v')===(video.searchParams.get('v')||video.pathname.split('/').pop()) &&
+      url.searchParams.get('t')===a.dataset.start+'s';
+   })));
    const guide=guides.nth(1),summary=guide.locator('summary');
    await summary.click();
    assert.deepEqual((await guide.locator('dt').allTextContents()).slice(0,3),['핵심','내용','확인']);

@@ -150,9 +150,20 @@ const Theme = (() => {
     return (video.reference?'https://www.youtube.com/watch?v=':'https://www.youtube.com/shorts/')+video.youtubeId;
   }
 
+  const trainingTime=s=>Math.floor(s/60)+':'+String(Math.floor(s)%60).padStart(2,'0');
+
+  function trainingMomentsHtml(moments,inline=false) {
+    if (!moments?.length) return '';
+    const heading=inline?'<strong>핵심 시점</strong>':'';
+    return '<div class="pt-video-moments">'+heading+moments.map(m=>
+      '<a class="btn primary pt-video-moment" href="'+esc(m.url)+'" target="_blank" rel="noopener noreferrer" data-start="'+m.s+'">'+
+      trainingTime(m.s)+' '+esc(m.label)+' ↗</a>'
+    ).join('')+'</div>';
+  }
+
   function listGuide(e) {
     if (!e || !['pt','ht'].includes(e.part)) return '';
-    const guides=trainingVideos(e).map(v=>({title:v.title,url:trainingVideoUrl(v), ...window.TrainingVideoGuides?.[v.youtubeId]})).filter(g=>g.core);
+    const guides=trainingVideos(e).map(v=>({title:v.title,url:trainingVideoUrl(v),moments:v.moments, ...window.TrainingVideoGuides?.[v.youtubeId]})).filter(g=>g.core);
     if (!guides.length) {
       const g=e.practiceGuide;
       if(g) guides.push({core:g.core,method:g.steps.join(' '),check:[...g.checks,g.caution].filter(Boolean).join(' ')});
@@ -162,7 +173,7 @@ const Theme = (() => {
     const body=guides.map((g,i)=>
       (g.url?'<h4><a class="list-video-title" href="'+g.url+'" target="_blank" rel="noopener noreferrer">'+
         (guides.length>1?(i+1)+'. ':'')+esc(g.title||e.name)+' ↗</a></h4>':'')+
-      '<dl>'+[['핵심',g.core],['내용',g.method],['확인',g.check]].map(([k,v])=>'<dt>'+k+'</dt><dd>'+esc(v)+'</dd>').join('')+'</dl>'
+      '<dl>'+[['핵심',g.core],['내용',g.method],['확인',g.check]].map(([k,v])=>'<dt>'+k+'</dt><dd>'+esc(v)+'</dd>').join('')+'</dl>'+trainingMomentsHtml(g.moments,true)
     ).join('');
     return '<details class="list-guide"><summary aria-label="'+esc(e.name)+' 핵심·내용·확인">운동 요약</summary>'+body+'</details>';
   }
@@ -724,7 +735,6 @@ const Theme = (() => {
     const pending=reference?.pending?'<section class="training-video pt-reference-pending"><h2>운동 영상 · 확인 필요</h2><p>'+esc(reference.reason)+'</p></section>':'';
     return trainingVideos(e).map((video,i)=>{
       const ref=video.reference,url=trainingVideoUrl(video);
-      const time=s=>Math.floor(s/60)+':'+String(Math.floor(s)%60).padStart(2,'0');
       const points=video.points||[],guide=e.practiceGuide||{};
       const practice=window.TrainingVideoGuides?.[video.youtubeId];
       const rows=practice ? [['핵심',practice.core],['내용',practice.method],['확인',practice.check]] : [['핵심',points[0]||guide.core||e.spec||video.title],['내용',points[1]||(video.moments||[]).map(m=>m.label).join(' · ')||e.spec||video.title],['확인',points[2]||guide.checks?.[0]||guide.caution||e.reminders?.[0]||'원본과 내 움직임의 차이를 확인합니다.']];
@@ -734,8 +744,8 @@ const Theme = (() => {
         '<p class="training-meta">'+esc(video.channel)+' · '+esc(video.durationSeconds)+'초 · 공개 '+esc(video.publishedAt)+'</p>'+
         (ref?'<p class="training-meta">조회 '+Number(video.viewCount||0).toLocaleString('ko-KR')+'회 · 댓글 '+(Number.isFinite(video.commentCount)?Number(video.commentCount).toLocaleString('ko-KR')+'개':'수 미확인')+' · '+esc(video.verifiedAt)+' 확인</p>':'')+
         (video.sourceReview?.status==='private'?'<p class="training-source-status" role="status">'+esc(video.sourceReview.reason)+'</p>':'')+
-        (video.moments?.length?'<div class="pt-video-moments">'+video.moments.map(m=>'<a class="btn primary pt-video-moment" href="'+esc(m.url)+'" target="_blank" rel="noopener noreferrer" data-start="'+m.s+'">'+time(m.s)+' '+esc(m.label)+' ↗</a>').join('')+'</div>':'')+
-        (video.frames?.length?'<div class="pt-video-frames">'+video.frames.map(f=>'<figure><img src="'+esc(f.src)+'" alt="'+esc(f.alt)+'" loading="lazy"><figcaption>원본 '+time(f.seconds)+'</figcaption></figure>').join('')+'</div>':'')+
+        trainingMomentsHtml(video.moments)+
+        (video.frames?.length?'<div class="pt-video-frames">'+video.frames.map(f=>'<figure><img src="'+esc(f.src)+'" alt="'+esc(f.alt)+'" loading="lazy"><figcaption>원본 '+trainingTime(f.seconds)+'</figcaption></figure>').join('')+'</div>':'')+
         '<div class="training-player"><button class="btn primary" data-act="training-play" data-video="'+video.youtubeId+'">영상 재생</button></div>'+
         '<a class="btn ghost" href="'+url+'" target="_blank" rel="noopener noreferrer">YouTube에서 전체 보기 ↗</a>'+
         (points.length?'<ul>'+points.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul>':'')+

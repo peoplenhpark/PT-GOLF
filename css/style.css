@@ -794,3 +794,8 @@ button.cal-cell{font:inherit;color:inherit;cursor:pointer;background:var(--card)
 .list-guide dt{color:var(--accent-guide);font-weight:700}
 .list-guide dd{margin:0}
 .list-guide dd:first-of-type{font-weight:700}
+
+.list-guide .pt-video-moments{margin:0 12px 16px;gap:6px}
+.list-guide .pt-video-moments strong{font-size:13px;color:var(--accent-guide)}
+.list-guide .pt-video-moment{display:flex;align-items:center;justify-content:flex-start;min-height:44px;padding:8px 12px;font-size:14px;background:var(--pt-bg);color:var(--accent-guide);text-decoration:none}
+.ht-routine .list-guide .pt-video-moment,[data-part="ht"] .list-guide .pt-video-moment{background:var(--ht-bg)}
