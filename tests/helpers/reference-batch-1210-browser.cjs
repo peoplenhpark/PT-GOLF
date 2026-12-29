@@ -56,7 +56,7 @@ for(const width of [320,390,430]){
 }
 await firstLink.tap();
 await p.locator('.g-first').waitFor();
-assert.equal(await p.locator('[data-g-seen=unseen]').getAttribute('aria-current'),'page');
+assert.equal(await p.locator('[data-g-seen=all]').getAttribute('aria-current'),'page','우선 노출 기본값은 우선 연습의 필터와 독립적');
 await p.locator('[data-g-seen=all]').tap();
 await p.reload();
 await p.locator('.g-first').waitFor();
