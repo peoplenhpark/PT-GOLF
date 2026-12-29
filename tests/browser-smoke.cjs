@@ -399,6 +399,7 @@ const mime={'.html':'text/html','.js':'application/javascript','.json':'applicat
   await require('./helpers/regular-lessons-1106-browser.cjs')(browser,base);
   await require('./helpers/coach-browser.cjs')(browser,base);
   await require('./helpers/exercise-navigation-browser.cjs')(browser,base);
+  await require('./helpers/training-return-browser.cjs')(browser,base);
   await require('./helpers/ht-routine-browser.cjs')(browser,base);
   await require('./helpers/ht-routine-simple-browser.cjs')(browser,base);
   await require('./helpers/pt-closeout-browser.cjs')(browser,base);

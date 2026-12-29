@@ -53,11 +53,41 @@ window.AppNavigation = (() => {
     let externalReturn=session?.externalReturn;
     if(!externalReturn||typeof externalReturn.hash!=='string'||!Number.isFinite(externalReturn.position?.scrollY)||!Number.isFinite(externalReturn.position?.scrollTop))externalReturn=null;
     function saveSession(){try{sessionStorage.setItem(key,JSON.stringify({token,max,positions,externalReturn,lastVideos}));}catch{}}
+    function trainingReturn(){
+      const saved=positions[index]?.training;
+      return saved?.hash===location.hash && Array.isArray(saved.open) ? saved : null;
+    }
+    function trainingState(link){
+      const routine=document.querySelector('#ht-routine');
+      return {
+        hash:location.hash,
+        day:routine?.querySelector('.ht-routine-days [aria-pressed="true"]')?.dataset.htDay,
+        date:routine?.dataset.routineDate,
+        basic:document.querySelector('#ht-routine-basic')?.open,
+        open:Array.from(document.querySelectorAll('.list-guide[open]'),d=>d.dataset.guideId),
+        anchor:link && {id:link.closest('.list-guide').dataset.guideId,href:link.href,top:link.getBoundingClientRect().top}
+      };
+    }
+    function restoreTraining(saved){
+      if(!saved)return null;
+      const routine=document.querySelector('#ht-routine');
+      if(saved.day && (saved.date!==routine?.dataset.routineDate ||
+         saved.day!==routine?.querySelector('.ht-routine-days [aria-pressed="true"]')?.dataset.htDay))return null;
+      const basic=document.querySelector('#ht-routine-basic');
+      if(basic && typeof saved.basic==='boolean')basic.open=saved.basic;
+      let target=null;
+      for(const d of document.querySelectorAll('.list-guide')){
+        d.open=saved.open.includes(d.dataset.guideId);
+        if(d.open && d.dataset.guideId===saved.anchor?.id)
+          target=Array.from(d.querySelectorAll('a')).find(a=>a.href===saved.anchor.href);
+      }
+      return target;
+    }
     function saveScroll() {
       const s=history.state;
       if(s?.ptgolfSession!==token)return;
       if(restoring)return;
-      positions[index]=externalReturn?.token===token&&externalReturn.index===index&&externalReturn.hash===location.hash?{...externalReturn.position}:{scrollY:window.scrollY||0,scrollTop:document.querySelector('.scr')?.scrollTop||0};saveSession();
+      positions[index]=externalReturn?.token===token&&externalReturn.index===index&&externalReturn.hash===location.hash?{...externalReturn.position}:{scrollY:window.scrollY||0,scrollTop:document.querySelector('.scr')?.scrollTop||0,...(trainingReturn()?{training:trainingState()}:{})};saveSession();
       history.replaceState({...s,...positions[index]},'',location.href);
     }
     const libraryKey='ptgolf_library_view_v1';
@@ -123,7 +153,22 @@ window.AppNavigation = (() => {
     }
     function restoreScroll(){
       const s=positions[index]||history.state,id=++restoreId;restoring=true;
-      requestAnimationFrame(()=>{if(id!==restoreId)return;const el=document.querySelector('.scr');if(el)el.scrollTop=s?.scrollTop||0;const a=s?.anchor,row=a&&/^[\w-]{1,100}$/.test(a.id)&&Number.isFinite(a.top)?document.querySelector('.g-summary-row[data-summary-id="'+a.id+'"]'):null;window.scrollTo(0,row?Math.max(0,window.scrollY+row.getBoundingClientRect().top-a.top):s?.scrollY||0);requestAnimationFrame(()=>{if(id===restoreId)restoring=false;});});
+      const training=trainingReturn(),target=restoreTraining(training);
+      requestAnimationFrame(()=>{
+        if(id!==restoreId)return;
+        const el=document.querySelector('.scr');
+        if(el)el.scrollTop=s?.scrollTop||0;
+        // Align the tapped link after the expanded cards have reflowed.
+        const a=s?.anchor;
+        const row=a&&/^[\w-]{1,100}$/.test(a.id)&&Number.isFinite(a.top)
+          ? document.querySelector('.g-summary-row[data-summary-id="'+a.id+'"]') : null;
+        let y=s?.scrollY||0;
+        if(row)y=window.scrollY+row.getBoundingClientRect().top-a.top;
+        if(target?.isConnected && target.getClientRects().length && Number.isFinite(training.anchor.top))
+          y=window.scrollY+target.getBoundingClientRect().top-training.anchor.top;
+        window.scrollTo(0,Math.max(0,y));
+        requestAnimationFrame(()=>{if(id===restoreId)restoring=false;});
+      });
     }
     function takeExternal(boot=false){
       const saved=externalReturn;if(!saved)return false;
@@ -133,6 +178,13 @@ window.AppNavigation = (() => {
     function resumeExternal(){if(started&&takeExternal()){window.GolfHub?.refreshSeenList?.();applyLastVideo();restoreScroll();}}
     document.addEventListener('click',event=>{
       const link=event.target.closest?.('a[href]');
+      if(link?.matches('.list-guide .list-video-title,.list-guide .pt-video-moment')){
+        const position={scrollY:window.scrollY||0,scrollTop:document.querySelector('.scr')?.scrollTop||0,training:trainingState(link)};
+        externalReturn={token,index,hash:location.hash,position};
+        positions[index]=position;
+        saveSession();
+        return;
+      }
       if(!link||link.target!=='_blank'||!link.closest('.g-hub')||link.getAttribute('href')?.startsWith('#'))return;
       rememberVideo(link);saveScroll();const row=link.closest('.g-summary-row'),anchor=row?{id:row.dataset.summaryId,top:row.getBoundingClientRect().top}:null;externalReturn={token,index,hash:location.hash,position:{scrollY:window.scrollY||0,scrollTop:document.querySelector('.scr')?.scrollTop||0,...(anchor?{anchor}:{})}};saveSession();
     },true);
@@ -159,7 +211,7 @@ window.AppNavigation = (() => {
     if('scrollRestoration' in history)history.scrollRestoration='manual';
     function sync(v){history.replaceState({...history.state,ptgolfView:{...v},ptgolfHash:hashFor(v)},'',location.pathname+location.search+hashFor(v));}
     function start(v){saveLibrary(v);window.GolfHub?.importOpenedVideos?.(Object.values(lastVideos));started=true;takeExternal(true);restoring=true;history.replaceState({...history.state,ptgolfView:{...v},ptgolfIndex:index,ptgolfSession:token,ptgolfHash:hashFor(v),...(positions[index]||{})},'',location.pathname+location.search+hashFor(v));saveSession();}
-    return {write,read,initialView,resolveLibrary,sync,start,saveScroll,restoreScroll,videoListReturn,returnToVideoList,videoOpened:id=>{if(typeof id==='string')rememberVideo({dataset:{videoSource:id}});},get index(){return index},get max(){return max}};
+    return {trainingReturn,write,read,initialView,resolveLibrary,sync,start,saveScroll,restoreScroll,videoListReturn,returnToVideoList,videoOpened:id=>{if(typeof id==='string')rememberVideo({dataset:{videoSource:id}});},get index(){return index},get max(){return max}};
   }
   return {hashFor,fromHash,create};
 })();

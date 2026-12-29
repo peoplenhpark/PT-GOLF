@@ -97,10 +97,15 @@ const Theme = (() => {
     if(jumpStage)delete view.coachStage;
     const jumpQuestions=view.name==='coach'&&view.part==='pt'&&view.coachTab==='questions'&&view.coachSource;
     const jumpSelector=jumpQuestions?'.training-question-selected':jumpStage?'#g-stage-'+jumpStage:jumpLibrary?'#ht-library-title':jumpToday?'#ht-routine-title':jumpRecent?'.coach-recent-'+view.part:null,jumpView=view;
+    const savedGuides=navigation.trainingReturn();
+    if(savedGuides?.day && view.name==='home'){
+      htRoutineToday();
+      if(savedGuides.date===htRoutineDate && htRoutineDays.some(d=>d.id===savedGuides.day))htRoutineDay=savedGuides.day;
+    }
     renderScreen();renderStorageStatus();navigation.sync(view);AppDrafts.bind(app);
     if(view.name==='detail'&&AppDrafts.has(location.hash)&&!document.getElementById('memo-input'))openMemoEditor();
     navigation.restoreScroll();updateHistoryButtons();window.dispatchEvent(new Event('ptgolf-screen-rendered'));
-    if(jumpSelector)requestAnimationFrame(()=>requestAnimationFrame(()=>{
+    if(jumpSelector&&!savedGuides)requestAnimationFrame(()=>requestAnimationFrame(()=>{
       if(view!==jumpView)return;
       const target=app.querySelector(jumpSelector);target?.setAttribute('tabindex','-1');target?.focus({preventScroll:true});target?.scrollIntoView({block:'start'});navigation.saveScroll();
     }));
@@ -175,7 +180,7 @@ const Theme = (() => {
         (guides.length>1?(i+1)+'. ':'')+esc(g.title||e.name)+' ↗</a></h4>':'')+
       '<dl>'+[['핵심',g.core],['내용',g.method],['확인',g.check]].map(([k,v])=>'<dt>'+k+'</dt><dd>'+esc(v)+'</dd>').join('')+'</dl>'+trainingMomentsHtml(g.moments,true)
     ).join('');
-    return '<details class="list-guide"><summary aria-label="'+esc(e.name)+' 핵심·내용·확인">운동 요약</summary>'+body+'</details>';
+    return '<details class="list-guide" data-guide-id="'+esc(e.id)+'"><summary aria-label="'+esc(e.name)+' 핵심·내용·확인">운동 요약</summary>'+body+'</details>';
   }
 
   function exerciseTile(e,i,showCat) {
@@ -443,7 +448,7 @@ const Theme = (() => {
     const upperRest={pt_lowpulley_row:'90–120초',pt_dbpullover:'60–90초',pt_chestpress:'90–120초',pt_seatedrow:'90–120초',pt_latpulldown:'90–120초',pt_pullup:'90–120초',pt_shoulderpress:'90–120초',pt_pecdeck:'60–90초',pt_pushdown:'60–90초',pt_facepull:'60–90초',pt_low_cable_curl:'60–90초'};
     const rest=lower?lowerRest:upperRest;
     const times=lower?['20–30분','30–37분','37–44분','44–50분','50–56분','56–65분']:['20–26분','26–33분','33–40분','40–47분','47–54분','54–60분','60–65분'];
-    return `<section class="ht-routine" id="ht-routine" aria-labelledby="ht-routine-title">
+    return `<section class="ht-routine" id="ht-routine" data-routine-date="${htRoutineDate}" aria-labelledby="ht-routine-title">
       <div class="ht-routine-heading"><h2 id="ht-routine-title" data-home-ht-today>${day.id===today?'오늘':'선택'} ${esc(day.label.replace(' · ','요일 · '))}</h2><a href="#ht?cat=all&amp;start=library">운동 자료 ›</a></div>
       ${window.TrainingQuestions.collect().rows.length?window.TrainingQuestions.entryLink():''}
       <p class="ht-routine-note">${day.rest?'휴식일 · 예정된 근력운동 없음':'기본 20분 + 근력 50분 · 총 70분'}</p>
