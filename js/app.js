@@ -146,9 +146,13 @@ const Theme = (() => {
     </nav>`;
   }
 
+  function trainingVideoUrl(video) {
+    return (video.reference?'https://www.youtube.com/watch?v=':'https://www.youtube.com/shorts/')+video.youtubeId;
+  }
+
   function listGuide(e) {
     if (!e || !['pt','ht'].includes(e.part)) return '';
-    const guides=trainingVideos(e).map(v=>({title:v.title, ...window.TrainingVideoGuides?.[v.youtubeId]})).filter(g=>g.core);
+    const guides=trainingVideos(e).map(v=>({title:v.title,url:trainingVideoUrl(v), ...window.TrainingVideoGuides?.[v.youtubeId]})).filter(g=>g.core);
     if (!guides.length) {
       const g=e.practiceGuide;
       if(g) guides.push({core:g.core,method:g.steps.join(' '),check:[...g.checks,g.caution].filter(Boolean).join(' ')});
@@ -156,7 +160,8 @@ const Theme = (() => {
     }
     if(!guides.length)return '';
     const body=guides.map((g,i)=>
-      (guides.length>1?'<h4>'+(i+1)+'. '+esc(g.title)+'</h4>':'')+
+      (g.url?'<h4><a class="list-video-title" href="'+g.url+'" target="_blank" rel="noopener noreferrer">'+
+        (guides.length>1?(i+1)+'. ':'')+esc(g.title||e.name)+' ↗</a></h4>':'')+
       '<dl>'+[['핵심',g.core],['내용',g.method],['확인',g.check]].map(([k,v])=>'<dt>'+k+'</dt><dd>'+esc(v)+'</dd>').join('')+'</dl>'
     ).join('');
     return '<details class="list-guide"><summary aria-label="'+esc(e.name)+' 핵심·내용·확인">운동 요약</summary>'+body+'</details>';
@@ -718,7 +723,7 @@ const Theme = (() => {
     const reference=e.part==='pt'?(window.ReferenceCopy?.reference(window.PTReferenceVideos?.[e.id])||window.PTReferenceVideos?.[e.id]):null;
     const pending=reference?.pending?'<section class="training-video pt-reference-pending"><h2>운동 영상 · 확인 필요</h2><p>'+esc(reference.reason)+'</p></section>':'';
     return trainingVideos(e).map((video,i)=>{
-      const ref=video.reference,url=ref?'https://www.youtube.com/watch?v='+video.youtubeId:'https://www.youtube.com/shorts/'+video.youtubeId;
+      const ref=video.reference,url=trainingVideoUrl(video);
       const time=s=>Math.floor(s/60)+':'+String(Math.floor(s)%60).padStart(2,'0');
       const points=video.points||[],guide=e.practiceGuide||{};
       const practice=window.TrainingVideoGuides?.[video.youtubeId];

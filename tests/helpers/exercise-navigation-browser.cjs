@@ -32,6 +32,15 @@ module.exports=async(browser,base)=>{
   {
    const guides=p.locator('.pt-exercise-grid .list-guide'),url=p.url();
    assert.equal(await guides.count(),63);
+   const targets=await guides.locator('.list-video-title').evaluateAll(links=>links.map(a=>{
+    const url=new URL(a.href);
+    const id=url.searchParams.get('v')||url.pathname.split('/').pop();
+    return url.hostname==='www.youtube.com' && a.target==='_blank' && a.textContent.trim().length>1 &&
+      a.parentElement.nextElementSibling.querySelector('dd').textContent===window.TrainingVideoGuides[id]?.core ? id : null;
+   }));
+   assert.equal(targets.length,61);
+   assert(!targets.includes(null));
+   assert.equal(new Set(targets).size,61);
    const guide=guides.nth(1),summary=guide.locator('summary');
    await summary.click();
    assert.deepEqual((await guide.locator('dt').allTextContents()).slice(0,3),['핵심','내용','확인']);
@@ -94,7 +103,7 @@ module.exports=async(browser,base)=>{
   const routineIds=new Set();
   for(const day of ['mon','tue','thu','fri']){
    await p.locator('.ht-routine-days [data-ht-day='+day+']').click();
-   for(const id of await p.locator('#ht-routine .ht-routine-list a').evaluateAll(es=>es.map(e=>e.hash.split('/')[1])))routineIds.add(id);
+   for(const id of await p.locator('#ht-routine .ht-routine-list a[href^="#exercise/"]').evaluateAll(es=>es.map(e=>e.hash.split('/')[1])))routineIds.add(id);
   }
   assert.deepEqual([...routineIds].sort(),[...chosen].sort(),'personal catalog covers the full active routine including low-pulley row');
   assert.deepEqual(errors,[]);
