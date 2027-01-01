@@ -5,10 +5,16 @@ module.exports=async(browser,base)=>{
   const p=await c.newPage(),errors=[];
   p.setDefaultTimeout(9000);
   p.on('pageerror',e=>errors.push(e.message));
+  const previous=JSON.stringify(['SCxVWwSGZ4M','pM8pzNKxy4w','QxJMRlQmJlI']);
+  await p.addInitScript(value=>localStorage.setItem('ptgolf_today_picks_v1',value),previous);
   await p.goto(base+'#golf/now');
   const picks=p.locator('.today-focus .today-source');
   await picks.first().waitFor();
-  assert.equal(await picks.count(),3);
+  const ids=['rVwvfivzyos','e9Qdk7xU5Z4','NRJIeKIw7c4','ww2CYf7myCI','5f-Ctscz97c'];
+  assert.deepEqual(await picks.evaluateAll(es=>es.map(a=>a.dataset.videoSource)),ids);
+  assert(await p.evaluate(ids=>ids.every(id=>GolfContent.referenceCollections.find(x=>x.id==='20270102').practice.includes(id)),ids));
+  assert.equal(await p.locator('.today-drill').count(),5);
+  assert.equal(await p.evaluate(()=>localStorage.getItem('ptgolf_today_picks_v1')),previous);
   const before=await p.evaluate(()=>localStorage.getItem('ptgolf_learning_v1'));
   for(const width of [320,390,430]){
    await p.setViewportSize({width,height:844});
@@ -21,9 +27,9 @@ module.exports=async(browser,base)=>{
    }
   }
   await p.locator('.today-picker summary').tap();
-  await p.locator('.today-picker input:not(:checked)').first().check();
+  await p.locator('.today-picker input:checked').first().uncheck();
   await p.locator('[data-pick-save]').tap();
-  await p.reload();await picks.first().waitFor();assert.equal(await picks.count(),4);
+  await p.reload();await picks.first().waitFor();assert.deepEqual(await picks.evaluateAll(es=>es.map(a=>a.dataset.videoSource)),ids.slice(1));
   await p.locator('.today-links [aria-controls="g-stage-impact"]').click();
   assert.equal(await p.evaluate(()=>document.activeElement.id),'g-stage-impact');
   for(const route of ['videos','group/priority','group/first','group/demo','field','group/recommended']){

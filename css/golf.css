@@ -591,3 +591,7 @@
  .g-hub .g-summary-row[data-practice-guide] .g-seen-control{bottom:7px}
  .g-hub .g-summary-row[data-practice-guide] .summary-disclosure{margin:0;padding-block:4px}
 }
+
+.today-drill{padding-top:9px;overflow-wrap:anywhere}
+.today-drill b{display:block;color:var(--txt);font-size:14px;line-height:1.5}
+.today-drill .today-source{font-size:13px;padding-block:4px}

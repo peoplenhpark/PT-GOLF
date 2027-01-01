@@ -309,19 +309,28 @@ window.GolfHub = (() => {
       return `<div><h3>${index+1}. ${e(step.title)}</h3><p class="g-meta"><strong>확인</strong> · ${e(step.check)}</p>${playback}${compactCard(v)}</div>`;
     }).join('');
   }
-  const focusKey='ptgolf_today_picks_v1';
+  // A new selection starts a new preference scope. Keep the old picks intact.
+  const focusKey='ptgolf_today_picks_20270102';
+  const lessonPicks=new Map([
+    ['rVwvfivzyos','출발 · 팔꿈치부터 접지 말고 몸통으로 시작'],
+    ['e9Qdk7xU5Z4','이완 · 공을 맞히기 훨씬 전에 왼손 힘 풀기'],
+    ['NRJIeKIw7c4','하강 · 채를 끌지 말고 허리까지 부드럽게'],
+    ['ww2CYf7myCI','임팩트 · 덤비지 말고 왼어깨 흐름 유지'],
+    ['5f-Ctscz97c','통과 · 왼팔을 붙잡지 말고 넓게 보내기']
+  ]);
   const practiceClubs=['driver','iron','short','putter','wood'];
   function practicePool(){
     const ids=new Set(priorityIds);
     return videos().filter(v=>ids.has(v.id)).sort(newestFirst);
   }
   function picks(pool){
-    let ids=['SCxVWwSGZ4M','pM8pzNKxy4w','QxJMRlQmJlI'];
+    let ids=[...lessonPicks.keys()];
     try{
       const saved=JSON.parse(localStorage.getItem(focusKey));
       if(Array.isArray(saved)&&saved.length>=3&&saved.length<=5)ids=saved;
     }catch{}
     const byId=new Map(pool.map(v=>[v.id,v]));
+    if(ids.length===lessonPicks.size && ids.every(id=>lessonPicks.has(id)))ids=[...lessonPicks.keys()];
     const chosen=[...new Set(ids)].map(id=>byId.get(id)).filter(Boolean);
     for(const v of pool)if(chosen.length<3&&!chosen.includes(v))chosen.push(v);
     return chosen;
@@ -329,10 +338,15 @@ window.GolfHub = (() => {
   const practiceSource=v=>'<a class="today-source" data-video-source="'+e(v.id)+'" href="'+e(sourceHref(v))+'" target="_blank" rel="noopener noreferrer">'+e(videoTitle(v))+' ↗</a>';
   function focusPanel(){
     const pool=practicePool(),selected=picks(pool);
+    const planned=selected.length===lessonPicks.size&&selected.every(v=>lessonPicks.has(v.id));
+    const links=selected.map((v,i)=>planned
+      ? '<div class="today-drill"><b>'+(i+1)+'. '+e(lessonPicks.get(v.id))+'</b>'+practiceSource(v)+'</div>'
+      : practiceSource(v)).join('');
     return '<div class="today-heading"><h3>집중 영상</h3><a href="#golf/group/priority">우선 연습 '+pool.length+'편 ›</a></div>'+
-      (selected.map(practiceSource).join('')||'<p>현재 우선 연습 영상이 없습니다.</p>')+
+      (planned?'<p class="g-meta">11.11 개인 레슨 기준 · 한 번에 한 가지만 확인하세요.</p>':'')+
+      (links||'<p>현재 우선 연습 영상이 없습니다.</p>')+
       (pool.length>3?'<details class="today-picker"><summary>집중 영상 변경 · 3~5편</summary>'+
-      pool.map(v=>'<label><input type="checkbox" value="'+e(v.id)+'" '+(selected.includes(v)?'checked':'')+'>'+e(videoTitle(v))+'</label>').join('')+
+      [...selected,...pool.filter(v=>!selected.includes(v))].map(v=>'<label><input type="checkbox" value="'+e(v.id)+'" '+(selected.includes(v)?'checked':'')+'>'+e(videoTitle(v))+'</label>').join('')+
       '<div class="today-save"><span role="status">'+selected.length+'편 선택</span><button type="button" data-pick-save>저장</button></div></details>':'');
   }
   function clubPanel(id){
