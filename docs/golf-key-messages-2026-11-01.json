@@ -1,6 +1,6 @@
 {
   "date": "2026-11-01",
-  "count": 369,
+  "count": 380,
   "scope": "195 active video records, current sources and key messages match the app.",
   "corrections": [
     "jlqT_vNRcSI visible captions concern LEFT arm internal rotation and LEFT elbow direction, not right arm. The new summary corrects this; legacy wording also corrected."
@@ -5395,6 +5395,213 @@
         {
           "s": 20,
           "label": "통과 후 두 팔의 진행 방향"
+        }
+      ]
+    },
+    {
+      "id": "pSK3uLk9lCQ",
+      "source": "https://www.youtube.com/watch?v=pSK3uLk9lCQ",
+      "message": "탑에서 손부터 내리지 말고 골반이 열릴 때 왼팔과 채가 따라오게 하세요.",
+      "kind": "observation",
+      "reviewedAt": "2027-01-02",
+      "moments": [
+        {
+          "s": 12,
+          "label": "손부터 내릴 때 풀리는 각"
+        },
+        {
+          "s": 22,
+          "label": "골반을 열고 손이 따라오는 전환"
+        }
+      ]
+    },
+    {
+      "id": "gWiJ1kg9yM0",
+      "source": "https://www.youtube.com/watch?v=gWiJ1kg9yM0",
+      "message": "왼쪽으로 출발해 오른쪽으로 휘는 구질이 반복되면 어깨가 먼저 열리는지 확인하세요.",
+      "kind": "observation",
+      "reviewedAt": "2027-01-02",
+      "moments": [
+        {
+          "s": 11,
+          "label": "어깨부터 열리는 경로"
+        },
+        {
+          "s": 24,
+          "label": "몸통 회전 늦추기"
+        },
+        {
+          "s": 36,
+          "label": "옮기고 떨어뜨리고 돌기"
+        }
+      ]
+    },
+    {
+      "id": "OHBn39H3heg",
+      "source": "https://www.youtube.com/watch?v=OHBn39H3heg",
+      "message": "다운스윙 중간에 그립 끝이 목표 쪽을 향하는지 확인하세요.",
+      "kind": "observation",
+      "reviewedAt": "2027-01-02",
+      "moments": [
+        {
+          "s": 1,
+          "label": "그립 끝 방향 확인"
+        },
+        {
+          "s": 8,
+          "label": "목표 쪽으로 그립 끝 보내기"
+        }
+      ]
+    },
+    {
+      "id": "zgouD_IEHQ8",
+      "source": "https://www.youtube.com/watch?v=zgouD_IEHQ8",
+      "message": "도끼를 들어 내리는 팔의 움직임에 몸통 회전을 더해 보세요.",
+      "kind": "observation",
+      "reviewedAt": "2027-01-02",
+      "moments": [
+        {
+          "s": 7,
+          "label": "위팔을 들어 올리는 감각"
+        },
+        {
+          "s": 23,
+          "label": "내리면서 몸을 함께 돌리기"
+        }
+      ]
+    },
+    {
+      "id": "oAbbDGoo1Ek",
+      "source": "https://www.youtube.com/watch?v=oAbbDGoo1Ek",
+      "message": "오른팔꿈치를 옆구리에 고정하지 말고 배꼽 앞쪽으로 내려 보세요.",
+      "kind": "observation",
+      "reviewedAt": "2027-01-02",
+      "moments": [
+        {
+          "s": 3,
+          "label": "옆구리에 붙어 막히는 자세"
+        },
+        {
+          "s": 10,
+          "label": "배꼽 앞 공간 확보"
+        }
+      ]
+    },
+    {
+      "id": "ww2CYf7myCI",
+      "source": "https://www.youtube.com/watch?v=ww2CYf7myCI",
+      "message": "드라이버 전환에서 오른어깨가 공 쪽으로 덮이기 전에 헤드가 내려올 여유를 주세요.",
+      "kind": "observation",
+      "reviewedAt": "2027-01-02",
+      "moments": [
+        {
+          "s": 5,
+          "label": "몸통이 급하게 도는 모습"
+        },
+        {
+          "s": 12,
+          "label": "오른어깨와 헤드 순서"
+        }
+      ]
+    },
+    {
+      "id": "WY_MU6a8tX0",
+      "source": "https://www.youtube.com/watch?v=WY_MU6a8tX0",
+      "message": "숏아이언으로 짧게 칠 때 두 어깨가 어떻게 움직이는지 나눠 느껴 보세요.",
+      "kind": "observation",
+      "reviewedAt": "2027-01-02",
+      "moments": [
+        {
+          "s": 12,
+          "label": "짧은 타격 자세 비교"
+        },
+        {
+          "s": 38,
+          "label": "어깨 분리 감각"
+        }
+      ]
+    },
+    {
+      "id": "5f-Ctscz97c",
+      "source": "https://www.youtube.com/watch?v=5f-Ctscz97c",
+      "message": "드라이버를 한 손으로 가볍게 흔들어 헤드가 손을 따라오다 지나가는 느낌을 찾으세요.",
+      "kind": "observation",
+      "reviewedAt": "2027-01-02",
+      "moments": [
+        {
+          "s": 12,
+          "label": "헤드와 손잡이의 움직임"
+        },
+        {
+          "s": 33,
+          "label": "몸 앞을 지나가는 양손"
+        },
+        {
+          "s": 47,
+          "label": "통과 후 마무리"
+        }
+      ]
+    },
+    {
+      "id": "rVwvfivzyos",
+      "source": "https://www.youtube.com/watch?v=rVwvfivzyos",
+      "message": "아이언을 들자마자 오른팔꿈치부터 접히면 배꼽과 그립 끝을 함께 움직여 보세요.",
+      "kind": "observation",
+      "reviewedAt": "2027-01-02",
+      "moments": [
+        {
+          "s": 40,
+          "label": "올린 뒤 몸 돌리기"
+        },
+        {
+          "s": 242,
+          "label": "배꼽과 그립 끝"
+        },
+        {
+          "s": 414,
+          "label": "준비 자세에서 연결"
+        },
+        {
+          "s": 500,
+          "label": "첫 구간 손목 확인"
+        }
+      ]
+    },
+    {
+      "id": "N3LdgJcnamY",
+      "source": "https://www.youtube.com/watch?v=N3LdgJcnamY",
+      "message": "손가락으로 그립을 가볍게 잡고 타격 직전에 가슴이 먼저 빠지는지 점검하세요.",
+      "kind": "observation",
+      "reviewedAt": "2027-01-02",
+      "moments": [
+        {
+          "s": 58,
+          "label": "손가락으로 잡는 감각"
+        },
+        {
+          "s": 156,
+          "label": "가슴을 공 쪽에 두는 연습"
+        },
+        {
+          "s": 245,
+          "label": "공 뒤에서 치는 모습 비교"
+        },
+        {
+          "s": 300,
+          "label": "피니시 연결"
+        }
+      ]
+    },
+    {
+      "id": "mCefI_NsO7w",
+      "source": "https://www.youtube.com/watch?v=mCefI_NsO7w",
+      "message": "드라이버를 허리까지 내려오는 흐름과 몸통 회전이 이어지는 박자로 관찰하세요.",
+      "kind": "observation",
+      "reviewedAt": "2027-01-02",
+      "moments": [
+        {
+          "s": 3,
+          "label": "허리 높이와 회전 연결"
         }
       ]
     }

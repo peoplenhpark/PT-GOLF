@@ -3,6 +3,141 @@
   "scope": "등록 영상 상세의 핵심 시점 링크 클릭 후 원본 플레이어의 영상 ID 및 재생 초 대조. 영상 및 이미지 저장 없음.",
   "playbackChecks": [
     {
+      "videoId": "pSK3uLk9lCQ",
+      "start": 12,
+      "observed": 12
+    },
+    {
+      "videoId": "pSK3uLk9lCQ",
+      "start": 22,
+      "observed": 22.000465
+    },
+    {
+      "videoId": "gWiJ1kg9yM0",
+      "start": 11,
+      "observed": 11.010916
+    },
+    {
+      "videoId": "gWiJ1kg9yM0",
+      "start": 24,
+      "observed": 24.007982
+    },
+    {
+      "videoId": "gWiJ1kg9yM0",
+      "start": 36,
+      "observed": 36.011818
+    },
+    {
+      "videoId": "OHBn39H3heg",
+      "start": 1,
+      "observed": 1.016219
+    },
+    {
+      "videoId": "OHBn39H3heg",
+      "start": 8,
+      "observed": 8.00405
+    },
+    {
+      "videoId": "zgouD_IEHQ8",
+      "start": 7,
+      "observed": 7
+    },
+    {
+      "videoId": "zgouD_IEHQ8",
+      "start": 23,
+      "observed": 23.016548
+    },
+    {
+      "videoId": "oAbbDGoo1Ek",
+      "start": 3,
+      "observed": 3.013767
+    },
+    {
+      "videoId": "oAbbDGoo1Ek",
+      "start": 10,
+      "observed": 10.016964
+    },
+    {
+      "videoId": "ww2CYf7myCI",
+      "start": 5,
+      "observed": 5.000596
+    },
+    {
+      "videoId": "ww2CYf7myCI",
+      "start": 12,
+      "observed": 12.01233
+    },
+    {
+      "videoId": "WY_MU6a8tX0",
+      "start": 12,
+      "observed": 12.0189
+    },
+    {
+      "videoId": "WY_MU6a8tX0",
+      "start": 38,
+      "observed": 38.009518
+    },
+    {
+      "videoId": "5f-Ctscz97c",
+      "start": 12,
+      "observed": 12.019701
+    },
+    {
+      "videoId": "5f-Ctscz97c",
+      "start": 33,
+      "observed": 33.006662
+    },
+    {
+      "videoId": "5f-Ctscz97c",
+      "start": 47,
+      "observed": 47.009322
+    },
+    {
+      "videoId": "rVwvfivzyos",
+      "start": 40,
+      "observed": 40.00682
+    },
+    {
+      "videoId": "rVwvfivzyos",
+      "start": 242,
+      "observed": 242.009651
+    },
+    {
+      "videoId": "rVwvfivzyos",
+      "start": 414,
+      "observed": 414.011245
+    },
+    {
+      "videoId": "rVwvfivzyos",
+      "start": 500,
+      "observed": 500
+    },
+    {
+      "videoId": "N3LdgJcnamY",
+      "start": 58,
+      "observed": 58
+    },
+    {
+      "videoId": "N3LdgJcnamY",
+      "start": 156,
+      "observed": 156
+    },
+    {
+      "videoId": "N3LdgJcnamY",
+      "start": 245,
+      "observed": 245.012655
+    },
+    {
+      "videoId": "N3LdgJcnamY",
+      "start": 300,
+      "observed": 300.004895
+    },
+    {
+      "videoId": "mCefI_NsO7w",
+      "start": 3,
+      "observed": 3.003315
+    },
+    {
       "videoId": "svOF41Kapr0",
       "start": 11,
       "observed": 11.016458
