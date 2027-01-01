@@ -592,6 +592,7 @@
  .g-hub .g-summary-row[data-practice-guide] .summary-disclosure{margin:0;padding-block:4px}
 }
 
-.today-drill{padding-top:9px;overflow-wrap:anywhere}
-.today-drill b{display:block;color:var(--txt);font-size:14px;line-height:1.5}
-.today-drill .today-source{font-size:13px;padding-block:4px}
+.today-drill{border-bottom:1px solid var(--line);padding-bottom:9px;overflow-wrap:anywhere;font-size:14px;line-height:1.5;word-break:keep-all}
+.today-drill>div{display:grid;grid-template-columns:2.3em 1fr;gap:4px;margin-top:3px}
+.today-drill b{color:var(--txt)}
+.today-tools .today-drill .today-source{display:block;border:0;padding:10px 0 4px;font-size:15px;font-weight:700}

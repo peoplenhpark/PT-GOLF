@@ -312,11 +312,11 @@ window.GolfHub = (() => {
   // A new selection starts a new preference scope. Keep the old picks intact.
   const focusKey='ptgolf_today_picks_20270102';
   const lessonPicks=new Map([
-    ['rVwvfivzyos','출발 · 팔꿈치부터 접지 말고 몸통으로 시작'],
-    ['e9Qdk7xU5Z4','이완 · 공을 맞히기 훨씬 전에 왼손 힘 풀기'],
-    ['NRJIeKIw7c4','하강 · 채를 끌지 말고 허리까지 부드럽게'],
-    ['ww2CYf7myCI','임팩트 · 덤비지 말고 왼어깨 흐름 유지'],
-    ['5f-Ctscz97c','통과 · 왼팔을 붙잡지 말고 넓게 보내기']
+    ['rVwvfivzyos',['출발','아이언 빈스윙 5회','배꼽과 그립 끝을 함께 돌려 허리 높이까지만 올리세요.','오른팔꿈치가 먼저 접히면 폭을 줄이세요.']],
+    ['e9Qdk7xU5Z4',['이완','드라이버 하프스윙 5회','허리 높이로 반스윙하며 공에 닿기 훨씬 전부터 왼손 힘을 줄이세요.','공 앞에서 다시 꽉 쥐지 않고 헤드가 지나가나요?']],
+    ['NRJIeKIw7c4',['하강','느린 빈스윙 5회','손목을 부드럽게 두고 팔이 허리까지 내려올 때 몸통 회전을 이어 가세요.','손이 몸 뒤에 갇히면 가슴을 조금 늦게 돌리세요.']],
+    ['ww2CYf7myCI',['전환','드라이버 가볍게 5구','백스윙 끝에서 오른어깨가 공 쪽으로 덮이지 않게 채가 먼저 내려올 틈을 주세요.','왼어깨가 공 쪽으로 쏠리지 않고 타격 후 몸통이 계속 도나요?']],
+    ['5f-Ctscz97c',['통과','한 손 3회 → 양손 5구','드라이버를 한 손으로 작게 흔들어 헤드 무게를 느낀 뒤 양손으로 왼팔을 넓게 보내세요.','손목을 억지로 돌리지 않아도 채가 반대 어깨로 넘어가나요?']]
   ]);
   const practiceClubs=['driver','iron','short','putter','wood'];
   function practicePool(){
@@ -335,15 +335,19 @@ window.GolfHub = (() => {
     for(const v of pool)if(chosen.length<3&&!chosen.includes(v))chosen.push(v);
     return chosen;
   }
-  const practiceSource=v=>'<a class="today-source" data-video-source="'+e(v.id)+'" href="'+e(sourceHref(v))+'" target="_blank" rel="noopener noreferrer">'+e(videoTitle(v))+' ↗</a>';
+  const practiceSource=(v,label=videoTitle(v))=>'<a class="today-source" data-video-source="'+e(v.id)+'" href="'+e(sourceHref(v))+'" target="_blank" rel="noopener noreferrer">'+e(label)+' ↗</a>';
   function focusPanel(){
     const pool=practicePool(),selected=picks(pool);
     const planned=selected.length===lessonPicks.size&&selected.every(v=>lessonPicks.has(v.id));
-    const links=selected.map((v,i)=>planned
-      ? '<div class="today-drill"><b>'+(i+1)+'. '+e(lessonPicks.get(v.id))+'</b>'+practiceSource(v)+'</div>'
-      : practiceSource(v)).join('');
+    const links=selected.map((v,i)=>{
+      const drill=lessonPicks.get(v.id);
+      if(!drill)return practiceSource(v);
+      const [step,count,action,check]=drill;
+      return '<div class="today-drill">'+practiceSource(v,(i+1)+'. '+step+' · '+count)+
+        '<div><b>방법</b>'+e(action)+'</div><div><b>확인</b>'+e(check)+'</div></div>';
+    }).join('');
     return '<div class="today-heading"><h3>집중 영상</h3><a href="#golf/group/priority">우선 연습 '+pool.length+'편 ›</a></div>'+
-      (planned?'<p class="g-meta">11.11 개인 레슨 기준 · 한 번에 한 가지만 확인하세요.</p>':'')+
+      (planned?'<p class="g-meta">11.11 개인 레슨 기준 · 권장 연습량<br>출발 → 이완 → 하강 → 전환 → 통과<br>② 왼손 힘 빼기와 ③ 자연스러운 하강에 집중하세요.</p>':'')+
       (links||'<p>현재 우선 연습 영상이 없습니다.</p>')+
       (pool.length>3?'<details class="today-picker"><summary>집중 영상 변경 · 3~5편</summary>'+
       [...selected,...pool.filter(v=>!selected.includes(v))].map(v=>'<label><input type="checkbox" value="'+e(v.id)+'" '+(selected.includes(v)?'checked':'')+'>'+e(videoTitle(v))+'</label>').join('')+
@@ -359,7 +363,7 @@ window.GolfHub = (() => {
     return '<h4>개인 레슨</h4>'+(related.length?line('lessons',related[0],related[0].practiceCue||related[0].correction)+
       (related.length>1?'<details><summary>이전 레슨 '+(related.length-1)+'개</summary>'+related.slice(1).map(l=>line('lessons',l,l.practiceCue)).join('')+'</details>':''):'<p>연결된 레슨이 없습니다.</p>')+
       '<h4>내 감각</h4>'+(group.map(n=>line('notes',n,n.practicalSummary?.action||n.spec)).join('')||'<p>연결된 감각 노트가 없습니다.</p>')+
-      '<h4>우선 연습</h4>'+(priority.slice(0,2).map(practiceSource).join('')||'<p>지정한 영상이 없습니다.</p>')+
+      '<h4>우선 연습</h4>'+(priority.slice(0,2).map(v=>practiceSource(v)).join('')||'<p>지정한 영상이 없습니다.</p>')+
       '<div class="today-links">'+(priority.length?'<a href="#golf/group/priority?golfClub='+id+'&amp;golfSeen=all">우선 연습 '+priority.length+'</a>':'')+
       (demo.length?'<a href="#golf/group/demo?golfClub='+id+'&amp;golfSeen=all">시범 '+demo.length+'</a>':'')+
       '<a href="#golf/videos?golfClub='+id+'&amp;golfSeen=all">'+e(label)+' 전체 '+list.length+'편 ›</a></div>';

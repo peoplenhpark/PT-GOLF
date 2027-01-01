@@ -15,6 +15,9 @@ module.exports=async(browser,base)=>{
   assert(await p.evaluate(ids=>ids.every(id=>GolfContent.referenceCollections.find(x=>x.id==='20270102').practice.includes(id)),ids));
   assert.equal(await p.locator('.today-drill').count(),5);
   assert.equal(await p.evaluate(()=>localStorage.getItem('ptgolf_today_picks_v1')),previous);
+  assert.deepEqual(await picks.evaluateAll(es=>es.map(a=>a.textContent.slice(0,5))),['1. 출발','2. 이완','3. 하강','4. 전환','5. 통과']);
+  assert.equal(await p.locator('.today-drill>div:visible').count(),10);
+  assert(await picks.evaluateAll(es=>es.every(a=>a.href.includes(a.dataset.videoSource))));
   const before=await p.evaluate(()=>localStorage.getItem('ptgolf_learning_v1'));
   for(const width of [320,390,430]){
    await p.setViewportSize({width,height:844});
