@@ -1,6 +1,6 @@
 {
   "date": "2026-11-01",
-  "count": 195,
+  "count": 369,
   "scope": "195 active video records, current sources and key messages match the app.",
   "corrections": [
     "jlqT_vNRcSI visible captions concern LEFT arm internal rotation and LEFT elbow direction, not right arm. The new summary corrects this; legacy wording also corrected."
@@ -5218,7 +5218,186 @@
           "label": "드라이버 템포 연습 · 시작"
         }
       ]
+    },
+    {
+      "id": "svOF41Kapr0",
+      "source": "https://www.youtube.com/watch?v=svOF41Kapr0",
+      "message": "오른발을 급히 돌리기 전에 엄지 쪽이 바닥을 누르는지 살피세요.",
+      "kind": "observation",
+      "reviewedAt": "2027-01-02",
+      "moments": [
+        {
+          "s": 11,
+          "label": "오른발 엄지 위치"
+        },
+        {
+          "s": 29,
+          "label": "전환 때 오른발 안쪽 지지"
+        }
+      ]
+    },
+    {
+      "id": "0QGicqpWoN8",
+      "source": "https://www.youtube.com/watch?v=0QGicqpWoN8",
+      "message": "공이 있던 자리를 지날 때 오른손의 밀어내는 힘을 풀어 보세요.",
+      "kind": "observation",
+      "reviewedAt": "2027-01-02",
+      "moments": [
+        {
+          "s": 2,
+          "label": "공 자리를 지나 오른손 열기"
+        }
+      ]
+    },
+    {
+      "id": "vDH8FZI1NL0",
+      "source": "https://www.youtube.com/watch?v=vDH8FZI1NL0",
+      "message": "낮은 탑을 쓰는 스윙에서 손과 가슴이 함께 돌아가는 느낌을 찾으세요.",
+      "kind": "observation",
+      "reviewedAt": "2027-01-02",
+      "moments": [
+        {
+          "s": 1,
+          "label": "짧은 회전 감각"
+        },
+        {
+          "s": 5,
+          "label": "실제 스윙과 비교"
+        }
+      ]
+    },
+    {
+      "id": "AhBFT34CMZY",
+      "source": "https://www.youtube.com/watch?v=AhBFT34CMZY",
+      "message": "전환에서 골반이 먼저 움직이는 동안 가슴이 얼마나 기다리는지 느껴 보세요.",
+      "kind": "observation",
+      "reviewedAt": "2027-01-02",
+      "moments": [
+        {
+          "s": 30,
+          "label": "전환 자세 비교"
+        },
+        {
+          "s": 46,
+          "label": "상체가 뒤에서 기다리는 시범"
+        }
+      ]
+    },
+    {
+      "id": "3fD6fz_cLF0",
+      "source": "https://www.youtube.com/watch?v=3fD6fz_cLF0",
+      "message": "드라이버 헤드가 내려오기 시작한 뒤 발로 바닥을 밀어 가속을 연결하세요.",
+      "kind": "observation",
+      "reviewedAt": "2027-01-02",
+      "moments": [
+        {
+          "s": 2,
+          "label": "헤드가 내려온 뒤 바닥 밀기"
+        }
+      ]
+    },
+    {
+      "id": "e9Qdk7xU5Z4",
+      "source": "https://www.youtube.com/watch?v=e9Qdk7xU5Z4",
+      "message": "하프스윙에서 손이 그립을 다시 꽉 쥐는 순간을 찾아 힘을 줄이세요.",
+      "kind": "observation",
+      "reviewedAt": "2027-01-02",
+      "moments": [
+        {
+          "s": 155,
+          "label": "샬로잉과 샤프트 기울기"
+        },
+        {
+          "s": 265,
+          "label": "하프 구간에서 손의 힘 빼기"
+        },
+        {
+          "s": 468,
+          "label": "코치 동작을 보고 다시 준비하기"
+        }
+      ]
+    },
+    {
+      "id": "uTUvId9xIP8",
+      "source": "https://www.youtube.com/watch?v=uTUvId9xIP8",
+      "message": "드라이버 전환에서 배꼽과 어깨가 움직이는 박자를 나눠 보세요.",
+      "kind": "observation",
+      "reviewedAt": "2027-01-02",
+      "moments": [
+        {
+          "s": 24,
+          "label": "배꼽을 목표 쪽으로 먼저 돌리기"
+        },
+        {
+          "s": 37,
+          "label": "탑에서 헤드 무게 기다리기"
+        }
+      ]
+    },
+    {
+      "id": "NRJIeKIw7c4",
+      "source": "https://www.youtube.com/watch?v=NRJIeKIw7c4",
+      "message": "손목을 굳히지 않고 팔이 허리에 가까워질 때 몸통 회전을 이어 보세요.",
+      "kind": "observation",
+      "reviewedAt": "2027-01-02",
+      "moments": [
+        {
+          "s": 3,
+          "label": "허리 높이의 손과 몸통 회전"
+        }
+      ]
+    },
+    {
+      "id": "Nc5BKBLmvgg",
+      "source": "https://www.youtube.com/watch?v=Nc5BKBLmvgg",
+      "message": "탑에서 접힌 오른팔이 옆구리 쪽으로 내려오는 순서를 보세요.",
+      "kind": "observation",
+      "reviewedAt": "2027-01-02",
+      "moments": [
+        {
+          "s": 4,
+          "label": "오른팔 표시"
+        },
+        {
+          "s": 6,
+          "label": "탑에서 오른팔 하강"
+        }
+      ]
+    },
+    {
+      "id": "3P0aBBo12YU",
+      "source": "https://www.youtube.com/watch?v=3P0aBBo12YU",
+      "message": "팔에 힘을 더하기 전에 몸통 중심을 잡고 헤드가 돌아 나갈 공간을 만드세요.",
+      "kind": "observation",
+      "reviewedAt": "2027-01-02",
+      "moments": [
+        {
+          "s": 31,
+          "label": "몸 안쪽에 힘을 모으는 자세"
+        },
+        {
+          "s": 58,
+          "label": "코어 지지를 실제 스윙으로 연결"
+        }
+      ]
+    },
+    {
+      "id": "Lz0iif5_Myk",
+      "source": "https://www.youtube.com/watch?v=Lz0iif5_Myk",
+      "message": "위에서 본 드라이버 스윙으로 양손과 가슴 사이의 간격 변화를 관찰하세요.",
+      "kind": "observation",
+      "reviewedAt": "2027-01-02",
+      "moments": [
+        {
+          "s": 2,
+          "label": "항공 시점의 탑"
+        },
+        {
+          "s": 20,
+          "label": "통과 후 두 팔의 진행 방향"
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-11-05"
+  "updatedAt": "2027-01-02"
 }

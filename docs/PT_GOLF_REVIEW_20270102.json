@@ -1,0 +1,106 @@
+{
+  "date": "2027-01-02",
+  "scope": "등록 영상 상세의 핵심 시점 링크 클릭 후 원본 플레이어의 영상 ID 및 재생 초 대조. 영상 및 이미지 저장 없음.",
+  "playbackChecks": [
+    {
+      "videoId": "svOF41Kapr0",
+      "start": 11,
+      "observed": 11.016458
+    },
+    {
+      "videoId": "svOF41Kapr0",
+      "start": 29,
+      "observed": 29
+    },
+    {
+      "videoId": "0QGicqpWoN8",
+      "start": 2,
+      "observed": 2.011728
+    },
+    {
+      "videoId": "vDH8FZI1NL0",
+      "start": 1,
+      "observed": 1.016301
+    },
+    {
+      "videoId": "vDH8FZI1NL0",
+      "start": 5,
+      "observed": 5
+    },
+    {
+      "videoId": "AhBFT34CMZY",
+      "start": 30,
+      "observed": 30.010915
+    },
+    {
+      "videoId": "AhBFT34CMZY",
+      "start": 46,
+      "observed": 46.000743
+    },
+    {
+      "videoId": "3fD6fz_cLF0",
+      "start": 2,
+      "observed": 2.01708
+    },
+    {
+      "videoId": "e9Qdk7xU5Z4",
+      "start": 155,
+      "observed": 155.003808
+    },
+    {
+      "videoId": "e9Qdk7xU5Z4",
+      "start": 265,
+      "observed": 265
+    },
+    {
+      "videoId": "e9Qdk7xU5Z4",
+      "start": 468,
+      "observed": 468.011736
+    },
+    {
+      "videoId": "uTUvId9xIP8",
+      "start": 24,
+      "observed": 24.004834
+    },
+    {
+      "videoId": "uTUvId9xIP8",
+      "start": 37,
+      "observed": 37.018506
+    },
+    {
+      "videoId": "NRJIeKIw7c4",
+      "start": 3,
+      "observed": 3.018352
+    },
+    {
+      "videoId": "Nc5BKBLmvgg",
+      "start": 4,
+      "observed": 4.00351
+    },
+    {
+      "videoId": "Nc5BKBLmvgg",
+      "start": 6,
+      "observed": 6.010044
+    },
+    {
+      "videoId": "3P0aBBo12YU",
+      "start": 31,
+      "observed": 31.019623
+    },
+    {
+      "videoId": "3P0aBBo12YU",
+      "start": 58,
+      "observed": 58.002744
+    },
+    {
+      "videoId": "Lz0iif5_Myk",
+      "start": 2,
+      "observed": 2.009161
+    },
+    {
+      "videoId": "Lz0iif5_Myk",
+      "start": 20,
+      "observed": 20.008869
+    }
+  ]
+}
